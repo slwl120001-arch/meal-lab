@@ -1518,26 +1518,102 @@
   }
 
   function fail(err) {
-    var box = $("#result");
-    if (!box) return;
-    box.innerHTML =
-      '<div class="error"><strong>레시피 데이터를 불러오지 못했어요</strong>' +
-      "<p>data/meals.json 을 읽을 수 없습니다. 아래 방법 중 하나로 열어 주세요.</p>" +
-      "<code>python3 -m http.server 8000</code>" +
-      '<p style="margin-top:8px">또는 GitHub Pages·Cloudflare Pages에 폴더째 올리면 그대로 동작합니다.</p></div>';
     if (window.console) console.error("[meal-lab] data load failed", err);
+    var sub = document.getElementById("resultsSub");
+    if (sub) sub.textContent = "레시피 데이터를 불러오지 못했어요 · 다시 시도해 주세요";
+    var cards = document.getElementById("cards");
+    if (!cards || document.getElementById("loadError")) return;
+    var box = document.createElement("div");
+    box.id = "loadError";
+    box.className = "loadfail";
+    box.innerHTML =
+      "<strong>레시피 데이터를 불러오지 못했어요</strong>" +
+      "<p>8초 안에 data/meals.json 을 받지 못했습니다. 연결을 확인하고 다시 시도해 주세요. " +
+      "지금 보이는 카드는 레시피 페이지로 바로 이어집니다.</p>" +
+      '<button type="button" class="btn btn--primary" id="retryLoad">다시 시도</button>';
+    cards.parentNode.insertBefore(box, cards);
+    var btn = document.getElementById("retryLoad");
+    if (btn) btn.addEventListener("click", function () {
+      box.parentNode.removeChild(box);
+      if (sub) sub.textContent = "다시 불러오는 중…";
+      boot();
+    });
+  }
+
+  /* ── 첫 화면 즉시 렌더 (경량 인덱스) ───────────
+     data/meals.json(357KB)을 기다리지 않고, index.html에 인라인된
+     window.__MEAL_INDEX__ 로 카드를 바로 그린다. 데이터가 오면 start()가
+     필터·찜·플래너까지 붙은 정식 카드로 다시 그린다. */
+  function indexCardHtml(x) {
+    var tags = (x.tags || []).map(function (t) {
+      return '<span class="tag tag--sit">' + esc(t) + "</span>";
+    }).join("");
+    return '<article class="card" data-goal="' + esc(x.goal) + '" data-meal="' + esc(x.id) + '">' +
+      '<a class="card__link" href="recipes/' + esc(x.id) + '.html">' +
+        '<figure class="card__media">' +
+          '<img src="' + esc(x.img) + '" alt="' + esc(x.alt) +
+          '" width="1000" height="667" loading="lazy" decoding="async">' +
+          '<span class="card__goal">' + esc(x.gLabel) + "</span>" +
+        "</figure>" +
+        '<div class="card__body">' +
+          '<h3 class="card__name">' + esc(x.name) + "</h3>" +
+          '<p class="card__sub">' + esc(x.subtitle) + "</p>" +
+          '<p class="card__meta"><b>' + esc(x.kcal) + " kcal</b><span>단백질 " + esc(x.protein) +
+            'g</span><span>🕒 ' + esc(x.time) + '</span><span class="card__meta-tool">' + esc(x.tool) + "</span></p>" +
+          '<p class="card__tags">' + tags + "</p>" +
+        "</div>" +
+      "</a></article>";
+  }
+
+  function savedGoal(fallback) {
+    try {
+      var raw = localStorage.getItem(STORE_KEY);
+      var saved = raw ? JSON.parse(raw) : null;
+      if (saved && typeof saved.goal === "string" && saved.goal) return saved.goal;
+    } catch (e) { /* 저장값이 깨졌으면 기본 목적 */ }
+    return fallback || "health";
+  }
+
+  function paintIndex() {
+    var idx = window.__MEAL_INDEX__;
+    if (!idx || !idx.meals || !idx.meals.length) return false;
+    var box = document.getElementById("cards");
+    if (!box) return false;
+    var goal = savedGoal(idx.defaultGoal);
+    var list = idx.meals.filter(function (x) { return x.goal === goal; });
+    if (!list.length) list = idx.meals;
+    box.innerHTML = list.map(indexCardHtml).join("");
+    var sub = document.getElementById("resultsSub");
+    if (sub) sub.textContent = list.length + "가지 · 데이터 불러오는 중…";
+    var title = document.getElementById("resultsTitle");
+    if (title) title.textContent = "레시피";
+    return true;
+  }
+
+  var LOAD_TIMEOUT = 8000;
+
+  function fetchData() {
+    var opts = { cache: "no-cache" };
+    var timer = null;
+    if (typeof AbortController !== "undefined") {
+      var ctrl = new AbortController();
+      opts.signal = ctrl.signal;
+      timer = setTimeout(function () { ctrl.abort(); }, LOAD_TIMEOUT);
+    }
+    return fetch("data/meals.json", opts).then(function (r) {
+      if (timer) clearTimeout(timer);
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    });
   }
 
   function boot() {
     if (window.__MEALS__) { start(window.__MEALS__); return; }
-    fetch("data/meals.json", { cache: "no-cache" })
-      .then(function (r) {
-        if (!r.ok) throw new Error("HTTP " + r.status);
-        return r.json();
-      })
-      .then(start)
-      .catch(fail);
+    fetchData().then(start).catch(fail);
   }
 
+  if (!window.__MEALS__) {
+    try { paintIndex(); } catch (e) { /* 인덱스가 없으면 정적 카드 유지 */ }
+  }
   boot();
 })();

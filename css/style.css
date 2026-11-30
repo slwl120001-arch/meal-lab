@@ -1720,3 +1720,16 @@ body.is-cooking { overflow: hidden; }
   .creditlist li { grid-template-columns: 92px minmax(0, 1fr); }
   .creditlist img { width: 92px; height: 62px; }
 }
+
+/* 데이터 로딩이 늦거나 실패했을 때 (8초 타임아웃 · 다시 시도) */
+.loadfail {
+  display: grid; gap: 8px; margin: 0 0 14px; padding: 14px 16px;
+  border: 1px solid #e7c8bd; border-radius: 14px; background: #fff6f2;
+}
+.loadfail strong { color: var(--ink); font-size: 14.5px; }
+.loadfail p { margin: 0; font-size: 13px; line-height: 1.55; color: #6b4a3e; }
+.loadfail .btn { justify-self: start; }
+@media (prefers-color-scheme: dark) {
+  .loadfail { background: #2a1c17; border-color: #5a3a2e; }
+  .loadfail p { color: #d9c1b5; }
+}
