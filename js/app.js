@@ -330,10 +330,12 @@
 
   function brandHref(kind, it) {
     var direct = kind === "coupang" ? it.coupangUrl : it.connectUrl;
-    if (direct) return { href: direct, pending: false };
+    if (direct) return { href: direct, pending: kind === "coupang" ? !/lptag=/.test(direct) : false };
     var cfg = DATA.buy || {};
     var tpl = (kind === "coupang" ? cfg.coupangUrl : cfg.connectUrl) || "";
-    return { href: tpl.replace("{query}", encodeURIComponent(it.name)), pending: true };
+    var href = tpl.replace("{query}", encodeURIComponent(it.name));
+    // 쿠팡 검색 링크도 파트너스 태그(lptag)가 붙어 있으면 제휴 링크로 본다
+    return { href: href, pending: kind === "coupang" ? href.indexOf("lptag=") < 0 : true };
   }
 
   function amountText(it, s) {
