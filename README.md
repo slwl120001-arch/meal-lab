@@ -9,6 +9,18 @@
 - **다중 필터 + 실시간 검색** — 목적 / 재료(**다중 선택 OR·AND**) / 상황(고단백·혈당저당·저염담백·10분컷) / 도구(프라이팬·에어프라이어·전자레인지·볼노볼) / 정렬
 - 빌드 도구 없이 **순수 HTML + CSS + ES6 JS + JSON**. 폴더째 올리면 GitHub Pages / Cloudflare Pages에서 그대로 동작
 
+## v6에서 더한 것 (첫 로딩 1초 컷 · 실제 제휴 링크)
+
+| # | 기능 | 구현 |
+|---|---|---|
+| 1 | **첫 화면 즉시 렌더** | `build_site.py` 가 `index.html` 의 `<!-- firstcards -->` 블록에 기본 목적(건강식) 카드 6장을 **정적 HTML로 프리렌더**하고, `<!-- lightindex -->` 블록에 **경량 인덱스**(42종 × 11필드 ≒ 8KB)를 `window.__MEAL_INDEX__` 로 인라인한다. `app.js` 는 `data/meals.json`(357KB) fetch 전에 이 인덱스로 카드를 먼저 그리고, 데이터가 오면 필터·찜·플래너까지 붙은 정식 카드로 다시 그린다. 실측 첫 카드 표시 **PC 122ms · 모바일 111ms**(GitHub Pages, TTFB 97ms) |
+| 2 | **8초 타임아웃 + 다시 시도** | `AbortController` 로 8초에 끊고, 실패하면 결과 영역 위에 안내 + `다시 시도` 버튼(`#loadError`). 실패해도 경량 인덱스 카드는 그대로 남아 레시피 페이지로 이동할 수 있다. 정지 응답 실측 **8.8초에 안내 표시**, 재시도 후 정상 로드 확인 |
+| 3 | **유튜브 실영상 42종** | `data/youtube_links.json` 42종 전부 **oembed 200 확인**. `build_data.py` 의 `apply_affiliate_links()` 가 `youtube{id,title,channel}` 를 meals.json 에 합친다 |
+| 4 | **쿠팡 파트너스 실링크** | `data/coupang_links.json` — **밀키트 42/42**, **주요 재료 17키(85행)** 를 `partners.coupang.com` 간편 링크로 생성(PID `AF4983873`). 단축 링크는 `302 → coupang.com/np/search?...&lptag=AF4983873` 로 추적 파라미터까지 확인. 대가성 문구 `이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.` 를 `buy.disclosure` 로 모든 레시피 페이지에 표기 |
+| 5 | **검증** | `validate.py` **11,996항목 0실패**. 라이브: sitemap 61페이지 크롤 → 404·콘솔오류 0, 이미지 깨짐 0, 허브 정적 21장 즉시 표시 |
+
+> 링크 데이터는 `data/youtube_links.json` · `data/coupang_links.json` 만 고치고 `python3 tools/build_data.py && python3 tools/build_site.py` 를 다시 돌리면 페이지 전체에 반영된다(파일이 없으면 조용히 건너뛴다).
+
 ## v5에서 더한 것 (모바일 UX · 계량 · 비공개 집계)
 
 | # | 기능 | 구현 |
