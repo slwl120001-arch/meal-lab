@@ -85,19 +85,20 @@ meal-lab/
 ├── js/widgets.js              공용 조리 도우미 (타이머·조리 모드·화면 꺼짐 방지·준비물 체크·찜/해먹음·공유)
 ├── js/analytics.js            비공개 집계 (GA4·Clarity 슬롯, ID 비면 완전 무동작)
 ├── data/meals.json            ★ 모든 콘텐츠 (생성물)
-├── images/dishes/{slug}.jpg   대표 요리 사진 103장 (800~1000px · 3:2 · 무료 라이선스 실사 98 + 자체 생성 5)
-├── images/steps/{slug}-{1..4}.jpg  레시피 전용 조리 단계 컷 56장 (480×320)
-├── images/steps/shared/{동작}.jpg  공용 조리 동작 컷 12장 (480×320)
-├── preview.html               단일 파일 빌드 (서버 없이 열기, 3.44MB)
+├── images/dishes/{slug}.webp   대표 요리 사진 103장 (800×534 · 3:2 · WebP q65 · 무료 라이선스 실사 98 + 자체 생성 5)
+├── images/steps/{slug}-{1..4}.webp  레시피 전용 조리 단계 컷 56장 (480×320 · WebP)
+├── images/steps/shared/{동작}.webp  공용 조리 동작 컷 12장 (480×320 · WebP)
+├── preview.html               단일 파일 빌드 (서버 없이 열기, 8.8MB)
 ├── tools/build_data.py        meals.json 생성기 (영양 계산·타이머·준비물·복구/주의·팩 환산·알레르기)
 ├── tools/build_site.py        정적 페이지·sitemap 생성기
 ├── tools/gen_images.py        이미지 생성 (images CLI, 중단 후 재개 가능)
 ├── tools/optimize_images.py   원본 PNG → 웹용 JPEG
+tools/convert_webp.py          웹용 JPEG → WebP 경량화 (800×534 / 480×320, 파일이 크면 품질 자동 하향)
 ├── data/image_credits.json    실사 사진 출처·라이선스·원본 URL
 ├── tools/photo_search*.py     Commons·Pexels 실사 사진 검색·후보 수집
 ├── tools/photo_apply*.py      선별 사진 1800px 다운로드 → 1000×667 크롭·저장
 ├── tools/build_preview.py     index+css+js+json+이미지 → preview.html
-├── tools/validate.py          데이터·페이지 전수 검사 (28,268항목)
+├── tools/validate.py          데이터·페이지 전수 검사 (28,275항목)
 ├── tools/verify_browser.py    브라우저 전수 검증 + 스크린샷
 └── tools/screens.py           화면 캡처만 빠르게 (개발용)
 ```
@@ -158,8 +159,8 @@ v4에서 새 레시피가 자동으로 받는 것은 아래와 같습니다.
 | `rescue` / `caution` | **자동이 아님** — 아래 `RESCUE` / `CAUTION` 딕셔너리에 slug별로 적는다(검증기가 1~2개를 요구) |
 
 - `RESCUE` 는 `(상황, 대처)` 튜플 1~2개, `CAUTION` 은 주의 문장 1~2개입니다.
-- `"own": True` 를 넣으면 `images/steps/{slug}-{n}.jpg` 전용 컷을 씁니다(지금은 기존 14종).
-- 그 외에는 `images/steps/shared/{동작}.jpg` 12종을 조리 단계에 맞춰 매칭합니다 → **새 레시피마다 단계 컷 4장을 만들지 않아도 깨지는 이미지가 0건**입니다.
+- `"own": True` 를 넣으면 `images/steps/{slug}-{n}.webp` 전용 컷을 씁니다(지금은 기존 14종).
+- 그 외에는 `images/steps/shared/{동작}.webp` 12종을 조리 단계에 맞춰 매칭합니다 → **새 레시피마다 단계 컷 4장을 만들지 않아도 깨지는 이미지가 0건**입니다.
 - 새 재료(식품)를 쓰면 `FOOD`(100g당 kcal·단백질·지방·탄수·당류)에 값을 추가합니다. 검증기가 이 표로 영양을 다시 계산해 저장값과 대조합니다.
 
 ### 태그·FAQ·영양 검증 규칙 (자동)
@@ -182,7 +183,7 @@ v4에서 새 레시피가 자동으로 받는 것은 아래와 같습니다.
 | 개별 URL | `recipes/{slug}.html` — 레시피 1종 = HTML 1장 (JS 없이도 전체 내용 표시) |
 | title | `{요리명} 레시피 — {목적} {kcal}kcal·{시간}` |
 | description | 부제 + 열량·단백질·당류 + 태그 (60~160자) |
-| canonical / OG | 페이지마다 자기 URL·이미지 (`images/dishes/{slug}.jpg`) |
+| canonical / OG | 페이지마다 자기 URL·이미지 (`images/dishes/{slug}.webp`) |
 | JSON-LD | `Recipe`(재료·단계·영양·시간) + `FAQPage`(2~3문항) + `BreadcrumbList` |
 | 허브 | 목적·재료·상황·도구별 `CollectionPage` + `ItemList` + `FAQPage` |
 | 내부 링크 | 레시피 ↔ 허브(빵부스러기·태그) ↔ 관련 레시피 3장, 메인 하단 전체 목록 |
@@ -193,7 +194,7 @@ v4에서 새 레시피가 자동으로 받는 것은 아래와 같습니다.
 ## 6. 검증
 
 ```bash
-python3 tools/validate.py        # 데이터·이미지·페이지·링크·JSON-LD·계량/집계 전수 (28,268항목)
+python3 tools/validate.py        # 데이터·이미지·페이지·링크·JSON-LD·계량/집계 전수 (28,275항목)
 python3 tools/verify_browser.py  # 61페이지 순회 + 메인 인터랙션 + v5 기능 + 스크린샷
 ```
 
