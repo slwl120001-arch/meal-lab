@@ -86,11 +86,13 @@ meal-lab/
 ├── js/analytics.js            비공개 집계 (GA4·Clarity 슬롯, ID 비면 완전 무동작)
 ├── data/meals.json            ★ 모든 콘텐츠 (생성물)
 ├── images/dishes/{slug}.webp   대표 요리 사진 103장 (800×534 · 3:2 · WebP q65 · 무료 라이선스 실사 98 + 자체 생성 5)
+├── images/og/{slug}.jpg       og:image 공유 썸네일 103장 + main.jpg (600×400 · JPEG q55 · 카카오톡용)
 ├── images/steps/{slug}-{1..4}.webp  레시피 전용 조리 단계 컷 56장 (480×320 · WebP)
 ├── images/steps/shared/{동작}.webp  공용 조리 동작 컷 12장 (480×320 · WebP)
 ├── preview.html               단일 파일 빌드 (서버 없이 열기, 8.8MB)
 ├── tools/build_data.py        meals.json 생성기 (영양 계산·타이머·준비물·복구/주의·팩 환산·알레르기)
-├── tools/build_site.py        정적 페이지·sitemap 생성기
+├── tools/build_site.py        정적 페이지·sitemap 생성기 (시작 시 build_og 로 OG JPEG 자동 생성)
+├── tools/build_og.py          og:image 용 600×400 JPEG 생성·고아 삭제
 ├── tools/gen_images.py        이미지 생성 (images CLI, 중단 후 재개 가능)
 ├── tools/optimize_images.py   원본 PNG → 웹용 JPEG
 tools/convert_webp.py          웹용 JPEG → WebP 경량화 (800×534 / 480×320, 파일이 크면 품질 자동 하향)
@@ -183,7 +185,7 @@ v4에서 새 레시피가 자동으로 받는 것은 아래와 같습니다.
 | 개별 URL | `recipes/{slug}.html` — 레시피 1종 = HTML 1장 (JS 없이도 전체 내용 표시) |
 | title | `{요리명} 레시피 — {목적} {kcal}kcal·{시간}` |
 | description | 부제 + 열량·단백질·당류 + 태그 (60~160자) |
-| canonical / OG | 페이지마다 자기 URL·이미지 (`images/dishes/{slug}.webp`) |
+| canonical / OG | 페이지마다 자기 URL·이미지. og:image 는 카톡·SNS용 `images/og/{slug}.jpg`(600×400 JPEG q55), 본문 사진은 WebP |
 | JSON-LD | `Recipe`(재료·단계·영양·시간) + `FAQPage`(2~3문항) + `BreadcrumbList` |
 | 허브 | 목적·재료·상황·도구별 `CollectionPage` + `ItemList` + `FAQPage` |
 | 내부 링크 | 레시피 ↔ 허브(빵부스러기·태그) ↔ 관련 레시피 3장, 메인 하단 전체 목록 |
@@ -194,7 +196,7 @@ v4에서 새 레시피가 자동으로 받는 것은 아래와 같습니다.
 ## 6. 검증
 
 ```bash
-python3 tools/validate.py        # 데이터·이미지·페이지·링크·JSON-LD·계량/집계 전수 (28,275항목)
+python3 tools/validate.py        # 데이터·이미지·페이지·링크·JSON-LD·계량/집계·OG 썸네일 전수 (28,625항목)
 python3 tools/verify_browser.py  # 61페이지 순회 + 메인 인터랙션 + v5 기능 + 스크린샷
 ```
 
