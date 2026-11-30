@@ -3,22 +3,33 @@
 목적(**건강식 / 다이어트식**) × 재료(**7종**) × 상황·조리도구로 레시피를 골라
 1인분 영양·재료 구매 링크·조리 단계(**단계별 타이머**)·준비물·실패 복구·자주 묻는 질문·밀키트까지 한 화면에서 보는 정적 사이트입니다.
 
-- **레시피 100종** (건강식 50 · 다이어트식 50, 7재료)
-- **개별 정적 페이지 100장** `recipes/{slug}.html` — Recipe·FAQ·Breadcrumb JSON-LD, OG 태그, 자기 canonical
+- **레시피 103종** (건강식 50 · 다이어트식 53, 7재료)
+- **개별 정적 페이지 103장** `recipes/{slug}.html` — Recipe·FAQ·Breadcrumb JSON-LD, OG 태그, 자기 canonical
 - **허브 17장** — 목적 2 · 재료 7 · 상황 4 · 도구 4 (`goals/` `ingredients/` `situations/` `equipment/`)
 - **다중 필터 + 실시간 검색** — 목적 / 재료(**다중 선택 OR·AND**) / 상황(고단백·혈당저당·저염담백·10분컷) / 도구(프라이팬·에어프라이어·전자레인지·볼노볼) / 정렬
 - 빌드 도구 없이 **순수 HTML + CSS + ES6 JS + JSON**. 폴더째 올리면 GitHub Pages / Cloudflare Pages에서 그대로 동작
+
+## 2026-11-30 트렌드 3종 추가 (100 → 103)
+
+`빌드 도구로 넣은 추가분` — 마녀스프 다이어트 · 곤약면 파스타 · 오이 김밥(모두 다이어트식).
+
+| 항목 | 내용 |
+|---|---|
+| 데이터 | `build_data.py` 에 `meal()` 3건 + 신규 재료 9종(실곤약면·칵테일새우·파르미지아노 치즈·바질·사과·토마토퓨레·김밥용 김·월계수잎·식초)을 식품성분표 값으로 추가. `version` 5.0.0 → 5.1.0 |
+| 사진 | Wikimedia Commons 실사 3장(마녀스프 CC BY-SA 4.0 Silar · 곤약면 CC BY-SA 2.0 Craig Dugas · 김밥 CC0 changupn). 800×534 경량화, `image_credits.json` 98건 |
+| 영상 | `oembed` 200 3편 — 므나므나(마녀스프) · 최블링의 다이어트키친(곤약파스타) · 찜밥상(오이김밥) |
+| 제휴 | 재료 행 692개 전부 `rocket_wow + salePriceAsc + lptag=AF4983873`, 신규 밀키트 3종도 같은 파라미터의 검색 링크 |
 
 ## v7에서 더한 것 (100종 확장 · 신규 58종 실사·실영상·실링크)
 
 | # | 기능 | 구현 |
 |---|---|---|
 | 1 | **레시피 100종** | 건강식 50 + 다이어트식 50. 신규 58종은 닭고기 10 · 돼지소고기 8 · 생선 8 · 달걀 8 · 두부콩 8 · 요거트 8 · 버섯채소 8. 모든 항목이 v6 스키마(영양·타이머·준비물·복구·주의·알레르기·팩 환산·FAQ)를 그대로 갖춤 |
-| 2 | **신규 실사 사진 58장** | Wikimedia Commons의 CC0·PD·CC BY·CC BY-SA만 사용. 후보 컨택트시트 육안 선별 → 3:2 크롭(1000×667, 목록은 900×600로 경량화) → `image_credits.json` 95건 · `credits.html` 95장 |
-| 3 | **유튜브 실영상 100/100** | `data/youtube_links.json` 신규 58편 추가, `oembed` 200 확인 |
-| 4 | **쿠팡 파트너스 실링크 100/100** | 밀키트 100종은 `link.coupang.com` 단축 링크 유지, 재료 행 658개는 전부 `lptag=AF4983873` 추적 태그가 붙은 검색 링크 |
+| 2 | **신규 실사 사진 58장** | Wikimedia Commons의 CC0·PD·CC BY·CC BY-SA만 사용. 후보 컨택트시트 육안 선별 → 3:2 크롭(1000×667, 목록은 900×600로 경량화) → `image_credits.json` 98건 · `credits.html` 98장 |
+| 3 | **유튜브 실영상 103/103** | `data/youtube_links.json` 신규 58편 추가, `oembed` 200 확인 |
+| 4 | **쿠팡 파트너스 실링크 103/103** | 밀키트 103종은 `link.coupang.com` 단축 링크(신규 3종은 같은 파라미터의 검색 링크), 재료 행 692개는 전부 `lptag=AF4983873` 추적 태그가 붙은 검색 링크 |
 | 4-1 | **재료 658행 로켓배송 최저가 링크** | 주재료·부재료·양념 구분 없이 전 행에 `filterType=rocket_wow`(로켓배송) + `sorter=salePriceAsc`(낮은가격순) + `lptag=AF4983873`. 쿠팡 파트너스 간편 링크는 검색 URL의 정렬·필터 파라미터를 떨어뜨려서(302 목적지에 `sorter`·`filterType` 없음) 추적 파라미터를 붙인 직접 URL을 쓴다 |
-| 5 | **검증** | `validate.py` **27,315항목 0실패**(경고 1: 조합별 편차). 라이브: sitemap 119 URL 200 · 콘솔오류 0 · 이미지 깨짐 0, 건강식 50·다이어트식 50 카운트 확인. 기록 `VERIFY_100.md` |
+| 5 | **검증** | `validate.py` **28,268항목 0실패**(경고 1: 조합별 편차). 라이브: sitemap 122 URL 200 · 콘솔오류 0 · 이미지 깨짐 0, 건강식 50·다이어트식 53 카운트 확인. 기록 `VERIFY_100.md`·`VERIFY_103.md` |
 
 ## v6에서 더한 것 (첫 로딩 1초 컷 · 실제 제휴 링크)
 
@@ -62,7 +73,7 @@
 ```
 meal-lab/
 ├── index.html                 메인 (필터·검색·카드 그리드·상세 뷰·플래너)  ← catalog 블록은 빌드가 갱신
-├── recipes/{slug}.html        레시피 100장 (자동 생성)
+├── recipes/{slug}.html        레시피 103장 (자동 생성)
 ├── recipes/index.html         전체 레시피 목록 (자동 생성)
 ├── goals/{id}.html            목적 허브 2장 (자동 생성)
 ├── ingredients/{id}.html      재료 허브 7장 (자동 생성)
@@ -74,7 +85,7 @@ meal-lab/
 ├── js/widgets.js              공용 조리 도우미 (타이머·조리 모드·화면 꺼짐 방지·준비물 체크·찜/해먹음·공유)
 ├── js/analytics.js            비공개 집계 (GA4·Clarity 슬롯, ID 비면 완전 무동작)
 ├── data/meals.json            ★ 모든 콘텐츠 (생성물)
-├── images/dishes/{slug}.jpg   대표 요리 사진 100장 (900×600 · 무료 라이선스 실사 95 + 자체 생성 5)
+├── images/dishes/{slug}.jpg   대표 요리 사진 103장 (800~1000px · 3:2 · 무료 라이선스 실사 98 + 자체 생성 5)
 ├── images/steps/{slug}-{1..4}.jpg  레시피 전용 조리 단계 컷 56장 (480×320)
 ├── images/steps/shared/{동작}.jpg  공용 조리 동작 컷 12장 (480×320)
 ├── preview.html               단일 파일 빌드 (서버 없이 열기, 3.44MB)
@@ -86,7 +97,7 @@ meal-lab/
 ├── tools/photo_search*.py     Commons·Pexels 실사 사진 검색·후보 수집
 ├── tools/photo_apply*.py      선별 사진 1800px 다운로드 → 1000×667 크롭·저장
 ├── tools/build_preview.py     index+css+js+json+이미지 → preview.html
-├── tools/validate.py          데이터·페이지 전수 검사 (27,315항목)
+├── tools/validate.py          데이터·페이지 전수 검사 (28,268항목)
 ├── tools/verify_browser.py    브라우저 전수 검증 + 스크린샷
 └── tools/screens.py           화면 캡처만 빠르게 (개발용)
 ```
@@ -175,14 +186,14 @@ v4에서 새 레시피가 자동으로 받는 것은 아래와 같습니다.
 | JSON-LD | `Recipe`(재료·단계·영양·시간) + `FAQPage`(2~3문항) + `BreadcrumbList` |
 | 허브 | 목적·재료·상황·도구별 `CollectionPage` + `ItemList` + `FAQPage` |
 | 내부 링크 | 레시피 ↔ 허브(빵부스러기·태그) ↔ 관련 레시피 3장, 메인 하단 전체 목록 |
-| sitemap | 119개 URL(메인·목록·레시피 100·허브 17) + lastmod |
+| sitemap | 122개 URL(메인·목록·레시피 103·허브 17) + lastmod |
 | robots | 전체 허용 + sitemap 위치 |
 | 메인 | `WebSite` + `SearchAction`, 하단 크롤러용 전체 목록(스크립트 없이 링크 노출) |
 
 ## 6. 검증
 
 ```bash
-python3 tools/validate.py        # 데이터·이미지·페이지·링크·JSON-LD·계량/집계 전수 (27,315항목)
+python3 tools/validate.py        # 데이터·이미지·페이지·링크·JSON-LD·계량/집계 전수 (28,268항목)
 python3 tools/verify_browser.py  # 61페이지 순회 + 메인 인터랙션 + v5 기능 + 스크린샷
 ```
 

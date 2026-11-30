@@ -853,5 +853,32 @@
   "license": "CC BY-SA 2.0",
   "author": "Wikimedia Commons contributor",
   "desc": ""
+ },
+ "magic-soup": {
+  "file": "images/dishes/magic-soup.jpg",
+  "source": "Wikimedia Commons",
+  "title": "La soupe aux choux (02022 0015).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:02022_0015_La_soupe_aux_choux.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Silar",
+  "desc": "양배추·당근·감자·토마토·월계수잎이 들어간 주황빛 채소 스프(원제 Cabbage Soup). 마녀스프 구성과 가장 가까운 실사 사진."
+ },
+ "konjac-pasta": {
+  "file": "images/dishes/konjac-pasta.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Shirataki noodle dish.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shirataki_noodle_dish.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Craig Dugas",
+  "desc": "채소와 함께 볶아낸 실곤약면 근접 컷. 원본 https://www.flickr.com/photos/crd/2394403625/"
+ },
+ "cucumber-gimbap": {
+  "file": "images/dishes/cucumber-gimbap.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Gimbap (pixabay).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gimbap_(pixabay).jpg",
+  "license": "CC0",
+  "author": "changupn (Pixabay)",
+  "desc": "흰 접시에 담긴 김밥 단면. 오이 김밥 전용 실사가 없어 김밥 대표컷으로 사용."
  }
 }
