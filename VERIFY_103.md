@@ -24,7 +24,7 @@
 | `konjac-pasta` | Wikimedia Commons `Shirataki noodle dish.jpg` | CC BY-SA 2.0 | Craig Dugas | 2121×1698 | 800×534 · 40KB |
 | `cucumber-gimbap` | Wikimedia Commons `Gimbap (pixabay).jpg` | CC0 | changupn (Pixabay) | 2696×1961 | 800×534 · 63KB |
 
-`data/image_credits.json` 98건 · `credits.html` 98장. 3:2 크롭 · progressive JPEG · 전체 이미지 용량 7.98MB(한도 8MB).
+`data/image_credits.json` 98건 · `credits.html` 98장. 3:2 크롭 · 800×534 · progressive JPEG · 전체 이미지 용량 7.98MB(한도 8MB). 김밥 사진은 3:2 크롭 방향을 고쳐 좌우 검은 여백을 제거했다.
 
 ## 3. 유튜브 · 제휴 링크
 
@@ -52,5 +52,6 @@ python3 tools/validate.py      # 검사 28,268항목 · 실패 0 (경고 1: 조�
 | sitemap 전수 122 URL | 전부 HTTP 200 |
 | 쿠팡 버튼 파라미터 누락 | 0 (마녀스프 15 · 곤약 12 · 김밥 7) |
 | 쿠팡 '연결 대기' 톤 | 0 (커넥트 버튼은 기존 사이트와 같이 대기 톤) |
-| 화면 | 제목·영양·재료·타이머·준비물·FAQ·유튜브·밀키트 모두 렌더, 콘솔 오류 0 |
-| 메인 | 카드·전체 목록에 3종 노출, "전체 레시피 103종" 표기 |
+| 화면 | 제목·영양·재료·조리 단계 타이머·준비물·알레르기 배지·FAQ·유튜브·밀키트 모두 렌더, 끊어진 이미지 0(대표 이미지 53장 decode 확인) |
+| 기능 | 메인 검색에 `마녀스프` 입력 시 `다이어트식 · '마녀스프' 1가지 · 평균 313 kcal`로 필터됨 |
+| 메인 | 카드·전체 목록에 3종 노출, 제목·설명·푸터 "전체 레시피 103종" 표기 |
