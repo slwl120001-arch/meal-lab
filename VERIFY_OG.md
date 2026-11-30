@@ -1,0 +1,67 @@
+# OG 이미지(카카오톡 공유 썸네일) 검증 — 2026-11-30
+
+## 왜
+
+레시피 사진을 WebP(800×534)로 경량화한 뒤, 카카오톡이 `og:image` WebP를 읽지 못해
+공유 미리보기 썸네일이 비어 보였다. 본문 사진은 WebP 그대로 두고, `og:image`·`twitter:image`
+만 카카오톡이 읽는 **소형 JPEG**로 따로 만들었다.
+
+## 생성물
+
+| 항목 | 값 |
+|---|---|
+| 파일 | `images/og/{slug}.jpg` 103장 + `images/og/main.jpg` 1장 = 104장 |
+| 규격 | 600×400 (3:2 가운데 크롭) · JPEG progressive · q55 (48KB 초과 시 q52→q50) |
+| 용량 | 총 2.65MB · 장당 평균 26.1KB · 최소 9.0KB · 최대 45.6KB |
+| 원본 | `images/dishes/{slug}.webp` 그대로 (본문·카드 사진 변경 없음) |
+
+계획서의 “장당 8~12KB·총 ~1MB”는 단색 위주 그림 기준 추정이었다. 음식 실사 사진을
+600×400 JPEG로 저장하면 q50에서도 장당 20~30KB가 나온다. 화질을 지키려 품질을 더
+낮추지 않았고, 대신 이미지 총용량 한도를 WebP 4.83MB + OG 2.65MB = 7.48MB를 덮는
+**8MB**로 잡았다(기존 6MB).
+
+## 자동화
+
+- `tools/build_og.py` — `data/meals.json`의 모든 레시피에 대해 OG JPEG를 생성하고,
+  원본 WebP보다 오래된 파일만 다시 만든다. 대표 사진이 없는 레시피는 즉시 중단.
+  레시피 목록에 없는 고아 `.jpg`는 삭제.
+- `tools/build_site.py` — 시작할 때 `build_og.build(data)`를 먼저 실행한 뒤 페이지를 쓴다.
+  앞으로 새 식단을 `build_data.py`에 추가하고 `build_site.py`를 돌리면 `images/og/`도
+  같이 생기고 `og:image`가 자동으로 그 JPEG를 가리킨다.
+- 메타: 모든 페이지(레시피·허브·목록·사진 출처)에
+  `og:image:type=image/jpeg` · `og:image:width=600` · `og:image:height=400` · `og:image:alt=페이지 제목`.
+  메인 `index.html`은 정적 head에 `images/og/main.jpg`와 `twitter:image`를 함께 넣었다.
+
+## 검증 (`python3 tools/validate.py`)
+
+검사 항목 28,625개 · 통과 28,625 · **오류 0건**
+
+추가·변경한 검사:
+
+- `OG 썸네일 참조=파일 104장` — 대표 사진 103 + main.jpg와 `images/og/` 파일이 1:1
+- `OG 썸네일 JPEG 600×400` — 104장 전부 PIL로 포맷·크기 확인
+- `OG 장당 48KB 이하`
+- `이미지 총용량 8MB 이하 (WebP+OG)` → 7.48MB (WebP 4.83 + OG 2.65)
+- 레시피 103 · 허브 17 페이지: `og:image`가 `/images/og/{slug}.jpg`인지, 그 파일이 실제 있는지,
+  규격 메타 3종이 있는지, `.webp`가 아닌지
+- index: `og:image`=`/images/og/main.jpg` + 파일 존재 + `twitter:image`
+
+빌드 순서: `build_site.py` → `build_preview.py`(8.83MB) → `validate.py` — 모두 통과.
+
+## 배포·라이브 확인
+
+- 커밋 `89e6ba4` → `main` 푸시, GitHub Pages `built` 확인.
+- 라이브 HTML 7개(메인·레시피 2·허브 2·레시피 목록·사진 출처)에서 `og:image`가 모두
+  `https://slwl120001-arch.github.io/meal-lab/images/og/*.jpg`, `og:image:type=image/jpeg`,
+  `width=600` 확인.
+- JPEG URL 5건 직접 요청: 전부 `HTTP 200` · `Content-Type: image/jpeg` · 로컬 파일과 바이트 일치.
+  - `main.jpg` 27,283B · `beef-steak.jpg` 41,185B · `salmon-avocado-salad.jpg` 29,825B ·
+    `chicken-broccoli-stirfry.jpg` 27,283B · `beef-bean-sprout-stirfry.jpg` 24,573B
+
+## 남은 것
+
+- 카카오톡은 공유 시 썸네일을 캐시한다. 이미 공유한 링크는 예전(빈 썸네일) 캐시가 남을 수 있다.
+  카카오 디버거(developers.kakao.com/tool/debugger/shared)에 URL을 넣고 캐시를 초기화하거나,
+  새 링크로 공유하면 새 JPEG가 쓰인다.
+- 이미지가 15장 이상 늘어 총용량이 8MB에 가까워지면 `validate.py`의 한도를 다시 조정해야 한다
+  (레시피 1종당 WebP ~45KB + OG ~26KB).
