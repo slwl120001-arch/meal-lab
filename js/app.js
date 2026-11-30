@@ -328,14 +328,19 @@
     return '<span class="buy__emoji">' + esc(s) + "</span>";
   }
 
+  function isAffiliateCoupang(href) {
+    // lptag 파라미터 또는 단일 상품 단축 링크(link.coupang.com/a/)는 제휴 링크
+    return href.indexOf("lptag=") >= 0 || href.indexOf("https://link.coupang.com/a/") === 0;
+  }
+
   function brandHref(kind, it) {
     var direct = kind === "coupang" ? it.coupangUrl : it.connectUrl;
-    if (direct) return { href: direct, pending: kind === "coupang" ? !/lptag=/.test(direct) : false };
+    if (direct) return { href: direct, pending: kind === "coupang" ? !isAffiliateCoupang(direct) : false };
     var cfg = DATA.buy || {};
     var tpl = (kind === "coupang" ? cfg.coupangUrl : cfg.connectUrl) || "";
     var href = tpl.replace("{query}", encodeURIComponent(it.name));
     // 쿠팡 검색 링크도 파트너스 태그(lptag)가 붙어 있으면 제휴 링크로 본다
-    return { href: href, pending: kind === "coupang" ? href.indexOf("lptag=") < 0 : true };
+    return { href: href, pending: kind === "coupang" ? !isAffiliateCoupang(href) : true };
   }
 
   function amountText(it, s) {

@@ -445,24 +445,24 @@
         "url": "https://link.coupang.com/a/i5x94bGsuq"
       },
       "image": {
-        "src": "images/dishes/chicken-broccoli-stirfry.jpg",
+        "src": "images/dishes/chicken-broccoli-stirfry.webp",
         "alt": "닭가슴살 브로콜리 들기름 볶음과 잡곡밥"
       },
       "stepImages": [
         {
-          "src": "images/steps/chicken-broccoli-stirfry-1.jpg",
+          "src": "images/steps/chicken-broccoli-stirfry-1.webp",
           "alt": "닭가슴살 밑간하기"
         },
         {
-          "src": "images/steps/chicken-broccoli-stirfry-2.jpg",
+          "src": "images/steps/chicken-broccoli-stirfry-2.webp",
           "alt": "들기름 두르고 닭고기 굽기"
         },
         {
-          "src": "images/steps/chicken-broccoli-stirfry-3.jpg",
+          "src": "images/steps/chicken-broccoli-stirfry-3.webp",
           "alt": "브로콜리·양파 넣고 볶기"
         },
         {
-          "src": "images/steps/chicken-broccoli-stirfry-4.jpg",
+          "src": "images/steps/chicken-broccoli-stirfry-4.webp",
           "alt": "들기름·통깨로 마무리"
         }
       ],
@@ -474,7 +474,7 @@
           "unit": "g",
           "measure": null,
           "visual": "🍗",
-          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "coupangUrl": "https://link.coupang.com/a/i5Ps71ZQLk",
           "connectUrl": "",
           "market": "닭가슴살 600g 1팩",
           "pack": {
@@ -743,24 +743,24 @@
         "url": "https://link.coupang.com/a/i5yaHtqnD2"
       },
       "image": {
-        "src": "images/dishes/chicken-seaweed-soup.jpg",
+        "src": "images/dishes/chicken-seaweed-soup.webp",
         "alt": "닭가슴살 미역국과 잡곡밥"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "불린 미역 헹궈 물기 짜기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "참기름에 미역 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "냄비에 물 붓고 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장으로 간해 그릇에 담기"
         }
       ],
@@ -1020,24 +1020,24 @@
         "url": "https://link.coupang.com/a/i5ybnkwjEi"
       },
       "image": {
-        "src": "images/dishes/chicken-tomato-stew.jpg",
+        "src": "images/dishes/chicken-tomato-stew.webp",
         "alt": "닭가슴살 토마토 채소 스튜"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "닭가슴살과 채소 깍둑썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "양파·마늘 볶아 향 내기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "토마토 넣고 졸이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "그릇에 담아 완성"
         }
       ],
@@ -1296,24 +1296,24 @@
         "url": "https://link.coupang.com/a/i5DoNDcYY8"
       },
       "image": {
-        "src": "images/dishes/chicken-curry.jpg",
+        "src": "images/dishes/chicken-curry.webp",
         "alt": "닭가슴살 감자 카레와 잡곡밥"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "닭가슴살과 채소 깍둑썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "닭가슴살 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "채소 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "카레 풀어 담기"
         }
       ],
@@ -1571,24 +1571,24 @@
         "url": "https://link.coupang.com/a/i5Dp5FwsU0"
       },
       "image": {
-        "src": "images/dishes/chicken-tteokgalbi.jpg",
+        "src": "images/dishes/chicken-tteokgalbi.webp",
         "alt": "닭가슴살 떡갈비와 양배추 쌈"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "닭가슴살 다지기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "두부 섞어 반죽"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "납작하게 굽기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "양배추와 담기"
         }
       ],
@@ -1866,24 +1866,24 @@
         "url": "https://link.coupang.com/a/i5Drexqw7U"
       },
       "image": {
-        "src": "images/dishes/chicken-fried-rice.jpg",
+        "src": "images/dishes/chicken-fried-rice.webp",
         "alt": "닭가슴살 채소 볶음밥"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "닭가슴살과 채소 썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "닭가슴살 볶기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "밥 넣고 볶기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "달걀 넣어 마무리"
         }
       ],
@@ -2165,24 +2165,24 @@
         "url": "https://link.coupang.com/a/i5DsJnvyOO"
       },
       "image": {
-        "src": "images/dishes/chicken-radish-soup.jpg",
+        "src": "images/dishes/chicken-radish-soup.webp",
         "alt": "닭가슴살 무국과 잡곡밥"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "무와 닭가슴살 썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "닭가슴살 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "무 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장으로 간해 담기"
         }
       ],
@@ -2441,24 +2441,24 @@
         "url": "https://link.coupang.com/a/i5DtPszh3A"
       },
       "image": {
-        "src": "images/dishes/chicken-mushroom-soup.jpg",
+        "src": "images/dishes/chicken-mushroom-soup.webp",
         "alt": "닭가슴살 표고 버섯 수프"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "닭가슴살과 버섯 썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "버섯 볶아 향 내기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "물 붓고 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "우유 넣어 데우기"
         }
       ],
@@ -2736,24 +2736,24 @@
         "url": "https://link.coupang.com/a/i5yb5zXpNQ"
       },
       "image": {
-        "src": "images/dishes/chicken-steak.jpg",
+        "src": "images/dishes/chicken-steak.webp",
         "alt": "닭가슴살 스테이크와 버섯 구이"
       },
       "stepImages": [
         {
-          "src": "images/steps/chicken-steak-1.jpg",
+          "src": "images/steps/chicken-steak-1.webp",
           "alt": "닭가슴살 편썰어 밑간"
         },
         {
-          "src": "images/steps/chicken-steak-2.jpg",
+          "src": "images/steps/chicken-steak-2.webp",
           "alt": "팬에 앞뒤로 굽기"
         },
         {
-          "src": "images/steps/chicken-steak-3.jpg",
+          "src": "images/steps/chicken-steak-3.webp",
           "alt": "버섯·방울토마토 굽기"
         },
         {
-          "src": "images/steps/chicken-steak-4.jpg",
+          "src": "images/steps/chicken-steak-4.webp",
           "alt": "레몬즙 뿌려 담기"
         }
       ],
@@ -3011,24 +3011,24 @@
         "url": "https://link.coupang.com/a/i5ycJiWPrE"
       },
       "image": {
-        "src": "images/dishes/chicken-airfryer.jpg",
+        "src": "images/dishes/chicken-airfryer.webp",
         "alt": "닭가슴살 에어프라이어 구이와 구운 채소"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "닭가슴살 양념해 재우기"
         },
         {
-          "src": "images/steps/shared/airfryer.jpg",
+          "src": "images/steps/shared/airfryer.webp",
           "alt": "에어프라이어 바스켓에 넣기"
         },
         {
-          "src": "images/steps/shared/airfryer.jpg",
+          "src": "images/steps/shared/airfryer.webp",
           "alt": "뒤집어 채소와 함께 굽기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "레몬 뿌려 담기"
         }
       ],
@@ -3288,24 +3288,24 @@
         "url": "https://link.coupang.com/a/i5ydtaKSLA"
       },
       "image": {
-        "src": "images/dishes/chicken-microwave-steam.jpg",
+        "src": "images/dishes/chicken-microwave-steam.webp",
         "alt": "닭가슴살 브로콜리 전자레인지 찜"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "닭가슴살·브로콜리 썰어 담기"
         },
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "물 붓고 랩 덮기"
         },
         {
-          "src": "images/steps/shared/microwave.jpg",
+          "src": "images/steps/shared/microwave.webp",
           "alt": "전자레인지에 돌리기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장 소스 끼얹기"
         }
       ],
@@ -3566,24 +3566,24 @@
         "url": "https://link.coupang.com/a/i5DvaHgiYK"
       },
       "image": {
-        "src": "images/dishes/chicken-cucumber-naengchae.jpg",
+        "src": "images/dishes/chicken-cucumber-naengchae.webp",
         "alt": "닭가슴살 오이 겨자 냉채"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/microwave.jpg",
+          "src": "images/steps/shared/microwave.webp",
           "alt": "닭가슴살 전자레인지에 익히기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "오이 어슷 썰기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "겨자 소스 만들기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "볼에 담아 버무리기"
         }
       ],
@@ -3843,24 +3843,24 @@
         "url": "https://link.coupang.com/a/i5DwIYYbxA"
       },
       "image": {
-        "src": "images/dishes/chicken-skewer.jpg",
+        "src": "images/dishes/chicken-skewer.webp",
         "alt": "닭가슴살 파프리카 꼬치 구이"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "닭가슴살 밑간하기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "채소와 번갈아 꿰기"
         },
         {
-          "src": "images/steps/shared/airfryer.jpg",
+          "src": "images/steps/shared/airfryer.webp",
           "alt": "에어프라이어에 굽기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "레몬 뿌려 담기"
         }
       ],
@@ -4118,24 +4118,24 @@
         "url": "https://link.coupang.com/a/i5DxThBEAe"
       },
       "image": {
-        "src": "images/dishes/chicken-tofu-patty.jpg",
+        "src": "images/dishes/chicken-tofu-patty.webp",
         "alt": "닭가슴살 두부 패티와 양상추"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "닭가슴살 다지고 두부 물기 빼기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "반죽 버무려 두기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "약불에 앞뒤로 굽기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "양상추에 싸기"
         }
       ],
@@ -4374,24 +4374,24 @@
         "url": "https://link.coupang.com/a/i5DyM1C1im"
       },
       "image": {
-        "src": "images/dishes/chicken-cabbage-ssam.jpg",
+        "src": "images/dishes/chicken-cabbage-ssam.webp",
         "alt": "닭가슴살 양배추 쌈"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "닭가슴살과 양배추 준비"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "마늘과 함께 볶기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "당근 넣고 볶기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "양배추에 싸기"
         }
       ],
@@ -4423,7 +4423,7 @@
           "unit": "g",
           "measure": null,
           "visual": "🥬",
-          "coupangUrl": "",
+          "coupangUrl": "https://link.coupang.com/a/i5PHJxfzXw",
           "connectUrl": "",
           "market": "양배추 1통",
           "pack": {
@@ -4649,24 +4649,24 @@
         "url": "https://link.coupang.com/a/i5DzVKtiAm"
       },
       "image": {
-        "src": "images/dishes/chicken-tomato-salad.jpg",
+        "src": "images/dishes/chicken-tomato-salad.webp",
         "alt": "닭가슴살 토마토 오이 샐러드"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/microwave.jpg",
+          "src": "images/steps/shared/microwave.webp",
           "alt": "닭가슴살 전자레인지에 익히기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "결 반대로 찢기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "채소 한입 크기로 썰기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "드레싱 끼얹기"
         }
       ],
@@ -4921,24 +4921,24 @@
         "url": "https://link.coupang.com/a/i5yeyz4cDI"
       },
       "image": {
-        "src": "images/dishes/pork-bulgogi.jpg",
+        "src": "images/dishes/pork-bulgogi.webp",
         "alt": "돼지고기 채소 불고기와 잡곡밥"
       },
       "stepImages": [
         {
-          "src": "images/steps/pork-bulgogi-1.jpg",
+          "src": "images/steps/pork-bulgogi-1.webp",
           "alt": "간장·마늘·참기름에 재우기"
         },
         {
-          "src": "images/steps/pork-bulgogi-2.jpg",
+          "src": "images/steps/pork-bulgogi-2.webp",
           "alt": "고기를 팬에 펼쳐 익히기"
         },
         {
-          "src": "images/steps/pork-bulgogi-3.jpg",
+          "src": "images/steps/pork-bulgogi-3.webp",
           "alt": "채소 넣고 볶기"
         },
         {
-          "src": "images/steps/pork-bulgogi-4.jpg",
+          "src": "images/steps/pork-bulgogi-4.webp",
           "alt": "참기름 향 입혀 담기"
         }
       ],
@@ -4950,7 +4950,7 @@
           "unit": "g",
           "measure": null,
           "visual": "🥩",
-          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%8F%BC%EC%A7%80%EA%B3%A0%EA%B8%B0%20%EC%95%9E%EB%8B%A4%EB%A6%AC&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "coupangUrl": "https://link.coupang.com/a/i5PyrjyUeG",
           "connectUrl": "",
           "market": "앞다리 불고기용 500g",
           "pack": {
@@ -5218,24 +5218,24 @@
         "url": "https://link.coupang.com/a/i5yfj2Ubqm"
       },
       "image": {
-        "src": "images/dishes/beef-seaweed-soup.jpg",
+        "src": "images/dishes/beef-seaweed-soup.webp",
         "alt": "소고기 우둔 미역국"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "미역 불려 헹구기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "소고기·마늘 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "물 부어 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "대파 넣고 담기"
         }
       ],
@@ -5494,24 +5494,24 @@
         "url": "https://link.coupang.com/a/i5yfWO7fTE"
       },
       "image": {
-        "src": "images/dishes/pork-kimchi-stew.jpg",
+        "src": "images/dishes/pork-kimchi-stew.webp",
         "alt": "돼지고기 김치찌개와 두부"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "김치와 고기 썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "김치·고기 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "물 부어 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "두부 넣고 마무리"
         }
       ],
@@ -5787,24 +5787,24 @@
         "url": "https://link.coupang.com/a/i5DBlZ8fWD"
       },
       "image": {
-        "src": "images/dishes/beef-mushroom-bulgogi.jpg",
+        "src": "images/dishes/beef-mushroom-bulgogi.webp",
         "alt": "소고기 우둔 버섯 불고기"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "소고기와 버섯 준비"
         },
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "간장에 재우기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "센 불에 고기 굽기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "버섯 넣고 볶기"
         }
       ],
@@ -6063,24 +6063,24 @@
         "url": "https://link.coupang.com/a/i5DCuHn2wS"
       },
       "image": {
-        "src": "images/dishes/pork-soybean-stew.jpg",
+        "src": "images/dishes/pork-soybean-stew.webp",
         "alt": "돼지고기 된장찌개와 두부"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "고기와 채소 썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "고기 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "감자 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "미소 풀어 담기"
         }
       ],
@@ -6360,24 +6360,24 @@
         "url": "https://link.coupang.com/a/i5DDAjC9OS"
       },
       "image": {
-        "src": "images/dishes/pork-pumpkin-braise.jpg",
+        "src": "images/dishes/pork-pumpkin-braise.webp",
         "alt": "돼지고기 앞다리 단호박 조림"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "고기와 단호박 썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "마늘과 고기 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "단호박 넣고 조리기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "잡곡밥과 담기"
         }
       ],
@@ -6637,24 +6637,24 @@
         "url": "https://link.coupang.com/a/i5DEsi5hwy"
       },
       "image": {
-        "src": "images/dishes/beef-radish-soup.jpg",
+        "src": "images/dishes/beef-radish-soup.webp",
         "alt": "소고기 우둔 무국과 잡곡밥"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "소고기와 무 썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "참기름에 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "무 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "대파 넣고 담기"
         }
       ],
@@ -6910,24 +6910,24 @@
         "url": "https://link.coupang.com/a/i5ygv0WBK8"
       },
       "image": {
-        "src": "images/dishes/beef-steak.jpg",
+        "src": "images/dishes/beef-steak.webp",
         "alt": "소고기 우둔 스테이크와 상추 쌈"
       },
       "stepImages": [
         {
-          "src": "images/steps/beef-steak-1.jpg",
+          "src": "images/steps/beef-steak-1.webp",
           "alt": "고기 실온에 두고 밑간"
         },
         {
-          "src": "images/steps/beef-steak-2.jpg",
+          "src": "images/steps/beef-steak-2.webp",
           "alt": "센 불에 앞뒤 굽기"
         },
         {
-          "src": "images/steps/beef-steak-3.jpg",
+          "src": "images/steps/beef-steak-3.webp",
           "alt": "5분 레스팅 후 썰기"
         },
         {
-          "src": "images/steps/beef-steak-4.jpg",
+          "src": "images/steps/beef-steak-4.webp",
           "alt": "상추에 싸서 소스 곁들이기"
         }
       ],
@@ -7184,24 +7184,24 @@
         "url": "https://link.coupang.com/a/i5yhg2hzRk"
       },
       "image": {
-        "src": "images/dishes/beef-bean-sprout-stirfry.jpg",
+        "src": "images/dishes/beef-bean-sprout-stirfry.webp",
         "alt": "소고기 숙주볶음"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "소고기 결 반대로 썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "센 불에 고기 볶기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "숙주 넣고 빠르게 볶기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장 두르고 담기"
         }
       ],
@@ -7479,24 +7479,24 @@
         "url": "https://link.coupang.com/a/i5yibAPuwK"
       },
       "image": {
-        "src": "images/dishes/pork-suyuk.jpg",
+        "src": "images/dishes/pork-suyuk.webp",
         "alt": "돼지고기 앞다리 수육과 상추 쌈"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "고기 핏물 빼기"
         },
         {
-          "src": "images/steps/shared/boil.jpg",
+          "src": "images/steps/shared/boil.webp",
           "alt": "무·미소 넣고 삶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "10분 뜸 들이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "결 반대로 썰어 담기"
         }
       ],
@@ -7752,24 +7752,24 @@
         "url": "https://link.coupang.com/a/i5DFpAzYLk"
       },
       "image": {
-        "src": "images/dishes/pork-eggplant-stirfry.jpg",
+        "src": "images/dishes/pork-eggplant-stirfry.webp",
         "alt": "돼지고기 앞다리 가지 볶음"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "가지 어슷 썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "고기 볶기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "가지 넣고 볶기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장 둘러 담기"
         }
       ],
@@ -8025,24 +8025,24 @@
         "url": "https://link.coupang.com/a/i5DGpY2vtc"
       },
       "image": {
-        "src": "images/dishes/beef-paprika-stirfry.jpg",
+        "src": "images/dishes/beef-paprika-stirfry.webp",
         "alt": "소고기 우둔 파프리카 볶음"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "소고기와 파프리카 썰기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "센 불에 고기 볶기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "파프리카 넣고 볶기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "간장 두르고 마무리"
         }
       ],
@@ -8279,24 +8279,24 @@
         "url": "https://link.coupang.com/a/i5DHJvCZVc"
       },
       "image": {
-        "src": "images/dishes/pork-mushroom-airfryer.jpg",
+        "src": "images/dishes/pork-mushroom-airfryer.webp",
         "alt": "돼지고기 앞다리 버섯 에어프라이어 구이"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "고기 밑간하기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "버섯과 양파 썰기"
         },
         {
-          "src": "images/steps/shared/airfryer.jpg",
+          "src": "images/steps/shared/airfryer.webp",
           "alt": "에어프라이어에 고기 굽기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "버섯 넣어 마무리"
         }
       ],
@@ -8534,24 +8534,24 @@
         "url": "https://link.coupang.com/a/i5DIXrIWbI"
       },
       "image": {
-        "src": "images/dishes/beef-lettuce-muchim.jpg",
+        "src": "images/dishes/beef-lettuce-muchim.webp",
         "alt": "소고기 우둔 상추무침"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/boil.jpg",
+          "src": "images/steps/shared/boil.webp",
           "alt": "소고기 삶기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "결 반대로 찢기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "상추 뜯고 양파 썰기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "양념에 무치기"
         }
       ],
@@ -8813,24 +8813,24 @@
         "url": "https://www.coupang.com/np/search?q=%EB%A7%88%EB%85%80%EC%8A%A4%ED%94%84%20%EB%B0%80%ED%82%A4%ED%8A%B8&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873"
       },
       "image": {
-        "src": "images/dishes/magic-soup.jpg",
+        "src": "images/dishes/magic-soup.webp",
         "alt": "양배추 소고기 토마토 마녀스프 한 그릇"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "양배추·채소 손질하기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "마늘·소고기 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "채소 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "그릇에 담아 완성"
         }
       ],
@@ -8842,7 +8842,7 @@
           "unit": "g",
           "measure": null,
           "visual": "🥬",
-          "coupangUrl": "",
+          "coupangUrl": "https://link.coupang.com/a/i5PHJxfzXw",
           "connectUrl": "",
           "market": "양배추 1통",
           "pack": {
@@ -9246,24 +9246,24 @@
         "url": "https://link.coupang.com/a/i5yi8mvM9l"
       },
       "image": {
-        "src": "images/dishes/salmon-avocado-salad.jpg",
+        "src": "images/dishes/salmon-avocado-salad.webp",
         "alt": "연어구이와 아보카도 샐러드"
       },
       "stepImages": [
         {
-          "src": "images/steps/salmon-avocado-salad-1.jpg",
+          "src": "images/steps/salmon-avocado-salad-1.webp",
           "alt": "연어 물기 빼고 밑간"
         },
         {
-          "src": "images/steps/salmon-avocado-salad-2.jpg",
+          "src": "images/steps/salmon-avocado-salad-2.webp",
           "alt": "껍질부터 노릇하게 굽기"
         },
         {
-          "src": "images/steps/salmon-avocado-salad-3.jpg",
+          "src": "images/steps/salmon-avocado-salad-3.webp",
           "alt": "아보카도 샐러드 버무리기"
         },
         {
-          "src": "images/steps/salmon-avocado-salad-4.jpg",
+          "src": "images/steps/salmon-avocado-salad-4.webp",
           "alt": "연어와 잡곡밥 담기"
         }
       ],
@@ -9275,7 +9275,7 @@
           "unit": "g",
           "measure": null,
           "visual": "🐟",
-          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%97%B0%EC%96%B4&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "coupangUrl": "https://link.coupang.com/a/i5PEL5GNb2",
           "connectUrl": "",
           "market": "생연어 200g 1팩",
           "pack": {
@@ -9520,24 +9520,24 @@
         "url": "https://link.coupang.com/a/i5yjV21aO4"
       },
       "image": {
-        "src": "images/dishes/salmon-airfryer.jpg",
+        "src": "images/dishes/salmon-airfryer.webp",
         "alt": "연어 에어프라이어 구이와 구운 브로콜리"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "연어 밑간하기"
         },
         {
-          "src": "images/steps/shared/airfryer.jpg",
+          "src": "images/steps/shared/airfryer.webp",
           "alt": "에어프라이어 예열 후 넣기"
         },
         {
-          "src": "images/steps/shared/airfryer.jpg",
+          "src": "images/steps/shared/airfryer.webp",
           "alt": "브로콜리 넣고 함께 굽기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "레몬 뿌려 담기"
         }
       ],
@@ -9792,24 +9792,24 @@
         "url": "https://link.coupang.com/a/i5ykIGp4we"
       },
       "image": {
-        "src": "images/dishes/cod-clear-soup.jpg",
+        "src": "images/dishes/cod-clear-soup.webp",
         "alt": "대구 무 맑은탕"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "무·배추 나박 썰기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "무 먼저 끓여 단맛 내기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "대구 넣고 5분 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장으로 간해 담기"
         }
       ],
@@ -10066,24 +10066,24 @@
         "url": "https://link.coupang.com/a/i5DJZvH2ei"
       },
       "image": {
-        "src": "images/dishes/mackerel-grill.jpg",
+        "src": "images/dishes/mackerel-grill.webp",
         "alt": "고등어 소금구이와 무"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "고등어 물기 닦고 칼집 내기"
         },
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "소금 뿌려 두기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "껍질부터 굽기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "레몬 뿌려 담기"
         }
       ],
@@ -10301,24 +10301,24 @@
         "url": "https://link.coupang.com/a/i5DKYsDOTc"
       },
       "image": {
-        "src": "images/dishes/tuna-bibimbap.jpg",
+        "src": "images/dishes/tuna-bibimbap.webp",
         "alt": "참치캔 채소 비빔밥과 달걀"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "참치 물기 빼기"
         },
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "채소 데치기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "밥에 재료 올리기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "간장·참기름 비비기"
         }
       ],
@@ -10578,24 +10578,24 @@
         "url": "https://link.coupang.com/a/i5DLOFwRbw"
       },
       "image": {
-        "src": "images/dishes/salmon-steak.jpg",
+        "src": "images/dishes/salmon-steak.webp",
         "alt": "연어 레몬 스테이크와 브로콜리"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "연어 밑간하기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "껍질부터 굽기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "뒤집어 브로콜리 굽기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "레몬 뿌려 담기"
         }
       ],
@@ -10832,24 +10832,24 @@
         "url": "https://link.coupang.com/a/i5DMYMes4O"
       },
       "image": {
-        "src": "images/dishes/cod-miso-soup.jpg",
+        "src": "images/dishes/cod-miso-soup.webp",
         "alt": "대구 미소국과 두부"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "대구와 무 썰기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "무 먼저 끓이기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "대구 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "미소 풀어 담기"
         }
       ],
@@ -11087,24 +11087,24 @@
         "url": "https://link.coupang.com/a/i5ylzXJffE"
       },
       "image": {
-        "src": "images/dishes/cod-steam.jpg",
+        "src": "images/dishes/cod-steam.webp",
         "alt": "대구 스팀과 그릭요거트 레몬 소스"
       },
       "stepImages": [
         {
-          "src": "images/steps/cod-steam-1.jpg",
+          "src": "images/steps/cod-steam-1.webp",
           "alt": "대구·브로콜리 찜기에 올리기"
         },
         {
-          "src": "images/steps/cod-steam-2.jpg",
+          "src": "images/steps/cod-steam-2.webp",
           "alt": "7분 찌기"
         },
         {
-          "src": "images/steps/cod-steam-3.jpg",
+          "src": "images/steps/cod-steam-3.webp",
           "alt": "요거트 레몬 소스 만들기"
         },
         {
-          "src": "images/steps/cod-steam-4.jpg",
+          "src": "images/steps/cod-steam-4.webp",
           "alt": "소스 곁들여 담기"
         }
       ],
@@ -11360,24 +11360,24 @@
         "url": "https://link.coupang.com/a/i5ymbGXybk"
       },
       "image": {
-        "src": "images/dishes/tuna-salad.jpg",
+        "src": "images/dishes/tuna-salad.webp",
         "alt": "참치 요거트 샐러드"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "참치 물기 빼기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "요거트 겨자 소스 만들기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "채소 한입 크기로 썰기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "볼에 담아 버무리기"
         }
       ],
@@ -11635,24 +11635,24 @@
         "url": "https://link.coupang.com/a/i5yqEQifv2"
       },
       "image": {
-        "src": "images/dishes/salmon-poke.jpg",
+        "src": "images/dishes/salmon-poke.webp",
         "alt": "연어 포케와 아보카도"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "연어 결 반대로 썰기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "잡곡밥 그릇에 담기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "채소 돌려 담기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장·참기름 두르기"
         }
       ],
@@ -11935,24 +11935,24 @@
         "url": "https://link.coupang.com/a/i5DN0I5vVY"
       },
       "image": {
-        "src": "images/dishes/shrimp-airfryer.jpg",
+        "src": "images/dishes/shrimp-airfryer.webp",
         "alt": "새우 마늘 에어프라이어 구이"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "새우 밑간하기"
         },
         {
-          "src": "images/steps/shared/airfryer.jpg",
+          "src": "images/steps/shared/airfryer.webp",
           "alt": "에어프라이어 예열"
         },
         {
-          "src": "images/steps/shared/airfryer.jpg",
+          "src": "images/steps/shared/airfryer.webp",
           "alt": "새우 굽기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "레몬 뿌려 담기"
         }
       ],
@@ -12168,24 +12168,24 @@
         "url": "https://link.coupang.com/a/i5DO1An1PM"
       },
       "image": {
-        "src": "images/dishes/tuna-cabbage-wrap.jpg",
+        "src": "images/dishes/tuna-cabbage-wrap.webp",
         "alt": "참치 요거트 양배추 랩"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "참치 물기 빼기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "양배추 채 썰기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "요거트 소스 섞기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "볼에 담아 버무리기"
         }
       ],
@@ -12426,24 +12426,24 @@
         "url": "https://link.coupang.com/a/i5DP2tEmoS"
       },
       "image": {
-        "src": "images/dishes/cod-tomato-braise.jpg",
+        "src": "images/dishes/cod-tomato-braise.webp",
         "alt": "대구 토마토 채소 조림"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "대구 밑간하고 토마토 썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "양파 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "토마토 끓여 소스 내기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "대구 익혀 담기"
         }
       ],
@@ -12681,24 +12681,24 @@
         "url": "https://link.coupang.com/a/i5DQ93D1fo"
       },
       "image": {
-        "src": "images/dishes/shrimp-tofu-soup.jpg",
+        "src": "images/dishes/shrimp-tofu-soup.webp",
         "alt": "새우 두부 맑은국"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "새우 내장 빼고 두부 썰기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "무 끓여 국물 내기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "새우 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장으로 간해 담기"
         }
       ],
@@ -12952,24 +12952,24 @@
         "url": "https://link.coupang.com/a/i5yH32dv52"
       },
       "image": {
-        "src": "images/dishes/spinach-omelette.jpg",
+        "src": "images/dishes/spinach-omelette.webp",
         "alt": "시금치 오믈렛과 잡곡밥"
       },
       "stepImages": [
         {
-          "src": "images/steps/spinach-omelette-1.jpg",
+          "src": "images/steps/spinach-omelette-1.webp",
           "alt": "달걀에 우유 넣고 풀기"
         },
         {
-          "src": "images/steps/spinach-omelette-2.jpg",
+          "src": "images/steps/spinach-omelette-2.webp",
           "alt": "채소 볶기"
         },
         {
-          "src": "images/steps/spinach-omelette-3.jpg",
+          "src": "images/steps/spinach-omelette-3.webp",
           "alt": "약불에 달걀물 붓기"
         },
         {
-          "src": "images/steps/spinach-omelette-4.jpg",
+          "src": "images/steps/spinach-omelette-4.webp",
           "alt": "반쯤 익으면 접기"
         }
       ],
@@ -13227,24 +13227,24 @@
         "url": "https://link.coupang.com/a/i5yJtgIlzw"
       },
       "image": {
-        "src": "images/dishes/egg-steam.jpg",
+        "src": "images/dishes/egg-steam.webp",
         "alt": "전자레인지 계란찜과 쪽파"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "달걀·우유 풀어 체에 거르기"
         },
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "그릇에 붓고 랩 덮기"
         },
         {
-          "src": "images/steps/shared/microwave.jpg",
+          "src": "images/steps/shared/microwave.webp",
           "alt": "전자레인지에 돌리기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장·쪽파 올리기"
         }
       ],
@@ -13483,24 +13483,24 @@
         "url": "https://link.coupang.com/a/i5yLmpGLF6"
       },
       "image": {
-        "src": "images/dishes/egg-avocado-toast.jpg",
+        "src": "images/dishes/egg-avocado-toast.webp",
         "alt": "아보카도 달걀 토스트"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/boil.jpg",
+          "src": "images/steps/shared/boil.webp",
           "alt": "달걀 반숙으로 삶기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "식빵 노릇하게 굽기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "아보카도 으깨 바르기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "달걀 올려 완성"
         }
       ],
@@ -13761,24 +13761,24 @@
         "url": "https://link.coupang.com/a/i5DSaka6mq"
       },
       "image": {
-        "src": "images/dishes/egg-roll.jpg",
+        "src": "images/dishes/egg-roll.webp",
         "alt": "달걀 채소 계란말이와 잡곡밥"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "달걀물에 채소 섞기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "약불에 달걀물 붓기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "말아 가며 익히기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "썰어 담기"
         }
       ],
@@ -13790,7 +13790,7 @@
           "unit": "g",
           "measure": null,
           "visual": "🥚",
-          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "coupangUrl": "https://link.coupang.com/a/i5PDtE8mke",
           "connectUrl": "",
           "market": "달걀 15구 1판",
           "pack": {
@@ -14037,24 +14037,24 @@
         "url": "https://link.coupang.com/a/i5DTjP6E6C"
       },
       "image": {
-        "src": "images/dishes/egg-tomato-stirfry.jpg",
+        "src": "images/dishes/egg-tomato-stirfry.webp",
         "alt": "달걀 토마토 볶음과 잡곡밥"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "달걀 풀고 토마토 썰기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "달걀 반숙으로 익히기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "토마토 볶기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "달걀 합쳐 마무리"
         }
       ],
@@ -14295,24 +14295,24 @@
         "url": "https://link.coupang.com/a/i5DUi7TAnQ"
       },
       "image": {
-        "src": "images/dishes/egg-shrimp-steam.jpg",
+        "src": "images/dishes/egg-shrimp-steam.webp",
         "alt": "달걀 새우찜과 쪽파"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "달걀물 체에 거르기"
         },
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "새우 넣고 랩 덮기"
         },
         {
-          "src": "images/steps/shared/microwave.jpg",
+          "src": "images/steps/shared/microwave.webp",
           "alt": "전자레인지에 찌기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장·쪽파 올리기"
         }
       ],
@@ -14534,24 +14534,24 @@
         "url": "https://link.coupang.com/a/i5DVhXClUG"
       },
       "image": {
-        "src": "images/dishes/egg-spinach-soup.jpg",
+        "src": "images/dishes/egg-spinach-soup.webp",
         "alt": "달걀 시금치 맑은국"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "시금치와 두부 썰기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "두부 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "달걀 풀어 넣기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "대파 넣고 담기"
         }
       ],
@@ -14790,24 +14790,24 @@
         "url": "https://link.coupang.com/a/i5yMTFuO2C"
       },
       "image": {
-        "src": "images/dishes/egg-salad.jpg",
+        "src": "images/dishes/egg-salad.webp",
         "alt": "달걀 그릭요거트 머스터드 샐러드"
       },
       "stepImages": [
         {
-          "src": "images/steps/egg-salad-1.jpg",
+          "src": "images/steps/egg-salad-1.webp",
           "alt": "달걀 10분 삶기"
         },
         {
-          "src": "images/steps/egg-salad-2.jpg",
+          "src": "images/steps/egg-salad-2.webp",
           "alt": "달걀 4등분하기"
         },
         {
-          "src": "images/steps/egg-salad-3.jpg",
+          "src": "images/steps/egg-salad-3.webp",
           "alt": "요거트 겨자 소스 만들기"
         },
         {
-          "src": "images/steps/egg-salad-4.jpg",
+          "src": "images/steps/egg-salad-4.webp",
           "alt": "채소와 버무리기"
         }
       ],
@@ -15045,24 +15045,24 @@
         "url": "https://link.coupang.com/a/i5yOuRBacS"
       },
       "image": {
-        "src": "images/dishes/egg-vegetable-scramble.jpg",
+        "src": "images/dishes/egg-vegetable-scramble.webp",
         "alt": "달걀 채소 스크램블"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "채소 잘게 썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "채소 볶기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "달걀물 부어 약불에 젓기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "반쯤 익으면 담기"
         }
       ],
@@ -15319,24 +15319,24 @@
         "url": "https://link.coupang.com/a/i5yPlVtsZM"
       },
       "image": {
-        "src": "images/dishes/egg-cabbage-soup.jpg",
+        "src": "images/dishes/egg-cabbage-soup.webp",
         "alt": "달걀 배추국과 두부"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "배추·두부 썰기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "배추 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "달걀 풀어 넣기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "대파 넣고 담기"
         }
       ],
@@ -15576,24 +15576,24 @@
         "url": "https://link.coupang.com/a/i5DWga6Wv6"
       },
       "image": {
-        "src": "images/dishes/egg-cucumber-salad.jpg",
+        "src": "images/dishes/egg-cucumber-salad.webp",
         "alt": "달걀 오이 요거트 샐러드"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/boil.jpg",
+          "src": "images/steps/shared/boil.webp",
           "alt": "달걀 10분 삶기"
         },
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "오이 절여 물기 빼기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "요거트 드레싱 만들기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "달걀과 오이 담기"
         }
       ],
@@ -15834,24 +15834,24 @@
         "url": "https://link.coupang.com/a/i5DXkFe8Ga"
       },
       "image": {
-        "src": "images/dishes/egg-soft-tofu-steam.jpg",
+        "src": "images/dishes/egg-soft-tofu-steam.webp",
         "alt": "달걀 순두부찜과 쪽파"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "순두부 물기 빼기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "달걀물 부어 랩 덮기"
         },
         {
-          "src": "images/steps/shared/microwave.jpg",
+          "src": "images/steps/shared/microwave.webp",
           "alt": "전자레인지에 돌리기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장 끼얹어 담기"
         }
       ],
@@ -16070,24 +16070,24 @@
         "url": "https://link.coupang.com/a/i5DYgA5Tno"
       },
       "image": {
-        "src": "images/dishes/egg-mushroom-omelette.jpg",
+        "src": "images/dishes/egg-mushroom-omelette.webp",
         "alt": "달걀 표고버섯 오믈렛"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "버섯과 양파 다지기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "버섯 볶아 꺼내기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "달걀물 부어 익히기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "반으로 접어 담기"
         }
       ],
@@ -16306,24 +16306,24 @@
         "url": "https://link.coupang.com/a/i5DZoVDLyu"
       },
       "image": {
-        "src": "images/dishes/egg-tuna-scramble.jpg",
+        "src": "images/dishes/egg-tuna-scramble.webp",
         "alt": "달걀 참치 스크램블과 방울토마토"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "참치 물기 빼고 양파 다지기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "양파 볶기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "달걀물 부어 젓기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "방울토마토 곁들이기"
         }
       ],
@@ -16541,24 +16541,24 @@
         "url": "https://link.coupang.com/a/i5yQxhtDTU"
       },
       "image": {
-        "src": "images/dishes/tofu-braised.jpg",
+        "src": "images/dishes/tofu-braised.webp",
         "alt": "두부 조림과 콩나물 무침"
       },
       "stepImages": [
         {
-          "src": "images/steps/tofu-braised-1.jpg",
+          "src": "images/steps/tofu-braised-1.webp",
           "alt": "두부 썰어 물기 빼기"
         },
         {
-          "src": "images/steps/tofu-braised-2.jpg",
+          "src": "images/steps/tofu-braised-2.webp",
           "alt": "두부 노릇하게 굽기"
         },
         {
-          "src": "images/steps/tofu-braised-3.jpg",
+          "src": "images/steps/tofu-braised-3.webp",
           "alt": "간장 양념 넣고 조리기"
         },
         {
-          "src": "images/steps/tofu-braised-4.jpg",
+          "src": "images/steps/tofu-braised-4.webp",
           "alt": "콩나물 무치기"
         }
       ],
@@ -16570,7 +16570,7 @@
           "unit": "g",
           "measure": null,
           "visual": "🧊",
-          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%B6%80%EC%B9%A8%EC%9A%A9%20%EB%91%90%EB%B6%80&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "coupangUrl": "https://link.coupang.com/a/i5PBxBl93c",
           "connectUrl": "",
           "market": "부침용 두부 1모",
           "pack": {
@@ -16812,24 +16812,24 @@
         "url": "https://link.coupang.com/a/i5ySrWnc72"
       },
       "image": {
-        "src": "images/dishes/tofu-soybean-soup.jpg",
+        "src": "images/dishes/tofu-soybean-soup.webp",
         "alt": "두부 된장국과 팽이버섯"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "두부·버섯 손질하기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "양파 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "미소 풀어 넣기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "대파 넣고 담기"
         }
       ],
@@ -17086,24 +17086,24 @@
         "url": "https://link.coupang.com/a/i5yUFmuXoy"
       },
       "image": {
-        "src": "images/dishes/tofu-egg-steam.jpg",
+        "src": "images/dishes/tofu-egg-steam.webp",
         "alt": "두부 달걀찜과 쪽파"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "두부 으깨 달걀과 섞기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "체에 걸러 그릇에 담기"
         },
         {
-          "src": "images/steps/shared/microwave.jpg",
+          "src": "images/steps/shared/microwave.webp",
           "alt": "전자레인지에 돌리기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장·쪽파 올리기"
         }
       ],
@@ -17345,24 +17345,24 @@
         "url": "https://link.coupang.com/a/i5D0n0Pieq"
       },
       "image": {
-        "src": "images/dishes/sundubu-egg-soup.jpg",
+        "src": "images/dishes/sundubu-egg-soup.webp",
         "alt": "순두부 달걀탕과 쪽파"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "고춧가루 기름 내기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "순두부 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "달걀 풀어 넣기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "대파 넣고 담기"
         }
       ],
@@ -17374,7 +17374,7 @@
           "unit": "g",
           "measure": null,
           "visual": "🥣",
-          "coupangUrl": "",
+          "coupangUrl": "https://link.coupang.com/a/i5PF5L3rPw",
           "connectUrl": "",
           "market": "순두부 1팩",
           "pack": {
@@ -17603,24 +17603,24 @@
         "url": "https://link.coupang.com/a/i5D1BAOBhI"
       },
       "image": {
-        "src": "images/dishes/tofu-yubu-riceball.jpg",
+        "src": "images/dishes/tofu-yubu-riceball.webp",
         "alt": "두부 유부초밥과 당근"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "유부 데쳐 기름 빼기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "두부 으깨 물기 빼기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "밥에 두부 섞기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "유부에 밥 채우기"
         }
       ],
@@ -17878,24 +17878,24 @@
         "url": "https://link.coupang.com/a/i5D2HBpLAi"
       },
       "image": {
-        "src": "images/dishes/tofu-bean-sprout-soup.jpg",
+        "src": "images/dishes/tofu-bean-sprout-soup.webp",
         "alt": "콩나물 두부국"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "콩나물 씻고 두부 썰기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "콩나물 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "두부 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장으로 간해 담기"
         }
       ],
@@ -18153,24 +18153,24 @@
         "url": "https://link.coupang.com/a/i5D3GZ1ORU"
       },
       "image": {
-        "src": "images/dishes/chickpea-curry.jpg",
+        "src": "images/dishes/chickpea-curry.webp",
         "alt": "병아리콩 채소 카레와 잡곡밥"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/boil.jpg",
+          "src": "images/steps/shared/boil.webp",
           "alt": "병아리콩 불려 삶기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "양파·마늘 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "채소 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "카레 풀어 담기"
         }
       ],
@@ -18429,24 +18429,24 @@
         "url": "https://link.coupang.com/a/i5yWgvB8fI"
       },
       "image": {
-        "src": "images/dishes/tofu-steak.jpg",
+        "src": "images/dishes/tofu-steak.webp",
         "alt": "두부 스테이크와 에다마메"
       },
       "stepImages": [
         {
-          "src": "images/steps/tofu-steak-1.jpg",
+          "src": "images/steps/tofu-steak-1.webp",
           "alt": "두부 눌러 물기 빼기"
         },
         {
-          "src": "images/steps/tofu-steak-2.jpg",
+          "src": "images/steps/tofu-steak-2.webp",
           "alt": "앞뒤 노릇하게 굽기"
         },
         {
-          "src": "images/steps/tofu-steak-3.jpg",
+          "src": "images/steps/tofu-steak-3.webp",
           "alt": "에다마메 삶고 파프리카 채 썰기"
         },
         {
-          "src": "images/steps/tofu-steak-4.jpg",
+          "src": "images/steps/tofu-steak-4.webp",
           "alt": "간장 소스 끼얹기"
         }
       ],
@@ -18681,24 +18681,24 @@
         "url": "https://link.coupang.com/a/i5yYFBQBkO"
       },
       "image": {
-        "src": "images/dishes/tofu-salad.jpg",
+        "src": "images/dishes/tofu-salad.webp",
         "alt": "두부 샐러드와 레몬 간장 드레싱"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "두부 큐브로 썰어 데치기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "채소 한입 크기로 썰기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "레몬 간장 드레싱 만들기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "볼에 담아 완성"
         }
       ],
@@ -18952,24 +18952,24 @@
         "url": "https://link.coupang.com/a/i5yZ4gB3lY"
       },
       "image": {
-        "src": "images/dishes/tofu-mushroom-stirfry.jpg",
+        "src": "images/dishes/tofu-mushroom-stirfry.webp",
         "alt": "두부 표고·새송이 볶음"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "두부 썰고 버섯 찢기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "두부 노릇하게 굽기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "버섯 볶아 간장 넣기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "두부 합쳐 담기"
         }
       ],
@@ -19226,24 +19226,24 @@
         "url": "https://link.coupang.com/a/i5D4DLiIA8"
       },
       "image": {
-        "src": "images/dishes/tofu-cabbage-wrap.jpg",
+        "src": "images/dishes/tofu-cabbage-wrap.webp",
         "alt": "두부 부침 양배추 쌈"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "두부 썰어 물기 빼기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "두부 노릇하게 굽기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "간장 양념 만들기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "양배추에 싸기"
         }
       ],
@@ -19480,24 +19480,24 @@
         "url": "https://link.coupang.com/a/i5D5OfPgaG"
       },
       "image": {
-        "src": "images/dishes/tofu-tomato-stew.jpg",
+        "src": "images/dishes/tofu-tomato-stew.webp",
         "alt": "두부 토마토 채소 스튜"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "두부와 토마토 썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "양파 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "토마토 끓여 즙 내기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "두부 넣어 익히기"
         }
       ],
@@ -19716,24 +19716,24 @@
         "url": "https://link.coupang.com/a/i5D6P60kqy"
       },
       "image": {
-        "src": "images/dishes/edamame-cucumber-salad.jpg",
+        "src": "images/dishes/edamame-cucumber-salad.webp",
         "alt": "에다마메 오이 요거트 샐러드"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/boil.jpg",
+          "src": "images/steps/shared/boil.webp",
           "alt": "에다마메 삶기"
         },
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "오이 절여 물기 빼기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "요거트 드레싱 만들기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "볼에 담아 버무리기"
         }
       ],
@@ -19953,24 +19953,24 @@
         "url": "https://link.coupang.com/a/i5D7Y4yiiW"
       },
       "image": {
-        "src": "images/dishes/tofu-seaweed-soup.jpg",
+        "src": "images/dishes/tofu-seaweed-soup.webp",
         "alt": "두부 미역국과 잡곡밥"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "미역 헹구고 두부 썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "참기름에 미역 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "물 붓고 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장으로 간해 담기"
         }
       ],
@@ -20221,24 +20221,24 @@
         "url": "https://link.coupang.com/a/i5y1xNXT1U"
       },
       "image": {
-        "src": "images/dishes/greek-yogurt-bowl.jpg",
+        "src": "images/dishes/greek-yogurt-bowl.webp",
         "alt": "그릭요거트 베리 견과 볼"
       },
       "stepImages": [
         {
-          "src": "images/steps/greek-yogurt-bowl-1.jpg",
+          "src": "images/steps/greek-yogurt-bowl-1.webp",
           "alt": "귀리 불리기"
         },
         {
-          "src": "images/steps/greek-yogurt-bowl-2.jpg",
+          "src": "images/steps/greek-yogurt-bowl-2.webp",
           "alt": "요거트 그릇에 담기"
         },
         {
-          "src": "images/steps/greek-yogurt-bowl-3.jpg",
+          "src": "images/steps/greek-yogurt-bowl-3.webp",
           "alt": "베리·견과 올리기"
         },
         {
-          "src": "images/steps/greek-yogurt-bowl-4.jpg",
+          "src": "images/steps/greek-yogurt-bowl-4.webp",
           "alt": "시나몬 뿌려 완성"
         }
       ],
@@ -20454,24 +20454,24 @@
         "url": "https://link.coupang.com/a/i5y3ngzHKm"
       },
       "image": {
-        "src": "images/dishes/yogurt-oat-pancake.jpg",
+        "src": "images/dishes/yogurt-oat-pancake.webp",
         "alt": "그릭요거트 오트 팬케이크와 블루베리"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "귀리 갈아 반죽 만들기"
         },
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "반죽 5분 두기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "약불 팬에 굽기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "블루베리 올려 담기"
         }
       ],
@@ -20707,24 +20707,24 @@
         "url": "https://link.coupang.com/a/i5y4QHPvm8"
       },
       "image": {
-        "src": "images/dishes/yogurt-smoothie.jpg",
+        "src": "images/dishes/yogurt-smoothie.webp",
         "alt": "그릭요거트 바나나 블루베리 스무디"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "바나나 썰어 얼리기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "요거트·우유·귀리 갈기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "과일 넣고 더 갈기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "컵에 따라 완성"
         }
       ],
@@ -20962,24 +20962,24 @@
         "url": "https://link.coupang.com/a/i5D9bhP5Iy"
       },
       "image": {
-        "src": "images/dishes/yogurt-granola.jpg",
+        "src": "images/dishes/yogurt-granola.webp",
         "alt": "그릭요거트 귀리 그래놀라 볼"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "귀리 볶아 그래놀라 만들기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "아몬드 섞기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "요거트 그릇에 담기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "베리와 시나몬 올리기"
         }
       ],
@@ -21199,24 +21199,24 @@
         "url": "https://link.coupang.com/a/i5EaetakDI"
       },
       "image": {
-        "src": "images/dishes/yogurt-chicken-curry.jpg",
+        "src": "images/dishes/yogurt-chicken-curry.webp",
         "alt": "그릭요거트 닭가슴살 카레"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "닭가슴살 카레가루에 재우기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "양파 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "닭가슴살 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "요거트 섞어 마무리"
         }
       ],
@@ -21474,24 +21474,24 @@
         "url": "https://link.coupang.com/a/i5EbaY6Tls"
       },
       "image": {
-        "src": "images/dishes/yogurt-potato-salad.jpg",
+        "src": "images/dishes/yogurt-potato-salad.webp",
         "alt": "그릭요거트 감자 샐러드"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/boil.jpg",
+          "src": "images/steps/shared/boil.webp",
           "alt": "감자 삶기"
         },
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "오이·당근 절이기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "감자 으깨고 요거트 섞기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "채소 넣고 버무리기"
         }
       ],
@@ -21727,24 +21727,24 @@
         "url": "https://link.coupang.com/a/i5Eb9KyftY"
       },
       "image": {
-        "src": "images/dishes/yogurt-pumpkin-soup.jpg",
+        "src": "images/dishes/yogurt-pumpkin-soup.webp",
         "alt": "단호박 그릭요거트 수프와 통밀식빵"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/steam.jpg",
+          "src": "images/steps/shared/steam.webp",
           "alt": "단호박 찌기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "우유와 함께 갈기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "냄비에 옮겨 데우기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "요거트 섞어 담기"
         }
       ],
@@ -21962,24 +21962,24 @@
         "url": "https://link.coupang.com/a/i5y6K5nsJw"
       },
       "image": {
-        "src": "images/dishes/yogurt-chicken-salad.jpg",
+        "src": "images/dishes/yogurt-chicken-salad.webp",
         "alt": "그릭요거트 치킨 샐러드"
       },
       "stepImages": [
         {
-          "src": "images/steps/yogurt-chicken-salad-1.jpg",
+          "src": "images/steps/yogurt-chicken-salad-1.webp",
           "alt": "닭가슴살 삶기"
         },
         {
-          "src": "images/steps/yogurt-chicken-salad-2.jpg",
+          "src": "images/steps/yogurt-chicken-salad-2.webp",
           "alt": "결 반대로 찢기"
         },
         {
-          "src": "images/steps/yogurt-chicken-salad-3.jpg",
+          "src": "images/steps/yogurt-chicken-salad-3.webp",
           "alt": "요거트 소스 만들기"
         },
         {
-          "src": "images/steps/yogurt-chicken-salad-4.jpg",
+          "src": "images/steps/yogurt-chicken-salad-4.webp",
           "alt": "채소와 버무리기"
         }
       ],
@@ -22235,24 +22235,24 @@
         "url": "https://link.coupang.com/a/i5y8cHxRIa"
       },
       "image": {
-        "src": "images/dishes/yogurt-tuna-dip.jpg",
+        "src": "images/dishes/yogurt-tuna-dip.webp",
         "alt": "참치 요거트 딥과 채소 스틱"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "참치 물기 빼기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "요거트·겨자 소스 섞기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "채소 스틱 썰기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "딥 담아 곁들이기"
         }
       ],
@@ -22508,24 +22508,24 @@
         "url": "https://link.coupang.com/a/i5y9FvJpL2"
       },
       "image": {
-        "src": "images/dishes/yogurt-cucumber-salad.jpg",
+        "src": "images/dishes/yogurt-cucumber-salad.webp",
         "alt": "오이 요거트 샐러드와 병아리콩"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "오이 어슷 썰어 물기 빼기"
         },
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "양파 찬물에 담그기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "요거트 드레싱 만들기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "볼에 담아 버무리기"
         }
       ],
@@ -22782,24 +22782,24 @@
         "url": "https://link.coupang.com/a/i5Ede9Z2FU"
       },
       "image": {
-        "src": "images/dishes/yogurt-chicken-wrap.jpg",
+        "src": "images/dishes/yogurt-chicken-wrap.webp",
         "alt": "그릭요거트 닭가슴살 랩"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/microwave.jpg",
+          "src": "images/steps/shared/microwave.webp",
           "alt": "닭가슴살 전자레인지에 익히기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "결 반대로 찢기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "요거트 소스 만들기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "식빵에 싸기"
         }
       ],
@@ -23039,24 +23039,24 @@
         "url": "https://link.coupang.com/a/i5EeeNmw2e"
       },
       "image": {
-        "src": "images/dishes/yogurt-broccoli-salad.jpg",
+        "src": "images/dishes/yogurt-broccoli-salad.webp",
         "alt": "그릭요거트 브로콜리 샐러드"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "브로콜리 데치기"
         },
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "찬물에 헹구기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "요거트 드레싱 만들기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "볼에 담아 완성"
         }
       ],
@@ -23277,24 +23277,24 @@
         "url": "https://link.coupang.com/a/i5EfaK5nzg"
       },
       "image": {
-        "src": "images/dishes/yogurt-tofu-dip.jpg",
+        "src": "images/dishes/yogurt-tofu-dip.webp",
         "alt": "두부 그릭요거트 딥과 채소 스틱"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "두부 데쳐 으깨기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "요거트와 섞기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "채소 스틱 썰기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "딥 담아 곁들이기"
         }
       ],
@@ -23531,24 +23531,24 @@
         "url": "https://link.coupang.com/a/i5EgtIQVQO"
       },
       "image": {
-        "src": "images/dishes/yogurt-tomato-soup.jpg",
+        "src": "images/dishes/yogurt-tomato-soup.webp",
         "alt": "그릭요거트 토마토 냉수프"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "토마토와 오이 썰기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "믹서에 갈기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "레몬·올리브오일 넣기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "컵에 담아 완성"
         }
       ],
@@ -23764,24 +23764,24 @@
         "url": "https://link.coupang.com/a/i5zaV0yC7M"
       },
       "image": {
-        "src": "images/dishes/mushroom-rice-bowl.jpg",
+        "src": "images/dishes/mushroom-rice-bowl.webp",
         "alt": "버섯 들기름 솥밥과 시금치 나물"
       },
       "stepImages": [
         {
-          "src": "images/steps/mushroom-rice-bowl-1.jpg",
+          "src": "images/steps/mushroom-rice-bowl-1.webp",
           "alt": "버섯 찢어 볶기"
         },
         {
-          "src": "images/steps/mushroom-rice-bowl-2.jpg",
+          "src": "images/steps/mushroom-rice-bowl-2.webp",
           "alt": "밥 넣고 비비기"
         },
         {
-          "src": "images/steps/mushroom-rice-bowl-3.jpg",
+          "src": "images/steps/mushroom-rice-bowl-3.webp",
           "alt": "시금치 데치기"
         },
         {
-          "src": "images/steps/mushroom-rice-bowl-4.jpg",
+          "src": "images/steps/mushroom-rice-bowl-4.webp",
           "alt": "반숙 달걀 올려 완성"
         }
       ],
@@ -24038,24 +24038,24 @@
         "url": "https://link.coupang.com/a/i5zb6Ak4QK"
       },
       "image": {
-        "src": "images/dishes/mushroom-grill.jpg",
+        "src": "images/dishes/mushroom-grill.webp",
         "alt": "버섯·두부 에어프라이어 구이"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "버섯 찢고 두부 썰기"
         },
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "기름·소금 버무리기"
         },
         {
-          "src": "images/steps/shared/airfryer.jpg",
+          "src": "images/steps/shared/airfryer.webp",
           "alt": "에어프라이어에 굽기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "통깨 뿌려 담기"
         }
       ],
@@ -24330,24 +24330,24 @@
         "url": "https://link.coupang.com/a/i5zdATc2j6"
       },
       "image": {
-        "src": "images/dishes/tomato-vegetable-soup.jpg",
+        "src": "images/dishes/tomato-vegetable-soup.webp",
         "alt": "토마토 채소 수프와 통밀식빵"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "채소 깍둑썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "양파·마늘 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "채소 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "두부 넣고 담기"
         }
       ],
@@ -24627,24 +24627,24 @@
         "url": "https://link.coupang.com/a/i5EhxjuSku"
       },
       "image": {
-        "src": "images/dishes/mushroom-cream-soup.jpg",
+        "src": "images/dishes/mushroom-cream-soup.webp",
         "alt": "표고버섯 크림 수프와 통밀식빵"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "버섯과 양파 썰기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "양파 볶아 단맛 내기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "버섯 넣고 끓이기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "우유 넣어 데우기"
         }
       ],
@@ -24863,24 +24863,24 @@
         "url": "https://link.coupang.com/a/i5EipTp70e"
       },
       "image": {
-        "src": "images/dishes/broccoli-tofu-muchim.jpg",
+        "src": "images/dishes/broccoli-tofu-muchim.webp",
         "alt": "브로콜리 두부무침과 잡곡밥"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "브로콜리·당근 데치기"
         },
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "두부 데쳐 물기 빼기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "양념장 만들기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "볼에 담아 무치기"
         }
       ],
@@ -25137,24 +25137,24 @@
         "url": "https://link.coupang.com/a/i5EjtnvdyC"
       },
       "image": {
-        "src": "images/dishes/zucchini-tofu-stirfry.jpg",
+        "src": "images/dishes/zucchini-tofu-stirfry.webp",
         "alt": "애호박 두부 볶음과 잡곡밥"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "애호박과 두부 썰기"
         },
         {
-          "src": "images/steps/shared/sear.jpg",
+          "src": "images/steps/shared/sear.webp",
           "alt": "두부 앞뒤로 굽기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "애호박 볶기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "두부 합쳐 마무리"
         }
       ],
@@ -25408,24 +25408,24 @@
         "url": "https://link.coupang.com/a/i5Ekzj1EQu"
       },
       "image": {
-        "src": "images/dishes/sweet-pumpkin-salad.jpg",
+        "src": "images/dishes/sweet-pumpkin-salad.webp",
         "alt": "단호박 두부 샐러드"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/steam.jpg",
+          "src": "images/steps/shared/steam.webp",
           "alt": "단호박 쪄 익히기"
         },
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "두부 데치기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "단호박 껍질 벗겨 썰기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "요거트 끼얹어 담기"
         }
       ],
@@ -25642,24 +25642,24 @@
         "url": "https://link.coupang.com/a/i5zeJ21cYe"
       },
       "image": {
-        "src": "images/dishes/mushroom-hotpot.jpg",
+        "src": "images/dishes/mushroom-hotpot.webp",
         "alt": "버섯 채소 미소 전골"
       },
       "stepImages": [
         {
-          "src": "images/steps/mushroom-hotpot-1.jpg",
+          "src": "images/steps/mushroom-hotpot-1.webp",
           "alt": "미소 풀기"
         },
         {
-          "src": "images/steps/mushroom-hotpot-2.jpg",
+          "src": "images/steps/mushroom-hotpot-2.webp",
           "alt": "배추·버섯 끓이기"
         },
         {
-          "src": "images/steps/mushroom-hotpot-3.jpg",
+          "src": "images/steps/mushroom-hotpot-3.webp",
           "alt": "두부·파프리카 넣기"
         },
         {
-          "src": "images/steps/mushroom-hotpot-4.jpg",
+          "src": "images/steps/mushroom-hotpot-4.webp",
           "alt": "건더기 위주로 담기"
         }
       ],
@@ -25932,24 +25932,24 @@
         "url": "https://link.coupang.com/a/i5zfYj7v3I"
       },
       "image": {
-        "src": "images/dishes/cabbage-salad.jpg",
+        "src": "images/dishes/cabbage-salad.webp",
         "alt": "양배추 병아리콩 샐러드"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "양배추·당근 채 썰기"
         },
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "찬물에 담가 매운맛 빼기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "요거트 겨자 드레싱 만들기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "볼에 담아 버무리기"
         }
       ],
@@ -26227,24 +26227,24 @@
         "url": "https://link.coupang.com/a/i5zholdcXc"
       },
       "image": {
-        "src": "images/dishes/mushroom-microwave-steam.jpg",
+        "src": "images/dishes/mushroom-microwave-steam.webp",
         "alt": "버섯 두부 전자레인지찜"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "버섯 찢고 두부 썰기"
         },
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "그릇에 담고 물 붓기"
         },
         {
-          "src": "images/steps/shared/microwave.jpg",
+          "src": "images/steps/shared/microwave.webp",
           "alt": "전자레인지에 찌기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "간장·쪽파 끼얹기"
         }
       ],
@@ -26502,24 +26502,24 @@
         "url": "https://link.coupang.com/a/i5ElCzeyK4"
       },
       "image": {
-        "src": "images/dishes/cucumber-tofu-muchim.jpg",
+        "src": "images/dishes/cucumber-tofu-muchim.webp",
         "alt": "오이 두부 겨자무침"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "오이 절여 물기 빼기"
         },
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "두부 데쳐 썰기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "겨자 양념장 만들기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "볼에 담아 버무리기"
         }
       ],
@@ -26758,24 +26758,24 @@
         "url": "https://link.coupang.com/a/i5EmufpkRw"
       },
       "image": {
-        "src": "images/dishes/mushroom-salad.jpg",
+        "src": "images/dishes/mushroom-salad.webp",
         "alt": "구운 버섯 요거트 샐러드"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/season.jpg",
+          "src": "images/steps/shared/season.webp",
           "alt": "버섯 찢어 기름 버무리기"
         },
         {
-          "src": "images/steps/shared/airfryer.jpg",
+          "src": "images/steps/shared/airfryer.webp",
           "alt": "에어프라이어에 굽기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "채소 볼에 담기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "요거트 끼얹기"
         }
       ],
@@ -27032,24 +27032,24 @@
         "url": "https://link.coupang.com/a/i5EntqD6T6"
       },
       "image": {
-        "src": "images/dishes/tomato-cucumber-salad.jpg",
+        "src": "images/dishes/tomato-cucumber-salad.webp",
         "alt": "토마토 오이 요거트 샐러드"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "토마토와 오이 썰기"
         },
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "양파 찬물에 담그기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "요거트 드레싱 만들기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "볼에 담아 완성"
         }
       ],
@@ -27286,24 +27286,24 @@
         "url": "https://link.coupang.com/a/i5Eoxa5AOq"
       },
       "image": {
-        "src": "images/dishes/cabbage-coleslaw.jpg",
+        "src": "images/dishes/cabbage-coleslaw.webp",
         "alt": "양배추 요거트 코울슬로"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "양배추 채 썰어 찬물에 담그기"
         },
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "당근 채 썰기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "요거트 드레싱 만들기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "볼에 담아 버무리기"
         }
       ],
@@ -27545,24 +27545,24 @@
         "url": "https://www.coupang.com/np/search?q=%EA%B3%A4%EC%95%BD%EB%A9%B4%20%ED%8C%8C%EC%8A%A4%ED%83%80&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873"
       },
       "image": {
-        "src": "images/dishes/konjac-pasta.jpg",
+        "src": "images/dishes/konjac-pasta.webp",
         "alt": "새우 토마토 곤약면 파스타 한 접시"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/blanch.jpg",
+          "src": "images/steps/shared/blanch.webp",
           "alt": "곤약면 헹궈 데치기"
         },
         {
-          "src": "images/steps/shared/stirfry.jpg",
+          "src": "images/steps/shared/stirfry.webp",
           "alt": "마늘·새우 볶기"
         },
         {
-          "src": "images/steps/shared/simmer.jpg",
+          "src": "images/steps/shared/simmer.webp",
           "alt": "토마토 소스 끓이기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "면과 소스 담기"
         }
       ],
@@ -27574,7 +27574,7 @@
           "unit": "g",
           "measure": null,
           "visual": "🍜",
-          "coupangUrl": "",
+          "coupangUrl": "https://link.coupang.com/a/i5PJzb344y",
           "connectUrl": "",
           "market": "실곤약면 200g 1팩",
           "pack": {
@@ -27925,24 +27925,24 @@
         "url": "https://www.coupang.com/np/search?q=%EA%B9%80%EB%B0%A5%20%EB%B0%80%ED%82%A4%ED%8A%B8&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873"
       },
       "image": {
-        "src": "images/dishes/cucumber-gimbap.jpg",
+        "src": "images/dishes/cucumber-gimbap.webp",
         "alt": "오이 김밥 한 줄 단면"
       },
       "stepImages": [
         {
-          "src": "images/steps/shared/chop.jpg",
+          "src": "images/steps/shared/chop.webp",
           "alt": "오이 씨 파내 절이기"
         },
         {
-          "src": "images/steps/shared/mix.jpg",
+          "src": "images/steps/shared/mix.webp",
           "alt": "밥에 참기름·소금 섞기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "김에 밥 펴고 말기"
         },
         {
-          "src": "images/steps/shared/plate.jpg",
+          "src": "images/steps/shared/plate.webp",
           "alt": "참기름 바르고 썰기"
         }
       ],
@@ -27994,7 +27994,7 @@
           "unit": "g",
           "measure": null,
           "visual": "🌿",
-          "coupangUrl": "",
+          "coupangUrl": "https://link.coupang.com/a/i5PKVfzihg",
           "connectUrl": "",
           "market": "김밥용 김 1봉",
           "pack": {

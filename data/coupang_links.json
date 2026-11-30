@@ -21,6 +21,38 @@
   "새우": "https://www.coupang.com/np/search?q=%EC%83%88%EC%9A%B0&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
   "유부": "https://www.coupang.com/np/search?q=%EC%9C%A0%EB%B6%80&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873"
  },
+ "ingredientByRecipe": {
+  "chicken-broccoli-stirfry": {
+   "닭가슴살": "https://link.coupang.com/a/i5Ps71ZQLk"
+  },
+  "pork-bulgogi": {
+   "돼지고기 앞다리": "https://link.coupang.com/a/i5PyrjyUeG"
+  },
+  "tofu-braised": {
+   "두부(부침용)": "https://link.coupang.com/a/i5PBxBl93c"
+  },
+  "egg-roll": {
+   "달걀": "https://link.coupang.com/a/i5PDtE8mke"
+  },
+  "salmon-avocado-salad": {
+   "연어": "https://link.coupang.com/a/i5PEL5GNb2"
+  },
+  "sundubu-egg-soup": {
+   "순두부": "https://link.coupang.com/a/i5PF5L3rPw"
+  },
+  "magic-soup": {
+   "양배추": "https://link.coupang.com/a/i5PHJxfzXw"
+  },
+  "konjac-pasta": {
+   "실곤약면": "https://link.coupang.com/a/i5PJzb344y"
+  },
+  "cucumber-gimbap": {
+   "김밥용 김": "https://link.coupang.com/a/i5PKVfzihg"
+  },
+  "chicken-cabbage-ssam": {
+   "양배추": "https://link.coupang.com/a/i5PHJxfzXw"
+  }
+ },
  "mealkits": {
   "chicken-broccoli-stirfry": "https://link.coupang.com/a/i5x94bGsuq",
   "chicken-seaweed-soup": "https://link.coupang.com/a/i5yaHtqnD2",
@@ -126,5 +158,5 @@
   "konjac-pasta": "https://www.coupang.com/np/search?q=%EA%B3%A4%EC%95%BD%EB%A9%B4%20%ED%8C%8C%EC%8A%A4%ED%83%80&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
   "cucumber-gimbap": "https://www.coupang.com/np/search?q=%EA%B9%80%EB%B0%A5%20%EB%B0%80%ED%82%A4%ED%8A%B8&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873"
  },
- "source": "쿠팡 파트너스 ID AF4983873 · 주재료 20키는 로켓배송+낮은가격순 검색 링크(2026-11-30 교체). 밀키트는 link.coupang.com 간편 링크 유지"
+ "source": "쿠팡 파트너스 ID AF4983873 · 주재료 20키는 로켓배송+낮은가격순 검색 링크(2026-11-30 교체). 밀키트는 link.coupang.com 간편 링크 유지. ingredientByRecipe: 인기 대표 메뉴 10종의 핵심 재료 칸만 파트너스 단일 상품 단축 링크(로켓배송·쿠팡랭킹 상위 상품, 2026-11-30 생성)로 연결 — 나머지 재료 행은 검색 링크 유지"
 }
