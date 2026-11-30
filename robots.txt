@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://slwl120001-arch.github.io/meal-lab/sitemap.xml

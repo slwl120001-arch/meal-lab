@@ -1,0 +1,335 @@
+{
+ "chicken-broccoli-stirfry": {
+  "file": "images/dishes/chicken-broccoli-stirfry.jpg",
+  "source": "Pexels",
+  "title": "Rice With Broccoli and Meat on White Ceramic Plate",
+  "page": "https://www.pexels.com/photo/rice-with-broccoli-and-meat-on-white-ceramic-plate-7111533/",
+  "license": "Pexels License (free for commercial use, attribution not required)",
+  "author": "Piotr Arnoldes",
+  "desc": "Top view of Asian chicken stir fry with rice and broccoli on a white plate."
+ },
+ "chicken-seaweed-soup": {
+  "file": "images/dishes/chicken-seaweed-soup.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Korean soup-Miyeokguk-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Miyeokguk-01.jpg",
+  "license": "CC BY 2.0",
+  "author": "karendotcom127",
+  "desc": "seaweed w/ sea urchin soup."
+ },
+ "chicken-tomato-stew": {
+  "file": "images/dishes/chicken-tomato-stew.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Chicken cacciatore (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_cacciatore_(cropped).jpg",
+  "license": "CC BY 2.0",
+  "author": "Evan Joshua Swigart (TheCulinaryGeek)",
+  "desc": "Chicken cacciatore made with mushrooms, onions, and tomatoes, garnished with parsley, and served over pasta noodles. Photographed in the Oakmore neighborhood of Oakland, California, USA."
+ },
+ "chicken-steak": {
+  "file": "images/dishes/chicken-steak.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Lunch dish (pumpkin sauce, potatoes and chicken steak).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lunch_dish_(pumpkin_sauce,_potatoes_and_chicken_steak).jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Petar Milošević",
+  "desc": "Lunch dish (pumpkin sauce, potatoes, and chicken steak)"
+ },
+ "chicken-airfryer": {
+  "file": "images/dishes/chicken-airfryer.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Chicken breast baked in parchment on fried potato pancake, with mixed vegetables - Massachusetts.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_breast_baked_in_parchment_on_fried_potato_pancake,_with_mixed_vegetables_-_Massachusetts.jpg",
+  "license": "CC0",
+  "author": "Daderot",
+  "desc": "Chicken breast baked in parchment on fried potato pancake, with mixed vegetables - Massachusetts, USA."
+ },
+ "pork-bulgogi": {
+  "file": "images/dishes/pork-bulgogi.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Pork bulgogi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pork_bulgogi.jpg",
+  "license": "CC BY 2.0",
+  "author": "Chloe Lim",
+  "desc": "spicy pork bulgogi and rice"
+ },
+ "beef-seaweed-soup": {
+  "file": "images/dishes/beef-seaweed-soup.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Miyeok-guk.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Miyeok-guk.jpg",
+  "license": "CC BY-SA 2.0 kr",
+  "author": "국립국어원",
+  "desc": "Miyeok-guk (seaweed soup)"
+ },
+ "pork-kimchi-stew": {
+  "file": "images/dishes/pork-kimchi-stew.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Korean.food-Kimchi jjigae-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Kimchi_jjigae-01.jpg",
+  "license": "CC BY 2.0",
+  "author": "by foolishmoon2",
+  "desc": "Kimchi jjigae"
+ },
+ "beef-steak": {
+  "file": "images/dishes/beef-steak.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Beef Steak on Sizzling Plate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beef_Steak_on_Sizzling_Plate.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Ceeseven",
+  "desc": "Beef Steak on Sizzling Plate"
+ },
+ "beef-bean-sprout-stirfry": {
+  "file": "images/dishes/beef-bean-sprout-stirfry.jpg",
+  "source": "Wikimedia Commons",
+  "title": "DFC 0810 Crispy pan-fried oyster omelette topped with fresh bean sprouts and chopped scallions served sizzling on a hot cast-iron plate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:DFC_0810_Crispy_pan-fried_oyster_omelette_topped_with_fresh_bean_sprouts_and_chopped_scallions_served_sizzling_on_a_hot_cast-iron_plate.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "PattayaPatrol",
+  "desc": "This photo shows a sizzling hot plate dish, likely served at an Asian restaurant. The plate contains what appears to be a stir-fried or pan-seared meat dish (possibly chicken or pork) with a crispy, browned exterior. On "
+ },
+ "pork-suyuk": {
+  "file": "images/dishes/pork-suyuk.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Korean cuisine-Suyuk-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Suyuk-01.jpg",
+  "license": "CC BY 2.0",
+  "author": "egg (Hong, Yun Seon)",
+  "desc": "Suyuk, Korean cuisine"
+ },
+ "salmon-avocado-salad": {
+  "file": "images/dishes/salmon-avocado-salad.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Tasmanian salmon on a pea and corn fritter.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tasmanian_salmon_on_a_pea_and_corn_fritter.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Alpha",
+  "desc": "Smoked Tasmanian Salmon with a pea, feta &amp; corn fritter, avocado, rocket &amp; a dill sour cream. Tasmanian salmon $15.50 Luscious smoked salmon paired with fresh sour cream, all bulked up by a nice heavy pea, feta a"
+ },
+ "salmon-airfryer": {
+  "file": "images/dishes/salmon-airfryer.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Grilled salmon, potato, and salad - Auckland, New Zealand.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grilled_salmon,_potato,_and_salad_-_Auckland,_New_Zealand.jpg",
+  "license": "CC0",
+  "author": "Daderot",
+  "desc": "Grilled salmon, potato, and salad - Auckland, New Zealand."
+ },
+ "cod-clear-soup": {
+  "file": "images/dishes/cod-clear-soup.jpg",
+  "source": "Wikimedia Commons",
+  "title": "대구탕-확대.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%EB%8C%80%EA%B5%AC%ED%83%95-%ED%99%95%EB%8C%80.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jocelyndurrey",
+  "desc": "대구탕 상차림"
+ },
+ "cod-steam": {
+  "file": "images/dishes/cod-steam.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Sauteed Rock Cod Fillets (4048775273).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sauteed_Rock_Cod_Fillets_(4048775273).jpg",
+  "license": "CC BY 2.0",
+  "author": "Geoff Peters from Vancouver, BC, Canada",
+  "desc": "Tsui Hang Village 1193 Granville Street, Vancouver, BC, Canada, phone: 604-683-6868 Open every day from 5pm to 3am!! As featured on &lt;a href=\" http://www.dineouthere.com \" rel=\"nofollow\"&gt;www.dine"
+ },
+ "tuna-salad": {
+  "file": "images/dishes/tuna-salad.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Tuna salad Tonnikalasalaatti H8875 C.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tuna_salad_Tonnikalasalaatti_H8875_C.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Anneli Salo",
+  "desc": "Tuna salad"
+ },
+ "salmon-poke": {
+  "file": "images/dishes/salmon-poke.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Salmon Poke Bowl (S) with Spicy mayo sauce - Kitokito.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Salmon_Poke_Bowl_(S)_with_Spicy_mayo_sauce_-_Kitokito.jpg",
+  "license": "CC0",
+  "author": "Andy Li",
+  "desc": "Salmon Poke Bowl (S) with Spicy mayo sauce - Kitokito"
+ },
+ "spinach-omelette": {
+  "file": "images/dishes/spinach-omelette.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Spinach omelette (3278835124).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Spinach_omelette_(3278835124).jpg",
+  "license": "CC BY 2.0",
+  "author": "David Pursehouse from Kawasaki, Japan",
+  "desc": "Spinach omelette"
+ },
+ "egg-steam": {
+  "file": "images/dishes/egg-steam.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Korean.cuisine-Gyeran.jjim-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Gyeran.jjim-01.jpg",
+  "license": "CC BY 2.0",
+  "author": "by LWY",
+  "desc": "Korean cuisine"
+ },
+ "egg-avocado-toast": {
+  "source": "Wikimedia Commons",
+  "title": "Avocado and Egg Toast (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avocado_and_Egg_Toast_(Unsplash).jpg",
+  "license": "CC0",
+  "author": "Joseph Gonzalez miracletwentyone",
+  "desc": "Joseph Gonzalez 2016-12-18",
+  "file": "images/dishes/egg-avocado-toast.jpg"
+ },
+ "egg-salad": {
+  "source": "Wikimedia Commons",
+  "title": "Egg salad 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Egg_salad_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Mushki Brichta",
+  "desc": "Egg salad",
+  "file": "images/dishes/egg-salad.jpg"
+ },
+ "egg-vegetable-scramble": {
+  "file": "images/dishes/egg-vegetable-scramble.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Scrambled eggs with cucumbers.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Scrambled_eggs_with_cucumbers.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Zhou Yuji1028",
+  "desc": "Traditional Chinese dish scrambled eggs with cucumber"
+ },
+ "egg-cabbage-soup": {
+  "source": "Wikimedia Commons",
+  "title": "Napa Cabbage & Tofu soup (白菜豆腐湯).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Napa_Cabbage_%26_Tofu_soup_(%E7%99%BD%E8%8F%9C%E8%B1%86%E8%85%90%E6%B9%AF).jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "NeoBatfreak",
+  "desc": "Napa Cabbage &amp; Tofu soup. Recipe is from (2018) Chinese Soul Food: A Friendly Guide for Homemade Dumplings, Stir-Fries, Soups, and More , Seattle, WA: Sasquatch Books ISBN : 9781632171238 .",
+  "file": "images/dishes/egg-cabbage-soup.jpg"
+ },
+ "tofu-braised": {
+  "file": "images/dishes/tofu-braised.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Dubu-mu-jorim.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dubu-mu-jorim.jpg",
+  "license": "CC BY 2.0",
+  "author": "lazy fri13th",
+  "desc": "Dubu-mu-jorim (braised tofu and radishes)"
+ },
+ "tofu-soybean-soup": {
+  "file": "images/dishes/tofu-soybean-soup.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Ugeoji-doenjang-guk.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ugeoji-doenjang-guk.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Scudsvlad",
+  "desc": "Ugeoji-doenjang-guk (soybean paste soup with outer leaves of napa cabbage)"
+ },
+ "tofu-steak": {
+  "source": "Pexels",
+  "title": "Grilled Tofu Dish with Scallions in Kyoto",
+  "page": "https://www.pexels.com/photo/grilled-tofu-dish-with-scallions-in-kyoto-35132137/",
+  "license": "Pexels License (free for commercial use, attribution not required)",
+  "author": "Leongsan Tung",
+  "desc": "Delicious grilled tofu topped with fresh scallions on a ceramic plate in a Kyoto restaurant.",
+  "file": "images/dishes/tofu-steak.jpg"
+ },
+ "tofu-salad": {
+  "file": "images/dishes/tofu-salad.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Billyfoodtofu1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Billyfoodtofu1.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Archon6812",
+  "desc": "Taiwanese Cold Tofu Salad"
+ },
+ "greek-yogurt-bowl": {
+  "file": "images/dishes/greek-yogurt-bowl.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Berry Parfait, Chick-fil‐A, Northern Blvd.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Berry_Parfait,_Chick-fil%E2%80%90A,_Northern_Blvd.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Elyaqim Mosheh Adam אליקים משה אדם",
+  "desc": "Berry Parfait, Chick-fil‐A, Northern Blvd."
+ },
+ "yogurt-oat-pancake": {
+  "file": "images/dishes/yogurt-oat-pancake.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Vegan Blueberry Stuffed Swedish Pancake (3625625820).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vegan_Blueberry_Stuffed_Swedish_Pancake_(3625625820).jpg",
+  "license": "CC BY 2.0",
+  "author": "Vegan Feast Catering",
+  "desc": "Vegan Blueberry Stuffed Swedish Pancake"
+ },
+ "yogurt-smoothie": {
+  "source": "Wikimedia Commons",
+  "title": "Umbrella with smoothie (279980521).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Umbrella_with_smoothie_(279980521).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Danny Nicholson from Southend on Sea, England",
+  "desc": "Some photos taken to accompany a student assignment I had been writing about creating a website for a smoothie / wrap cafe. The smoothie is from Innocent, strawberry and banana iirc.",
+  "file": "images/dishes/yogurt-smoothie.jpg"
+ },
+ "yogurt-chicken-salad": {
+  "file": "images/dishes/yogurt-chicken-salad.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Chicken salad on striped tablecloth.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chicken_salad_on_striped_tablecloth.jpg",
+  "license": "CC0",
+  "author": "Kotivalo",
+  "desc": "Mixed salad with chicken slices on a black plate on striped grey tablecloth."
+ },
+ "yogurt-cucumber-salad": {
+  "file": "images/dishes/yogurt-cucumber-salad.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Tzatziki meze or appetizer, also used as a sauce.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tzatziki_meze_or_appetizer,_also_used_as_a_sauce.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Nikodem Nijaki",
+  "desc": "Tzatziki, tzadziki, or tsatsiki - Greek meze or appetizer, also used as a sauce"
+ },
+ "mushroom-rice-bowl": {
+  "file": "images/dishes/mushroom-rice-bowl.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Kale & Mushroom Rice (8417170886).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kale_%26_Mushroom_Rice_(8417170886).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Cajsa Lilliehook from Portland",
+  "desc": "singleservingrecipes.wordpress.com/2013/01/26/mushroom-ka..."
+ },
+ "mushroom-grill": {
+  "file": "images/dishes/mushroom-grill.jpg",
+  "source": "Pexels",
+  "title": "Roasted Champignons with Rosemary",
+  "page": "https://www.pexels.com/photo/roasted-champignons-with-rosemary-12077980/",
+  "license": "Pexels License (free for commercial use, attribution not required)",
+  "author": "Alex Bayev",
+  "desc": "Savory roasted mushrooms with rosemary in a dark bowl."
+ },
+ "tomato-vegetable-soup": {
+  "file": "images/dishes/tomato-vegetable-soup.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Tomato Florentine Soup.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomato_Florentine_Soup.jpg",
+  "license": "CC BY 2.0",
+  "author": "Thriving Vegetarian",
+  "desc": "Tomato Florentine Soup recipe available at thrivingvegetarian.com/blog/cooking/tomato-florentine-soup/"
+ },
+ "mushroom-hotpot": {
+  "file": "images/dishes/mushroom-hotpot.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Duck meat and mushrooms in a hot pot (5259576145).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Duck_meat_and_mushrooms_in_a_hot_pot_(5259576145).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "pelican from Tokyo, Japan",
+  "desc": "Duck meat and mushrooms in a hot pot"
+ },
+ "cabbage-salad": {
+  "file": "images/dishes/cabbage-salad.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Apples, Cabbage and Radish Salad (8493359771).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Apples,_Cabbage_and_Radish_Salad_(8493359771).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Cajsa Lilliehook from Portland",
+  "desc": "singleservingrecipes.wordpress.com/2013/02/21/red-cabbage..."
+ }
+}

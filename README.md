@@ -1,0 +1,226 @@
+# 🥗 먹고 노는 식단연구소 (meal-lab) v5
+
+목적(**건강식 / 다이어트식**) × 재료(**7종**) × 상황·조리도구로 레시피를 골라
+1인분 영양·재료 구매 링크·조리 단계(**단계별 타이머**)·준비물·실패 복구·자주 묻는 질문·밀키트까지 한 화면에서 보는 정적 사이트입니다.
+
+- **레시피 42종** (7재료 × 2목적 × 3종)
+- **개별 정적 페이지 42장** `recipes/{slug}.html` — Recipe·FAQ·Breadcrumb JSON-LD, OG 태그, 자기 canonical
+- **허브 17장** — 목적 2 · 재료 7 · 상황 4 · 도구 4 (`goals/` `ingredients/` `situations/` `equipment/`)
+- **다중 필터 + 실시간 검색** — 목적 / 재료(**다중 선택 OR·AND**) / 상황(고단백·혈당저당·저염담백·10분컷) / 도구(프라이팬·에어프라이어·전자레인지·볼노볼) / 정렬
+- 빌드 도구 없이 **순수 HTML + CSS + ES6 JS + JSON**. 폴더째 올리면 GitHub Pages / Cloudflare Pages에서 그대로 동작
+
+## v5에서 더한 것 (모바일 UX · 계량 · 비공개 집계)
+
+| # | 기능 | 구현 |
+|---|---|---|
+| 1 | **모바일 첫 화면 정리 + 원버튼 추천** | `상황·도구` 상세 필터를 모바일에서 **기본 접힘**(`상세 필터 펼치기` 토글, 선택값이 있으면 자동 펼침)으로 내리고, PC(≥700px)는 그대로 펼침. 필터 줄을 라벨+가로스크롤 한 줄로 압축해 390px 화면에서도 첫 카드 사진이 바로 보임(첫 카드 y≈590px). 목록 카드 배지는 **핵심 2개**만. 상단 **`🎲 오늘 딱 하나 추천`** 버튼은 지금 목적(건강식/다이어트식) 안에서 직전과 다른 레시피를 골라 상세를 바로 연다 |
+| 2 | **가정용 계량 병기** | 재료 줄에 `5ml (1작은술)` · `15ml (1큰술)` · `10g 다진 마늘 (2작은술)` · `100ml (½종이컵)`처럼 **숟가락·종이컵 환산을 자동 병기**. 1큰술 15ml · 1작은술 5ml · 종이컵 200ml, 가루·다진 양념은 1큰술 기준 무게(다진 마늘 15g·고춧가루 8g·통깨 9g·미소·겨자 15g)로 계산하고, 인분을 바꾸면 환산도 같이 늘어난다. 정확히 안 떨어지면 `약 ⅔작은술`처럼 앞에 `약` |
+| 3 | **찜 · 해 먹었어요 · 퀵 바 · 공유** | 레시피마다 `⭐ 찜하기` / `✅ 해 먹었어요`(localStorage, 앱·정적 페이지 공유) + 결과 상단 `⭐ 찜한 요리만` 필터 칩. 모바일 하단 고정 **퀵 바(`📅 식단 N`·`🛒 장보기 N`·`⭐ 찜 N`)** 로 플래너·장보기로 바로 점프(카운트 실시간). 상세에 `🔗 레시피 공유`(Web Share API → 없으면 클립보드), 장보기 패널은 `복사`·`공유` 두 버튼 — 복사문은 카톡 붙여넣기용으로 식단 이름·팩 환산까지 포함 |
+| 4 | **비공개 실사용자·구매 클릭 집계** | `site.analytics.ga4Id/clarityId` 가 **비어 있으면 완전 무동작**(외부 스크립트·네트워크·콘솔 0). 값을 채우면 `js/analytics.js` 가 GA4·Clarity를 그 계정으로만 켜고 `page_view`·`view_recipe`·`search`·`affiliate_click(platform=coupang|connect|mealkit, recipe_id, item_name)`·`add_planner`·`start_cook_mode` 를 보낸다. **일반 사용자 화면에는 방문자 수·클릭 통계·관리자 버튼이 하나도 없다** |
+| 5 | **검증 확장** | `validate.py` 11,725항목(계량 재계산·집계 설정·v5 UI 포함), `verify_browser.py` 61페이지 + v5 인터랙션(접힘/펼침·랜덤·계량 1·3인분·찜/해먹음 저장·퀵 바 점프·공유 payload·집계 이벤트) 전항목 통과 |
+
+---
+
+## v4에서 더한 것 (사용자 개선점 6종)
+
+| # | 기능 | 구현 |
+|---|---|---|
+| 1 | **단계별 원터치 타이머 + 조리 모드** | 조리법 문장에서 시간을 뽑아 `steps[i].timer`(초)로 저장, 42종 합계 **81개 타이머**. 단계마다 `⏱ 3분` 버튼 — 시작·일시정지·초기화, 완료 시 비프음(WebAudio)·진동·화면 강조. `조리 모드`는 큰 글씨 1단계씩 이전/다음 + 타이머 + `navigator.wakeLock` 화면 꺼짐 방지(미지원·거부 시 안내 문구로 대체) |
+| 2 | **준비물 체크리스트 + 검수 표기** | 42종 × 3~8개(**256개**) `kit`. 실제 단계 문장의 동작(냄비·팬·찜기·믹서·체…)과 재료에서 뽑아 레시피마다 다르게 구성. 체크 상태는 `localStorage`에 저장. 영양 섹션에 `영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30` 한 줄 |
+| 3 | **실패 복구 + 안전 주의** | 42종 × 2개씩 **rescue 84 · caution 84**. `짜졌을 때`, `되직할 때`, `탈 것 같을 때`, `덜 익었을 때` 등 상황과 대처, 화상·식중독·알레르기 주의 |
+| 4 | **장보기 팩 환산 + 줄별 제휴 버튼 + 주간 플래너** | `600g 1팩` 같은 마트 단위를 파싱해 `약 1팩(600g)`로 환산(팩 환산 가능 30개 재료 행). 장보기 줄마다 `쿠팡`·`커넥트` 소형 버튼. 플래너는 **오늘 + 월~일 7일 탭**, 주간 보기에서는 7일치 식단을 합산해 장보기 목록을 만들고 `localStorage`에 저장 |
+| 5 | **재료 다중 선택 + 알레르기 자동 배지** | 재료 칩 다중 선택, 2개 이상이면 `하나라도(OR)` / `모두(AND)` 전환. 재료명 기반 알레르기(달걀·대두·우유·생선·견과류·밀·참깨·토마토·돼지고기·소고기·닭고기·귀리·겨자·셀러리)를 상세에 자동 표시 |
+| 6 | **초성·동의어·오타 보정 검색** | `ㄷㅂ` → 두부, `계란` → 달걀, `삼겹살` → 돼지고기, `에어후라이` → 에어프라이어. 초성은 단어 첫머리 매칭, 오타는 **정확·동의어 결과가 하나도 없을 때만** 1글자 허용(불고기↔소고기 오검색 방지). 일치도 가중치로 정렬 |
+
+---
+
+## 1. 파일 구조
+
+```
+meal-lab/
+├── index.html                 메인 (필터·검색·카드 그리드·상세 뷰·플래너)  ← catalog 블록은 빌드가 갱신
+├── recipes/{slug}.html        레시피 42장 (자동 생성)
+├── recipes/index.html         전체 레시피 목록 (자동 생성)
+├── goals/{id}.html            목적 허브 2장 (자동 생성)
+├── ingredients/{id}.html      재료 허브 7장 (자동 생성)
+├── situations/{id}.html       상황 허브 4장 (자동 생성)
+├── equipment/{id}.html        조리도구 허브 4장 (자동 생성)
+├── sitemap.xml · robots.txt   자동 생성 (site.baseUrl 기준)
+├── css/style.css              디자인 토큰 + v3 카드·필터·상세·허브 + v4 타이머·조리 모드·준비물·플래너 + v5 퀵 바·찜·계량
+├── js/app.js                  메인 앱 (필터·검색·상세·플래너·장보기·localStorage·랜덤·계량)
+├── js/widgets.js              공용 조리 도우미 (타이머·조리 모드·화면 꺼짐 방지·준비물 체크·찜/해먹음·공유)
+├── js/analytics.js            비공개 집계 (GA4·Clarity 슬롯, ID 비면 완전 무동작)
+├── data/meals.json            ★ 모든 콘텐츠 (생성물)
+├── images/dishes/{slug}.jpg   대표 요리 사진 42장 (1000×667 · 무료 라이선스 실사 37 + 자체 생성 5)
+├── images/steps/{slug}-{1..4}.jpg  레시피 전용 조리 단계 컷 56장 (480×320)
+├── images/steps/shared/{동작}.jpg  공용 조리 동작 컷 12장 (480×320)
+├── preview.html               단일 파일 빌드 (서버 없이 열기, 3.44MB)
+├── tools/build_data.py        meals.json 생성기 (영양 계산·타이머·준비물·복구/주의·팩 환산·알레르기)
+├── tools/build_site.py        정적 페이지·sitemap 생성기
+├── tools/gen_images.py        이미지 생성 (images CLI, 중단 후 재개 가능)
+├── tools/optimize_images.py   원본 PNG → 웹용 JPEG
+├── data/image_credits.json    실사 사진 출처·라이선스·원본 URL
+├── tools/photo_search*.py     Commons·Pexels 실사 사진 검색·후보 수집
+├── tools/photo_apply*.py      선별 사진 1800px 다운로드 → 1000×667 크롭·저장
+├── tools/build_preview.py     index+css+js+json+이미지 → preview.html
+├── tools/validate.py          데이터·페이지 전수 검사 (10,832항목)
+├── tools/verify_browser.py    브라우저 전수 검증 + 스크린샷
+└── tools/screens.py           화면 캡처만 빠르게 (개발용)
+```
+
+> ⚠️ 조리도구 허브 URL은 `equipment/` 입니다. 소스 폴더 `tools/`(빌드 스크립트)와 URL이 겹치지 않게 분리했습니다.
+
+## 2. 빌드 순서
+
+```bash
+python3 tools/build_data.py      # 1) data/meals.json 생성 (영양·타이머·준비물·복구/주의·팩 환산)
+python3 tools/build_site.py      # 2) 레시피 42 + 허브 17 + sitemap + robots + index catalog
+python3 tools/build_preview.py   # 3) 단일 파일(preview.html) — 필요할 때만
+python3 tools/validate.py        # 4) 전수 검증 (exit 1 이면 실패)
+```
+
+배포 도메인을 바꿀 때는 `tools/build_data.py` 의 `site.baseUrl` 한 곳만 고치고 1·2번을 다시 실행합니다.
+(현재 값 `https://slwl120001-arch.github.io/meal-lab` — GitHub Pages 공개 주소. canonical·OG·sitemap이 모두 이 값을 씁니다.)
+
+## 3. 배포
+
+| 방법 | 절차 |
+|---|---|
+| **Cloudflare Pages** | 빌드 명령 없음, 출력 디렉터리를 이 폴더로 지정 |
+| **GitHub Pages** | 저장소에 이 폴더 내용을 올리고 Settings → Pages → Branch `main` / `/root` · 공개 주소 <https://slwl120001-arch.github.io/meal-lab/> |
+| **로컬 확인** | `cd meal-lab && python3 -m http.server 8000` → <http://localhost:8000> |
+| **서버 없이** | `preview.html` 더블클릭 (데이터·사진이 파일 안에 들어 있음) |
+
+## 4. 레시피를 늘리는 법 (100종 확장 대비)
+
+개수는 코드에 고정돼 있지 않습니다. `tools/build_data.py` 의 `meal(...)` 호출만 늘리면
+데이터·목록·허브·sitemap·검증이 모두 같은 규칙으로 따라갑니다.
+
+```python
+meal(
+    "chicken", "health", "chicken-coconut-curry",       # 재료, 목적, slug(URL·이미지 파일명)
+    "닭가슴살 코코넛 카레",                              # name (2~3어절·16자 이내, 검색어형)
+    "닭가슴살 코코넛 카레 & 잡곡밥",                     # subtitle (상세 이름, 중복 금지)
+    "한 냄비 20분, 향신료로 짠맛을 줄인 한 끼",          # headline
+    "20분", "쉬움",
+    ["high-protein", "low-sugar"], ["pan"],              # 상황 태그 / 조리도구
+    [("닭가슴살", 130, "닭가슴살 600g 1팩"), ...],        # (재료명, 1인분 g/ml, 마트 단위)
+    [핵심 3, ...], [조리 4단계, ...], [팁 3, ...],
+    [{"q": "...", "a": "..."}, {"q": "...", "a": "..."}],  # FAQ 2개 (영양 FAQ 1개는 자동)
+    swap=["..."],                                        # 선택
+    yt={"id": "", "channel": "", "title": "", "timestamps": []},  # 선택
+)
+```
+
+그리고 `IMAGES` 에 대표 사진 alt + 단계 컷 4개를 적습니다.
+v4에서 새 레시피가 자동으로 받는 것은 아래와 같습니다.
+
+| 항목 | 규칙 |
+|---|---|
+| `steps[i].timer` | 문장의 `N분`·`N초`·`N시간`을 초로 환산. `3분씩`은 한 면 기준, `2분 볶다가 30초 더`는 합산 |
+| `kit` | 단계 문장의 도구(냄비·팬·에어프라이어·전자레인지·찜기·믹서·체)와 재료(달걀·물·밥)를 보고 3~8개 |
+| `pack` | 마트 단위 문자열(`600g 1팩`, `1kg`)을 파싱해 팩 수 환산용으로 저장 |
+| `allergens` | 재료명 → 알레르기 표시명 매핑으로 자동 판정 |
+| `rescue` / `caution` | **자동이 아님** — 아래 `RESCUE` / `CAUTION` 딕셔너리에 slug별로 적는다(검증기가 1~2개를 요구) |
+
+- `RESCUE` 는 `(상황, 대처)` 튜플 1~2개, `CAUTION` 은 주의 문장 1~2개입니다.
+- `"own": True` 를 넣으면 `images/steps/{slug}-{n}.jpg` 전용 컷을 씁니다(지금은 기존 14종).
+- 그 외에는 `images/steps/shared/{동작}.jpg` 12종을 조리 단계에 맞춰 매칭합니다 → **새 레시피마다 단계 컷 4장을 만들지 않아도 깨지는 이미지가 0건**입니다.
+- 새 재료(식품)를 쓰면 `FOOD`(100g당 kcal·단백질·지방·탄수·당류)에 값을 추가합니다. 검증기가 이 표로 영양을 다시 계산해 저장값과 대조합니다.
+
+### 태그·FAQ·영양 검증 규칙 (자동)
+
+| 태그 | 검증기가 요구하는 조건 |
+|---|---|
+| `high-protein` 고단백 | 1인분 단백질 ≥ 20g |
+| `low-sugar` 혈당·저당 | 첨가당(설탕·물엿·꿀·매실청·올리고당) 없음 + 당류 ≤ 8g |
+| `low-salt` 저염·담백 | 김치 없음 + 간장·미소 ≤ 6 + 소금 약간 |
+| `ten-min` 10분 컷 | `time` 이 5·8·10분 |
+| FAQ | 레시피마다 2~3개 (마지막 1개는 열량·단백질·당류 자동 문항) |
+| 타이머 | 시간 언급이 있는 단계에는 반드시 `timer`(5초~60분) |
+| 준비물 | 3~8개, 중복 0, 재료명이 아닌 도구·용기 |
+| 복구/주의 | rescue 1~2 · caution 1~2, 대처 문장 15자 이상 |
+
+## 5. SEO 구성
+
+| 항목 | 내용 |
+|---|---|
+| 개별 URL | `recipes/{slug}.html` — 레시피 1종 = HTML 1장 (JS 없이도 전체 내용 표시) |
+| title | `{요리명} 레시피 — {목적} {kcal}kcal·{시간}` |
+| description | 부제 + 열량·단백질·당류 + 태그 (60~160자) |
+| canonical / OG | 페이지마다 자기 URL·이미지 (`images/dishes/{slug}.jpg`) |
+| JSON-LD | `Recipe`(재료·단계·영양·시간) + `FAQPage`(2~3문항) + `BreadcrumbList` |
+| 허브 | 목적·재료·상황·도구별 `CollectionPage` + `ItemList` + `FAQPage` |
+| 내부 링크 | 레시피 ↔ 허브(빵부스러기·태그) ↔ 관련 레시피 3장, 메인 하단 전체 목록 |
+| sitemap | 61개 URL(메인·목록·레시피 42·허브 17) + lastmod |
+| robots | 전체 허용 + sitemap 위치 |
+| 메인 | `WebSite` + `SearchAction`, 하단 크롤러용 전체 목록(스크립트 없이 링크 노출) |
+
+## 6. 검증
+
+```bash
+python3 tools/validate.py        # 데이터·이미지·페이지·링크·JSON-LD·v5 계량/집계 전수 (11,725항목)
+python3 tools/verify_browser.py  # 61페이지 순회 + 메인 인터랙션 + v5 기능 + 스크린샷
+```
+
+`verify_browser.py` 실행에는 Chromium 라이브러리·폰트 경로가 필요합니다.
+
+```bash
+LD_LIBRARY_PATH=/workspace/.browserlibs/usr/lib/x86_64-linux-gnu \
+FONTCONFIG_FILE=/workspace/.fonts/fonts.conf \
+python3 tools/verify_browser.py
+```
+
+최근 결과는 `VERIFY.md`에 있습니다.
+
+## 7. 영양 수치 기준
+
+- 100g당 성분: 농촌진흥청 국가표준식품성분표(10개정)·식약처 식품영양성분 DB
+- 비타민D: 농촌진흥청 보도자료(2018-06-20) **가식부 60g 기준** — 달걀 13μg, 연어 20μg
+- 기준량: 「2025 한국인 영양소 섭취기준」 비타민D 충분섭취량 10μg(12~64세), 상한 100μg
+- 표시값은 1인분 **조리 전 원료 중량**으로 계산한 추정값이며, 상세·개별 페이지에 `영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30`으로 표기합니다.
+
+## 8. 제휴 링크 (수익화 스위치)
+
+| 위치 | 필드 | 비어 있을 때 | 채우면 |
+|---|---|---|---|
+| 각 재료 | `coupangUrl` | 쿠팡 검색으로 이동, 배지 '연결 대기' 톤 | 파트너스 링크(배지 진하게, `rel="sponsored"`) |
+| 각 재료 | `connectUrl` | 네이버 쇼핑 검색으로 이동 | 쇼핑커넥트 링크 |
+| 장보기 줄 | 위 두 필드 | `쿠팡`·`커넥트` 소형 버튼 | 같은 링크를 소형 버튼으로 |
+| 각 레시피 | `mealkit.url` | 네이버 쇼핑 검색 + '링크 준비 중' | 밀키트 링크(CTA 활성) |
+
+현재 재료 294행 × 2 + 밀키트 42 슬롯이 비어 있고, 비어 있는 동안은 끊긴 링크(`#`)가 아니라 **실제 검색 결과**로 연결됩니다.
+
+## 9. 유튜브 참고 영상 슬롯
+
+레시피 객체의 `youtube` 는 `{id, channel, title, timestamps[]}` 입니다.
+
+- `id` 가 있으면: 상세 페이지·허브 카드에서 "참고 영상 · 유튜브에서 열기" 카드 + 타임스탬프 칩(`watch?v=ID&t=초`)
+- `id` 가 비면: "슬롯 준비 중" 안내 + 유튜브 검색 링크 (빈 카드·깨진 임베드 없음)
+- 지금은 백종원 두부조림, 김현옥 닭가슴살 스테이크 등 **oembed로 존재를 확인한 2편**만 채워져 있습니다.
+
+## 10. 접근성·호환
+
+- 모바일 우선 반응형(390 / 700 / 940 / 1280), 키보드 포커스 표시, `aria-pressed`·`aria-live`
+- 타이머·조리 모드는 버튼(키보드 조작 가능), 조리 모드는 `Esc` 닫기·`←/→` 단계 이동
+- 화면 꺼짐 방지: `navigator.wakeLock`(https·localhost). 미지원·거부 브라우저에는 안내 문구를 보여 주고 나머지 기능은 그대로 동작
+- 알림음은 사용자가 타이머를 누른 뒤(사용자 제스처) WebAudio로 재생, `navigator.vibrate`가 있으면 함께 진동
+- 사진 `alt`·`width/height`, 대표 컷 `fetchpriority="high"`, 나머지 `loading="lazy"`
+- `prefers-color-scheme` 다크모드, `prefers-reduced-motion` 존중
+- 최신 Chrome·Safari·Edge·삼성 인터넷 기준 (fetch + ES6). `preview.html`은 `file://`에서도 동작
+- 모바일 하단 퀵 바는 손가락 44px 안팎, `env(safe-area-inset-bottom)` 반영. 찜·해 먹었어요·공유 버튼은 `aria-pressed`로 상태를 알린다
+
+## 11. 비공개 집계 — GA4 · Clarity 슬롯
+
+목적은 **정규 님 계정에서만** 실사용자·구매 클릭을 보는 것이고, 사이트 화면에는 아무것도 드러내지 않는다.
+
+| 위치 | 값 |
+|---|---|
+| `data/meals.json` → `site.analytics.ga4Id` | GA4 측정 ID(`G-XXXXXXXXXX`). 기본 `""` |
+| `data/meals.json` → `site.analytics.clarityId` | Microsoft Clarity 프로젝트 ID. 기본 `""` |
+
+- 두 값이 **비어 있으면** `js/analytics.js` 는 외부 스크립트를 넣지 않고 네트워크 요청도, 콘솔 출력도 없다. 이벤트는 메모리 기록만 남는다.
+- 값을 채우고 `build_data.py → build_site.py` 를 다시 돌리면 정적 페이지에는 `window.MEAL_ANALYTICS`, 메인 앱에는 `DATA.site.analytics` 로 설정이 들어가 GA4·Clarity가 켜진다.
+- 보내는 이벤트: `page_view`(페이지뷰) · `view_recipe`(상세 조회) · `search`(검색어·결과 수) · `affiliate_click`(`platform`=coupang|connect|mealkit, `recipe_id`, `item_name`) · `add_planner`(식단 담기·끼니·인분·오늘/요일) · `start_cook_mode`(조리 모드).
+- 제휴 클릭은 `data-aff` 속성 위임으로 앱·정적 페이지 모두 같은 규칙으로 잡는다(`js/analytics.js`).
+- 화면·UI에는 방문자 수·클릭 통계·관리자 버튼이 없다(`validate.py`·`verify_browser.py`가 문구·스크립트 삽입 여부를 검사).

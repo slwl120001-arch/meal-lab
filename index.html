@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111514" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<title>먹고 노는 식단연구소 · 건강식·다이어트식 교차 식단 42종</title>
+<meta name="description" content="목적(건강식·다이어트식)과 재료(닭고기·돼지소고기·연어생선·달걀·두부콩·그릭요거트·버섯채소), 상황·조리도구로 골라 42가지 레시피의 1인분 영양·조리법·단계 타이머·장보기 링크를 바로 봅니다.">
+<link rel="canonical" href="https://slwl120001-arch.github.io/meal-lab/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="먹고 노는 식단연구소">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="먹고 노는 식단연구소 · 건강식·다이어트식 교차 식단 42종">
+<meta property="og:description" content="목적과 재료만 고르면, 오늘 먹을 한 끼가 나옵니다. 1인분 영양·조리법·장보기까지 한 화면에.">
+<meta property="og:url" content="https://slwl120001-arch.github.io/meal-lab/">
+<meta property="og:image" content="https://slwl120001-arch.github.io/meal-lab/images/dishes/chicken-broccoli-stirfry.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥗</text></svg>">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebSite",
+ "name": "먹고 노는 식단연구소",
+ "url": "https://slwl120001-arch.github.io/meal-lab/",
+ "inLanguage": "ko",
+ "publisher": {"@type": "Organization", "name": "먹고 노는 데이터연구소"},
+ "potentialAction": {
+  "@type": "SearchAction",
+  "target": "https://slwl120001-arch.github.io/meal-lab/?q={search_term_string}",
+  "query-input": "required name=search_term_string"
+ }
+}
+</script>
+</head>
+<body data-goal="health">
+<a class="skip" href="#result">레시피 목록으로 바로 가기</a>
+
+<div class="app">
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="./" aria-label="먹고 노는 식단연구소 홈">
+        <span class="brand__mark" aria-hidden="true">🥗</span>
+        <span class="brand__text">
+          <strong>먹고 노는 식단연구소</strong>
+          <small>건강식 · 다이어트식 교차 식단</small>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="레시피 둘러보기">
+        <a href="recipes/index.html">전체 레시피</a>
+        <a href="goals/health.html">건강식</a>
+        <a href="goals/diet.html">다이어트식</a>
+        <a href="situations/high-protein.html">고단백</a>
+        <a href="equipment/airfryer.html">에어프라이어</a>
+      </nav>
+      <span class="topbar__badge" id="goalBadge">🌿 건강식</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero__eyebrow"><span></span>목적 × 재료 × 상황 × 도구</p>
+      <h1>오늘 뭐 먹지?<br><em>조건 세 개</em>면 끝.</h1>
+      <p class="hero__sub">
+        같은 재료라도 <b>건강식</b>은 영양 균형, <b>다이어트식</b>은 저당·저지방 조리법으로 바뀝니다.
+        42가지 레시피의 1인분 영양·단계 타이머·준비물·장보기·주간 식단까지 한 화면에.
+      </p>
+
+      <div class="search">
+        <label class="search__box" for="q">
+          <span class="search__icon" aria-hidden="true">🔍</span>
+          <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="요리명·재료·도구 검색 — 두부, ㄷㅂ, 계란">
+          <button type="button" class="search__clear" id="qClear" aria-label="검색어 지우기" hidden>✕</button>
+        </label>
+        <p class="search__hint" id="searchHint">초성(ㄷㅂ)·동의어(계란→달걀)·1글자 오타까지 찾습니다. 요리명·재료·도구를 함께 뒤집니다.</p>
+      </div>
+    </section>
+
+    <div class="randbar">
+      <button type="button" class="btn btn--random" id="randomPick">
+        <span class="btn--random__emoji" aria-hidden="true">🎲</span>
+        <span class="btn--random__text">오늘 딱 하나 추천<small id="randomHint">건강식 안에서 무작위로</small></span>
+      </button>
+    </div>
+
+    <section class="filters" aria-label="레시피 필터">
+      <div class="frow">
+        <span class="frow__label">목적</span>
+        <div class="frow__chips" id="goalChips"></div>
+      </div>
+      <div class="frow">
+        <span class="frow__label">재료 <small>여러 개</small></span>
+        <div class="frow__chips" id="ingChips"></div>
+        <div class="ingmode" id="ingMode" hidden></div>
+      </div>
+      <div class="adv" id="advPanel">
+        <div class="frow">
+          <span class="frow__label">상황 <small>여러 개</small></span>
+          <div class="frow__chips" id="sitChips"></div>
+        </div>
+        <div class="frow">
+          <span class="frow__label">도구 <small>여러 개</small></span>
+          <div class="frow__chips" id="toolChips"></div>
+        </div>
+      </div>
+      <button type="button" class="advtoggle" id="advToggle" aria-expanded="false" aria-controls="advPanel">
+        <span aria-hidden="true">⚙</span> <span data-advlabel>상세 필터 펼치기</span> <small>상황 · 도구</small>
+      </button>
+    </section>
+
+    <div class="layout">
+      <section class="panel results" id="result" aria-live="polite" tabindex="-1">
+        <div class="results__head">
+          <div>
+            <h2 id="resultsTitle">레시피</h2>
+            <p class="results__sub" id="resultsSub">불러오는 중…</p>
+          </div>
+          <div class="results__tools">
+            <button type="button" class="fchip fchip--fav" id="favOnly" aria-pressed="false"><span aria-hidden="true">⭐</span> 찜한 요리만</button>
+            <label class="sort" for="sort">정렬
+              <select id="sort">
+                <option value="default">추천순</option>
+                <option value="kcal">열량 낮은순</option>
+                <option value="protein">단백질 높은순</option>
+                <option value="time">빠른 순</option>
+              </select>
+            </label>
+            <button type="button" class="link-btn" id="reset">필터 초기화</button>
+          </div>
+        </div>
+
+        <div class="cards cards--2" id="cards"></div>
+        <div class="empty" id="empty" hidden>
+          <p><b>조건에 맞는 레시피가 없어요.</b></p>
+          <p>상황·도구 필터를 하나 줄이거나 검색어를 짧게 바꿔 보세요.</p>
+          <button type="button" class="btn btn--primary" id="emptyReset">필터 초기화</button>
+        </div>
+        <div id="detail" class="detail" hidden></div>
+      </section>
+
+      <aside class="side">
+        <section class="panel planner" id="plannerPanel" aria-labelledby="plannerTitle">
+          <div class="panel__head">
+            <h2 id="plannerTitle">식단 플래너</h2>
+            <span class="pill" id="planKcal">0 kcal</span>
+          </div>
+          <div class="plantabs" id="planTabs" role="tablist" aria-label="오늘·주간 식단"></div>
+          <p class="plan__scope" id="planScope">오늘 식단</p>
+          <div class="slots" id="slots"></div>
+          <div class="panel__foot">
+            <span class="panel__note">이 브라우저에만 저장됩니다</span>
+            <button type="button" class="link-btn" id="clearPlan">전체 비우기</button>
+          </div>
+        </section>
+
+        <section class="panel shopping" id="shoppingPanel" aria-labelledby="shoppingTitle">
+          <div class="panel__head">
+            <h2 id="shoppingTitle">장보기 목록</h2>
+            <span class="pill pill--ghost" id="shopCount">0</span>
+          </div>
+          <p class="shop__scope" id="shopScope">오늘 식단 기준 · 양념 제외</p>
+          <ul class="shop" id="shop"></ul>
+          <div class="panel__foot">
+            <span class="panel__note">카톡 붙여넣기용 · 팩 단위 환산</span>
+            <span class="panel__acts">
+              <button type="button" class="link-btn" id="copyShop">복사</button>
+              <button type="button" class="link-btn" id="shareShop">공유</button>
+            </span>
+          </div>
+        </section>
+
+        <section class="panel hubs" aria-labelledby="hubsTitle">
+          <div class="panel__head"><h2 id="hubsTitle">허브로 찾기</h2></div>
+          <div class="hub__links hub__links--side" id="hubLinks"></div>
+        </section>
+
+        <section class="facts" aria-labelledby="factsTitle">
+          <div class="section-head">
+            <h2 id="factsTitle">채널에서 검증한 수치</h2>
+          </div>
+          <div id="factList"></div>
+        </section>
+      </aside>
+    </div>
+
+    <!-- catalog:start -->
+    <section class="catalog" aria-labelledby="catalogTitle">
+      <div class="section-head">
+        <h2 id="catalogTitle">전체 레시피 42종</h2>
+        <span class="section-head__hint">재료별로 묶어 링크했습니다</span>
+      </div>
+      <div class="cat__grid">
+      <div class="cat__group">
+        <h3><a href="ingredients/chicken.html">🍗 닭고기 <small>6가지</small></a></h3>
+        <ul><li><a href="recipes/chicken-broccoli-stirfry.html"><span class="cat__name">닭가슴살 볶음</span><span class="cat__meta">건강식 · 387 kcal · 단백질 34.6g</span></a></li><li><a href="recipes/chicken-seaweed-soup.html"><span class="cat__name">닭가슴살 미역국</span><span class="cat__meta">건강식 · 299 kcal · 단백질 27.9g</span></a></li><li><a href="recipes/chicken-tomato-stew.html"><span class="cat__name">닭가슴살 토마토 스튜</span><span class="cat__meta">건강식 · 359 kcal · 단백질 32.8g</span></a></li><li><a href="recipes/chicken-steak.html"><span class="cat__name">닭가슴살 스테이크</span><span class="cat__meta">다이어트식 · 218 kcal · 단백질 36.6g</span></a></li><li><a href="recipes/chicken-airfryer.html"><span class="cat__name">닭가슴살 에어프라이어 구이</span><span class="cat__meta">다이어트식 · 215 kcal · 단백질 35.4g</span></a></li><li><a href="recipes/chicken-microwave-steam.html"><span class="cat__name">닭가슴살 전자레인지 찜</span><span class="cat__meta">다이어트식 · 203 kcal · 단백질 32.5g</span></a></li></ul>
+      </div>
+      <div class="cat__group">
+        <h3><a href="ingredients/beefpork.html">🥩 돼지·소고기 <small>6가지</small></a></h3>
+        <ul><li><a href="recipes/pork-bulgogi.html"><span class="cat__name">돼지고기 불고기</span><span class="cat__meta">건강식 · 415 kcal · 단백질 25.3g</span></a></li><li><a href="recipes/beef-seaweed-soup.html"><span class="cat__name">소고기 미역국</span><span class="cat__meta">건강식 · 306 kcal · 단백질 21.7g</span></a></li><li><a href="recipes/pork-kimchi-stew.html"><span class="cat__name">돼지고기 김치찌개</span><span class="cat__meta">건강식 · 413 kcal · 단백질 28.8g</span></a></li><li><a href="recipes/beef-steak.html"><span class="cat__name">소고기 스테이크</span><span class="cat__meta">다이어트식 · 223 kcal · 단백질 27.1g</span></a></li><li><a href="recipes/beef-bean-sprout-stirfry.html"><span class="cat__name">소고기 숙주볶음</span><span class="cat__meta">다이어트식 · 198 kcal · 단백질 24.0g</span></a></li><li><a href="recipes/pork-suyuk.html"><span class="cat__name">돼지고기 수육</span><span class="cat__meta">다이어트식 · 264 kcal · 단백질 26.1g</span></a></li></ul>
+      </div>
+      <div class="cat__group">
+        <h3><a href="ingredients/fish.html">🐟 연어·생선 <small>6가지</small></a></h3>
+        <ul><li><a href="recipes/salmon-avocado-salad.html"><span class="cat__name">연어구이 샐러드</span><span class="cat__meta">건강식 · 419 kcal · 단백질 24.8g</span></a></li><li><a href="recipes/salmon-airfryer.html"><span class="cat__name">연어 에어프라이어 구이</span><span class="cat__meta">건강식 · 266 kcal · 단백질 26.2g</span></a></li><li><a href="recipes/cod-clear-soup.html"><span class="cat__name">대구 맑은탕</span><span class="cat__meta">건강식 · 149 kcal · 단백질 23.6g</span></a></li><li><a href="recipes/cod-steam.html"><span class="cat__name">대구찜</span><span class="cat__meta">다이어트식 · 219 kcal · 단백질 33.9g</span></a></li><li><a href="recipes/tuna-salad.html"><span class="cat__name">참치 샐러드</span><span class="cat__meta">다이어트식 · 164 kcal · 단백질 26.1g</span></a></li><li><a href="recipes/salmon-poke.html"><span class="cat__name">연어 포케</span><span class="cat__meta">다이어트식 · 426 kcal · 단백질 25.5g</span></a></li></ul>
+      </div>
+      <div class="cat__group">
+        <h3><a href="ingredients/egg.html">🥚 달걀 <small>6가지</small></a></h3>
+        <ul><li><a href="recipes/spinach-omelette.html"><span class="cat__name">시금치 오믈렛</span><span class="cat__meta">건강식 · 378 kcal · 단백질 19.7g</span></a></li><li><a href="recipes/egg-steam.html"><span class="cat__name">계란찜</span><span class="cat__meta">건강식 · 193 kcal · 단백질 14.2g</span></a></li><li><a href="recipes/egg-avocado-toast.html"><span class="cat__name">아보카도 달걀 토스트</span><span class="cat__meta">건강식 · 434 kcal · 단백질 22.3g</span></a></li><li><a href="recipes/egg-salad.html"><span class="cat__name">계란 샐러드</span><span class="cat__meta">다이어트식 · 217 kcal · 단백질 19.4g</span></a></li><li><a href="recipes/egg-vegetable-scramble.html"><span class="cat__name">달걀 채소 스크램블</span><span class="cat__meta">다이어트식 · 264 kcal · 단백질 17.9g</span></a></li><li><a href="recipes/egg-cabbage-soup.html"><span class="cat__name">달걀 배추국</span><span class="cat__meta">다이어트식 · 202 kcal · 단백질 16.7g</span></a></li></ul>
+      </div>
+      <div class="cat__group">
+        <h3><a href="ingredients/soy.html">🫘 두부·콩 <small>6가지</small></a></h3>
+        <ul><li><a href="recipes/tofu-braised.html"><span class="cat__name">두부조림</span><span class="cat__meta">건강식 · 347 kcal · 단백질 20.4g</span></a></li><li><a href="recipes/tofu-soybean-soup.html"><span class="cat__name">두부 된장국</span><span class="cat__meta">건강식 · 247 kcal · 단백질 14.2g</span></a></li><li><a href="recipes/tofu-egg-steam.html"><span class="cat__name">두부 달걀찜</span><span class="cat__meta">건강식 · 272 kcal · 단백질 23.8g</span></a></li><li><a href="recipes/tofu-steak.html"><span class="cat__name">두부 스테이크</span><span class="cat__meta">다이어트식 · 255 kcal · 단백질 21.6g</span></a></li><li><a href="recipes/tofu-salad.html"><span class="cat__name">두부 샐러드</span><span class="cat__meta">다이어트식 · 181 kcal · 단백질 15.1g</span></a></li><li><a href="recipes/tofu-mushroom-stirfry.html"><span class="cat__name">두부 버섯볶음</span><span class="cat__meta">다이어트식 · 196 kcal · 단백질 16.7g</span></a></li></ul>
+      </div>
+      <div class="cat__group">
+        <h3><a href="ingredients/yogurt.html">🥛 그릭요거트 <small>6가지</small></a></h3>
+        <ul><li><a href="recipes/greek-yogurt-bowl.html"><span class="cat__name">그릭요거트 볼</span><span class="cat__meta">건강식 · 243 kcal · 단백질 17.7g</span></a></li><li><a href="recipes/yogurt-oat-pancake.html"><span class="cat__name">요거트 오트 팬케이크</span><span class="cat__meta">건강식 · 430 kcal · 단백질 27.3g</span></a></li><li><a href="recipes/yogurt-smoothie.html"><span class="cat__name">그릭요거트 스무디</span><span class="cat__meta">건강식 · 267 kcal · 단백질 17.2g</span></a></li><li><a href="recipes/yogurt-chicken-salad.html"><span class="cat__name">닭가슴살 샐러드</span><span class="cat__meta">다이어트식 · 194 kcal · 단백질 29.0g</span></a></li><li><a href="recipes/yogurt-tuna-dip.html"><span class="cat__name">참치 요거트 딥</span><span class="cat__meta">다이어트식 · 182 kcal · 단백질 30.9g</span></a></li><li><a href="recipes/yogurt-cucumber-salad.html"><span class="cat__name">오이 요거트 샐러드</span><span class="cat__meta">다이어트식 · 164 kcal · 단백질 12.1g</span></a></li></ul>
+      </div>
+      <div class="cat__group">
+        <h3><a href="ingredients/veg.html">🍄 버섯·채소 <small>6가지</small></a></h3>
+        <ul><li><a href="recipes/mushroom-rice-bowl.html"><span class="cat__name">버섯솥밥</span><span class="cat__meta">건강식 · 389 kcal · 단백질 16.4g</span></a></li><li><a href="recipes/mushroom-grill.html"><span class="cat__name">버섯구이</span><span class="cat__meta">건강식 · 162 kcal · 단백질 12.3g</span></a></li><li><a href="recipes/tomato-vegetable-soup.html"><span class="cat__name">토마토 채소 수프</span><span class="cat__meta">건강식 · 268 kcal · 단백질 11.8g</span></a></li><li><a href="recipes/mushroom-hotpot.html"><span class="cat__name">버섯 전골</span><span class="cat__meta">다이어트식 · 192 kcal · 단백질 17.1g</span></a></li><li><a href="recipes/cabbage-salad.html"><span class="cat__name">양배추 샐러드</span><span class="cat__meta">다이어트식 · 205 kcal · 단백질 11.9g</span></a></li><li><a href="recipes/mushroom-microwave-steam.html"><span class="cat__name">버섯 전자레인지찜</span><span class="cat__meta">다이어트식 · 151 kcal · 단백질 13.1g</span></a></li></ul>
+      </div>
+      </div>
+    </section>
+    <!-- catalog:end -->
+  </main>
+
+  <footer class="foot">
+    <div class="foot__brand">
+      <span aria-hidden="true">🥗</span>
+      <p><strong>먹고 노는 식단연구소</strong><small>먹고 노는 데이터연구소 · 건강·식단 시리즈</small></p>
+    </div>
+    <nav class="foot__links" aria-label="사이트 안내">
+      <a href="recipes/index.html">전체 레시피</a>
+      <a href="goals/health.html">건강식</a>
+      <a href="goals/diet.html">다이어트식</a>
+      <a href="ingredients/chicken.html">닭고기</a>
+      <a href="situations/ten-min.html">10분 컷</a>
+      <a href="equipment/microwave.html">전자레인지</a>
+    </nav>
+    <div class="foot__sources" id="sources"></div>
+    <p class="foot__notice" id="notice"></p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<nav class="quickbar" id="quickBar" aria-label="빠른 이동">
+  <button type="button" data-jump="planner"><span aria-hidden="true">📅</span> 식단 <b id="qPlan">0</b></button>
+  <button type="button" data-jump="shopping"><span aria-hidden="true">🛒</span> 장보기 <b id="qShop">0</b></button>
+  <button type="button" data-jump="fav"><span aria-hidden="true">⭐</span> 찜 <b id="qFav">0</b></button>
+</nav>
+
+<noscript><p style="padding:24px;text-align:center">이 페이지의 필터·검색은 JavaScript가 필요합니다. 아래 ‘전체 레시피’ 목록은 스크립트 없이도 열립니다.</p></noscript>
+<script src="js/analytics.js" defer></script>
+<script src="js/widgets.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>
