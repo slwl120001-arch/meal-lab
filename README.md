@@ -17,6 +17,7 @@
 | 2 | **신규 실사 사진 58장** | Wikimedia Commons의 CC0·PD·CC BY·CC BY-SA만 사용. 후보 컨택트시트 육안 선별 → 3:2 크롭(1000×667, 목록은 900×600로 경량화) → `image_credits.json` 95건 · `credits.html` 95장 |
 | 3 | **유튜브 실영상 100/100** | `data/youtube_links.json` 신규 58편 추가, `oembed` 200 확인 |
 | 4 | **쿠팡 파트너스 실링크 100/100** | 밀키트 100종 + 재료 20키(고등어·새우·유부 추가). `link.coupang.com` 단축 링크 → `lptag=AF4983873` 확인 |
+| 4-1 | **주재료 20키 로켓배송 최저가 링크** | `filterType=rocket_wow`(로켓배송) + `sorter=salePriceAsc`(낮은가격순) + `lptag=AF4983873`. 쿠팡 파트너스 간편 링크는 검색 URL의 정렬·필터 파라미터를 떨어뜨려서(302 목적지에 `sorter`·`filterType` 없음) 추적 파라미터를 붙인 직접 URL을 쓴다 |
 | 5 | **검증** | `validate.py` **27,315항목 0실패**(경고 1: 조합별 편차). 라이브: sitemap 119 URL 200 · 콘솔오류 0 · 이미지 깨짐 0, 건강식 50·다이어트식 50 카운트 확인. 기록 `VERIFY_100.md` |
 
 ## v6에서 더한 것 (첫 로딩 1초 컷 · 실제 제휴 링크)
