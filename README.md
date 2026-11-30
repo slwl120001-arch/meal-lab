@@ -1,13 +1,23 @@
-# 🥗 먹고 노는 식단연구소 (meal-lab) v5
+# 🥗 먹고 노는 식단연구소 (meal-lab) v7
 
 목적(**건강식 / 다이어트식**) × 재료(**7종**) × 상황·조리도구로 레시피를 골라
 1인분 영양·재료 구매 링크·조리 단계(**단계별 타이머**)·준비물·실패 복구·자주 묻는 질문·밀키트까지 한 화면에서 보는 정적 사이트입니다.
 
-- **레시피 42종** (7재료 × 2목적 × 3종)
-- **개별 정적 페이지 42장** `recipes/{slug}.html` — Recipe·FAQ·Breadcrumb JSON-LD, OG 태그, 자기 canonical
+- **레시피 100종** (건강식 50 · 다이어트식 50, 7재료)
+- **개별 정적 페이지 100장** `recipes/{slug}.html` — Recipe·FAQ·Breadcrumb JSON-LD, OG 태그, 자기 canonical
 - **허브 17장** — 목적 2 · 재료 7 · 상황 4 · 도구 4 (`goals/` `ingredients/` `situations/` `equipment/`)
 - **다중 필터 + 실시간 검색** — 목적 / 재료(**다중 선택 OR·AND**) / 상황(고단백·혈당저당·저염담백·10분컷) / 도구(프라이팬·에어프라이어·전자레인지·볼노볼) / 정렬
 - 빌드 도구 없이 **순수 HTML + CSS + ES6 JS + JSON**. 폴더째 올리면 GitHub Pages / Cloudflare Pages에서 그대로 동작
+
+## v7에서 더한 것 (100종 확장 · 신규 58종 실사·실영상·실링크)
+
+| # | 기능 | 구현 |
+|---|---|---|
+| 1 | **레시피 100종** | 건강식 50 + 다이어트식 50. 신규 58종은 닭고기 10 · 돼지소고기 8 · 생선 8 · 달걀 8 · 두부콩 8 · 요거트 8 · 버섯채소 8. 모든 항목이 v6 스키마(영양·타이머·준비물·복구·주의·알레르기·팩 환산·FAQ)를 그대로 갖춤 |
+| 2 | **신규 실사 사진 58장** | Wikimedia Commons의 CC0·PD·CC BY·CC BY-SA만 사용. 후보 컨택트시트 육안 선별 → 3:2 크롭(1000×667, 목록은 900×600로 경량화) → `image_credits.json` 95건 · `credits.html` 95장 |
+| 3 | **유튜브 실영상 100/100** | `data/youtube_links.json` 신규 58편 추가, `oembed` 200 확인 |
+| 4 | **쿠팡 파트너스 실링크 100/100** | 밀키트 100종 + 재료 20키(고등어·새우·유부 추가). `link.coupang.com` 단축 링크 → `lptag=AF4983873` 확인 |
+| 5 | **검증** | `validate.py` **27,315항목 0실패**(경고 1: 조합별 편차). 라이브: sitemap 119 URL 200 · 콘솔오류 0 · 이미지 깨짐 0, 건강식 50·다이어트식 50 카운트 확인. 기록 `VERIFY_100.md` |
 
 ## v6에서 더한 것 (첫 로딩 1초 컷 · 실제 제휴 링크)
 
@@ -51,7 +61,7 @@
 ```
 meal-lab/
 ├── index.html                 메인 (필터·검색·카드 그리드·상세 뷰·플래너)  ← catalog 블록은 빌드가 갱신
-├── recipes/{slug}.html        레시피 42장 (자동 생성)
+├── recipes/{slug}.html        레시피 100장 (자동 생성)
 ├── recipes/index.html         전체 레시피 목록 (자동 생성)
 ├── goals/{id}.html            목적 허브 2장 (자동 생성)
 ├── ingredients/{id}.html      재료 허브 7장 (자동 생성)
@@ -63,7 +73,7 @@ meal-lab/
 ├── js/widgets.js              공용 조리 도우미 (타이머·조리 모드·화면 꺼짐 방지·준비물 체크·찜/해먹음·공유)
 ├── js/analytics.js            비공개 집계 (GA4·Clarity 슬롯, ID 비면 완전 무동작)
 ├── data/meals.json            ★ 모든 콘텐츠 (생성물)
-├── images/dishes/{slug}.jpg   대표 요리 사진 42장 (1000×667 · 무료 라이선스 실사 37 + 자체 생성 5)
+├── images/dishes/{slug}.jpg   대표 요리 사진 100장 (900×600 · 무료 라이선스 실사 95 + 자체 생성 5)
 ├── images/steps/{slug}-{1..4}.jpg  레시피 전용 조리 단계 컷 56장 (480×320)
 ├── images/steps/shared/{동작}.jpg  공용 조리 동작 컷 12장 (480×320)
 ├── preview.html               단일 파일 빌드 (서버 없이 열기, 3.44MB)
@@ -75,7 +85,7 @@ meal-lab/
 ├── tools/photo_search*.py     Commons·Pexels 실사 사진 검색·후보 수집
 ├── tools/photo_apply*.py      선별 사진 1800px 다운로드 → 1000×667 크롭·저장
 ├── tools/build_preview.py     index+css+js+json+이미지 → preview.html
-├── tools/validate.py          데이터·페이지 전수 검사 (10,832항목)
+├── tools/validate.py          데이터·페이지 전수 검사 (27,315항목)
 ├── tools/verify_browser.py    브라우저 전수 검증 + 스크린샷
 └── tools/screens.py           화면 캡처만 빠르게 (개발용)
 ```
@@ -164,14 +174,14 @@ v4에서 새 레시피가 자동으로 받는 것은 아래와 같습니다.
 | JSON-LD | `Recipe`(재료·단계·영양·시간) + `FAQPage`(2~3문항) + `BreadcrumbList` |
 | 허브 | 목적·재료·상황·도구별 `CollectionPage` + `ItemList` + `FAQPage` |
 | 내부 링크 | 레시피 ↔ 허브(빵부스러기·태그) ↔ 관련 레시피 3장, 메인 하단 전체 목록 |
-| sitemap | 61개 URL(메인·목록·레시피 42·허브 17) + lastmod |
+| sitemap | 119개 URL(메인·목록·레시피 100·허브 17) + lastmod |
 | robots | 전체 허용 + sitemap 위치 |
 | 메인 | `WebSite` + `SearchAction`, 하단 크롤러용 전체 목록(스크립트 없이 링크 노출) |
 
 ## 6. 검증
 
 ```bash
-python3 tools/validate.py        # 데이터·이미지·페이지·링크·JSON-LD·v5 계량/집계 전수 (11,725항목)
+python3 tools/validate.py        # 데이터·이미지·페이지·링크·JSON-LD·계량/집계 전수 (27,315항목)
 python3 tools/verify_browser.py  # 61페이지 순회 + 메인 인터랙션 + v5 기능 + 스크린샷
 ```
 
