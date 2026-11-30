@@ -1,0 +1,356 @@
+[
+ {
+  "kind": "ingredient",
+  "key": "고등어",
+  "term": "고등어",
+  "url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EB%93%B1%EC%96%B4"
+ },
+ {
+  "kind": "mealkit",
+  "key": "chicken-curry",
+  "term": "닭가슴살 카레 밀키트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%B9%B4%EB%A0%88%20%EB%B0%80%ED%82%A4%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "chicken-tteokgalbi",
+  "term": "닭가슴살 떡갈비 세트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EB%96%A1%EA%B0%88%EB%B9%84%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "chicken-fried-rice",
+  "term": "닭가슴살 볶음밥 밀키트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EB%B3%B6%EC%9D%8C%EB%B0%A5%20%EB%B0%80%ED%82%A4%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "chicken-radish-soup",
+  "term": "닭가슴살 무국 밀키트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EB%AC%B4%EA%B5%AD%20%EB%B0%80%ED%82%A4%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "chicken-mushroom-soup",
+  "term": "버섯 치킨 수프",
+  "url": "https://www.coupang.com/np/search?q=%EB%B2%84%EC%84%AF%20%EC%B9%98%ED%82%A8%20%EC%88%98%ED%94%84"
+ },
+ {
+  "kind": "mealkit",
+  "key": "chicken-cucumber-naengchae",
+  "term": "닭가슴살 겨자 냉채 세트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EA%B2%A8%EC%9E%90%20%EB%83%89%EC%B1%84%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "chicken-skewer",
+  "term": "닭가슴살 꼬치 세트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EA%BC%AC%EC%B9%98%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "chicken-tofu-patty",
+  "term": "닭가슴살 두부 패티",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EB%91%90%EB%B6%80%20%ED%8C%A8%ED%8B%B0"
+ },
+ {
+  "kind": "mealkit",
+  "key": "chicken-cabbage-ssam",
+  "term": "닭가슴살 쌈 세트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%8C%88%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "chicken-tomato-salad",
+  "term": "닭가슴살 토마토 샐러드",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%ED%86%A0%EB%A7%88%ED%86%A0%20%EC%83%90%EB%9F%AC%EB%93%9C"
+ },
+ {
+  "kind": "mealkit",
+  "key": "beef-mushroom-bulgogi",
+  "term": "소고기 버섯불고기 밀키트",
+  "url": "https://www.coupang.com/np/search?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B2%84%EC%84%AF%EB%B6%88%EA%B3%A0%EA%B8%B0%20%EB%B0%80%ED%82%A4%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "pork-soybean-stew",
+  "term": "돼지고기 된장찌개 세트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8F%BC%EC%A7%80%EA%B3%A0%EA%B8%B0%20%EB%90%9C%EC%9E%A5%EC%B0%8C%EA%B0%9C%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "pork-pumpkin-braise",
+  "term": "돼지고기 단호박 조림",
+  "url": "https://www.coupang.com/np/search?q=%EB%8F%BC%EC%A7%80%EA%B3%A0%EA%B8%B0%20%EB%8B%A8%ED%98%B8%EB%B0%95%20%EC%A1%B0%EB%A6%BC"
+ },
+ {
+  "kind": "mealkit",
+  "key": "beef-radish-soup",
+  "term": "소고기 무국 밀키트",
+  "url": "https://www.coupang.com/np/search?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%AC%B4%EA%B5%AD%20%EB%B0%80%ED%82%A4%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "pork-eggplant-stirfry",
+  "term": "돼지고기 가지 볶음",
+  "url": "https://www.coupang.com/np/search?q=%EB%8F%BC%EC%A7%80%EA%B3%A0%EA%B8%B0%20%EA%B0%80%EC%A7%80%20%EB%B3%B6%EC%9D%8C"
+ },
+ {
+  "kind": "mealkit",
+  "key": "beef-paprika-stirfry",
+  "term": "소고기 파프리카 볶음",
+  "url": "https://www.coupang.com/np/search?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%ED%8C%8C%ED%94%84%EB%A6%AC%EC%B9%B4%20%EB%B3%B6%EC%9D%8C"
+ },
+ {
+  "kind": "mealkit",
+  "key": "pork-mushroom-airfryer",
+  "term": "돼지고기 버섯구이 세트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8F%BC%EC%A7%80%EA%B3%A0%EA%B8%B0%20%EB%B2%84%EC%84%AF%EA%B5%AC%EC%9D%B4%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "beef-lettuce-muchim",
+  "term": "소고기 상추무침 세트",
+  "url": "https://www.coupang.com/np/search?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%83%81%EC%B6%94%EB%AC%B4%EC%B9%A8%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "mackerel-grill",
+  "term": "고등어 소금구이 세트",
+  "url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%86%8C%EA%B8%88%EA%B5%AC%EC%9D%B4%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "tuna-bibimbap",
+  "term": "참치 비빔밥 밀키트",
+  "url": "https://www.coupang.com/np/search?q=%EC%B0%B8%EC%B9%98%20%EB%B9%84%EB%B9%94%EB%B0%A5%20%EB%B0%80%ED%82%A4%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "salmon-steak",
+  "term": "연어 레몬 스테이크",
+  "url": "https://www.coupang.com/np/search?q=%EC%97%B0%EC%96%B4%20%EB%A0%88%EB%AA%AC%20%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC"
+ },
+ {
+  "kind": "mealkit",
+  "key": "cod-miso-soup",
+  "term": "대구 미소국 밀키트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8C%80%EA%B5%AC%20%EB%AF%B8%EC%86%8C%EA%B5%AD%20%EB%B0%80%ED%82%A4%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "shrimp-airfryer",
+  "term": "새우 마늘구이 세트",
+  "url": "https://www.coupang.com/np/search?q=%EC%83%88%EC%9A%B0%20%EB%A7%88%EB%8A%98%EA%B5%AC%EC%9D%B4%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "tuna-cabbage-wrap",
+  "term": "참치 양배추 랩",
+  "url": "https://www.coupang.com/np/search?q=%EC%B0%B8%EC%B9%98%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EB%9E%A9"
+ },
+ {
+  "kind": "mealkit",
+  "key": "cod-tomato-braise",
+  "term": "대구 토마토조림",
+  "url": "https://www.coupang.com/np/search?q=%EB%8C%80%EA%B5%AC%20%ED%86%A0%EB%A7%88%ED%86%A0%EC%A1%B0%EB%A6%BC"
+ },
+ {
+  "kind": "mealkit",
+  "key": "shrimp-tofu-soup",
+  "term": "새우 두부국 밀키트",
+  "url": "https://www.coupang.com/np/search?q=%EC%83%88%EC%9A%B0%20%EB%91%90%EB%B6%80%EA%B5%AD%20%EB%B0%80%ED%82%A4%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "egg-roll",
+  "term": "달걀 계란말이 세트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80%20%EA%B3%84%EB%9E%80%EB%A7%90%EC%9D%B4%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "egg-tomato-stirfry",
+  "term": "달걀 토마토 볶음 세트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80%20%ED%86%A0%EB%A7%88%ED%86%A0%20%EB%B3%B6%EC%9D%8C%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "egg-shrimp-steam",
+  "term": "달걀 새우찜 키트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80%20%EC%83%88%EC%9A%B0%EC%B0%9C%20%ED%82%A4%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "egg-spinach-soup",
+  "term": "달걀 시금치국 세트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80%20%EC%8B%9C%EA%B8%88%EC%B9%98%EA%B5%AD%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "egg-cucumber-salad",
+  "term": "달걀 오이 샐러드",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80%20%EC%98%A4%EC%9D%B4%20%EC%83%90%EB%9F%AC%EB%93%9C"
+ },
+ {
+  "kind": "mealkit",
+  "key": "egg-soft-tofu-steam",
+  "term": "달걀 순두부찜 세트",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80%20%EC%88%9C%EB%91%90%EB%B6%80%EC%B0%9C%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "egg-mushroom-omelette",
+  "term": "달걀 버섯 오믈렛",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80%20%EB%B2%84%EC%84%AF%20%EC%98%A4%EB%AF%88%EB%A0%9B"
+ },
+ {
+  "kind": "mealkit",
+  "key": "egg-tuna-scramble",
+  "term": "달걀 참치 스크램블",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80%20%EC%B0%B8%EC%B9%98%20%EC%8A%A4%ED%81%AC%EB%9E%A8%EB%B8%94"
+ },
+ {
+  "kind": "mealkit",
+  "key": "sundubu-egg-soup",
+  "term": "순두부 달걀탕 세트",
+  "url": "https://www.coupang.com/np/search?q=%EC%88%9C%EB%91%90%EB%B6%80%20%EB%8B%AC%EA%B1%80%ED%83%95%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "tofu-yubu-riceball",
+  "term": "두부 유부초밥 세트",
+  "url": "https://www.coupang.com/np/search?q=%EB%91%90%EB%B6%80%20%EC%9C%A0%EB%B6%80%EC%B4%88%EB%B0%A5%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "tofu-bean-sprout-soup",
+  "term": "콩나물 두부국 밀키트",
+  "url": "https://www.coupang.com/np/search?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%91%90%EB%B6%80%EA%B5%AD%20%EB%B0%80%ED%82%A4%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "chickpea-curry",
+  "term": "병아리콩 카레 밀키트",
+  "url": "https://www.coupang.com/np/search?q=%EB%B3%91%EC%95%84%EB%A6%AC%EC%BD%A9%20%EC%B9%B4%EB%A0%88%20%EB%B0%80%ED%82%A4%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "tofu-cabbage-wrap",
+  "term": "두부 쌈 세트",
+  "url": "https://www.coupang.com/np/search?q=%EB%91%90%EB%B6%80%20%EC%8C%88%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "tofu-tomato-stew",
+  "term": "두부 토마토 스튜",
+  "url": "https://www.coupang.com/np/search?q=%EB%91%90%EB%B6%80%20%ED%86%A0%EB%A7%88%ED%86%A0%20%EC%8A%A4%ED%8A%9C"
+ },
+ {
+  "kind": "mealkit",
+  "key": "edamame-cucumber-salad",
+  "term": "에다마메 오이 샐러드",
+  "url": "https://www.coupang.com/np/search?q=%EC%97%90%EB%8B%A4%EB%A7%88%EB%A9%94%20%EC%98%A4%EC%9D%B4%20%EC%83%90%EB%9F%AC%EB%93%9C"
+ },
+ {
+  "kind": "mealkit",
+  "key": "tofu-seaweed-soup",
+  "term": "두부 미역국 밀키트",
+  "url": "https://www.coupang.com/np/search?q=%EB%91%90%EB%B6%80%20%EB%AF%B8%EC%97%AD%EA%B5%AD%20%EB%B0%80%ED%82%A4%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "yogurt-granola",
+  "term": "그릭요거트 그래놀라 세트",
+  "url": "https://www.coupang.com/np/search?q=%EA%B7%B8%EB%A6%AD%EC%9A%94%EA%B1%B0%ED%8A%B8%20%EA%B7%B8%EB%9E%98%EB%86%80%EB%9D%BC%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "yogurt-chicken-curry",
+  "term": "요거트 치킨 카레",
+  "url": "https://www.coupang.com/np/search?q=%EC%9A%94%EA%B1%B0%ED%8A%B8%20%EC%B9%98%ED%82%A8%20%EC%B9%B4%EB%A0%88"
+ },
+ {
+  "kind": "mealkit",
+  "key": "yogurt-potato-salad",
+  "term": "그릭요거트 감자 샐러드",
+  "url": "https://www.coupang.com/np/search?q=%EA%B7%B8%EB%A6%AD%EC%9A%94%EA%B1%B0%ED%8A%B8%20%EA%B0%90%EC%9E%90%20%EC%83%90%EB%9F%AC%EB%93%9C"
+ },
+ {
+  "kind": "mealkit",
+  "key": "yogurt-pumpkin-soup",
+  "term": "단호박 요거트 수프",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%A8%ED%98%B8%EB%B0%95%20%EC%9A%94%EA%B1%B0%ED%8A%B8%20%EC%88%98%ED%94%84"
+ },
+ {
+  "kind": "mealkit",
+  "key": "yogurt-chicken-wrap",
+  "term": "요거트 치킨 랩",
+  "url": "https://www.coupang.com/np/search?q=%EC%9A%94%EA%B1%B0%ED%8A%B8%20%EC%B9%98%ED%82%A8%20%EB%9E%A9"
+ },
+ {
+  "kind": "mealkit",
+  "key": "yogurt-broccoli-salad",
+  "term": "요거트 브로콜리 샐러드",
+  "url": "https://www.coupang.com/np/search?q=%EC%9A%94%EA%B1%B0%ED%8A%B8%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EC%83%90%EB%9F%AC%EB%93%9C"
+ },
+ {
+  "kind": "mealkit",
+  "key": "yogurt-tofu-dip",
+  "term": "두부 요거트 딥",
+  "url": "https://www.coupang.com/np/search?q=%EB%91%90%EB%B6%80%20%EC%9A%94%EA%B1%B0%ED%8A%B8%20%EB%94%A5"
+ },
+ {
+  "kind": "mealkit",
+  "key": "yogurt-tomato-soup",
+  "term": "요거트 토마토 냉수프",
+  "url": "https://www.coupang.com/np/search?q=%EC%9A%94%EA%B1%B0%ED%8A%B8%20%ED%86%A0%EB%A7%88%ED%86%A0%20%EB%83%89%EC%88%98%ED%94%84"
+ },
+ {
+  "kind": "mealkit",
+  "key": "mushroom-cream-soup",
+  "term": "표고버섯 크림 수프",
+  "url": "https://www.coupang.com/np/search?q=%ED%91%9C%EA%B3%A0%EB%B2%84%EC%84%AF%20%ED%81%AC%EB%A6%BC%20%EC%88%98%ED%94%84"
+ },
+ {
+  "kind": "mealkit",
+  "key": "broccoli-tofu-muchim",
+  "term": "브로콜리 두부무침 세트",
+  "url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EB%91%90%EB%B6%80%EB%AC%B4%EC%B9%A8%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "zucchini-tofu-stirfry",
+  "term": "애호박 두부볶음",
+  "url": "https://www.coupang.com/np/search?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%91%90%EB%B6%80%EB%B3%B6%EC%9D%8C"
+ },
+ {
+  "kind": "mealkit",
+  "key": "sweet-pumpkin-salad",
+  "term": "단호박 두부 샐러드",
+  "url": "https://www.coupang.com/np/search?q=%EB%8B%A8%ED%98%B8%EB%B0%95%20%EB%91%90%EB%B6%80%20%EC%83%90%EB%9F%AC%EB%93%9C"
+ },
+ {
+  "kind": "mealkit",
+  "key": "cucumber-tofu-muchim",
+  "term": "오이 두부무침 세트",
+  "url": "https://www.coupang.com/np/search?q=%EC%98%A4%EC%9D%B4%20%EB%91%90%EB%B6%80%EB%AC%B4%EC%B9%A8%20%EC%84%B8%ED%8A%B8"
+ },
+ {
+  "kind": "mealkit",
+  "key": "mushroom-salad",
+  "term": "구운 버섯 샐러드",
+  "url": "https://www.coupang.com/np/search?q=%EA%B5%AC%EC%9A%B4%20%EB%B2%84%EC%84%AF%20%EC%83%90%EB%9F%AC%EB%93%9C"
+ },
+ {
+  "kind": "mealkit",
+  "key": "tomato-cucumber-salad",
+  "term": "토마토 오이 샐러드",
+  "url": "https://www.coupang.com/np/search?q=%ED%86%A0%EB%A7%88%ED%86%A0%20%EC%98%A4%EC%9D%B4%20%EC%83%90%EB%9F%AC%EB%93%9C"
+ },
+ {
+  "kind": "mealkit",
+  "key": "cabbage-coleslaw",
+  "term": "양배추 코울슬로",
+  "url": "https://www.coupang.com/np/search?q=%EC%96%91%EB%B0%B0%EC%B6%94%20%EC%BD%94%EC%9A%B8%EC%8A%AC%EB%A1%9C"
+ }
+]
