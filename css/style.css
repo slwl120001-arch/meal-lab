@@ -334,7 +334,7 @@ a { color: inherit; }
   margin-top: 16px;
   align-items: start;
 }
-.side { display: grid; gap: 16px; }
+.side { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
 
 .panel {
   background: var(--surface);
