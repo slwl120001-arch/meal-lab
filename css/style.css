@@ -1868,3 +1868,9 @@ body.is-cooking { overflow: hidden; }
   .totop { right: 14px; bottom: calc(80px + env(safe-area-inset-bottom)); width: 44px; height: 44px; }
   .toast { bottom: calc(136px + env(safe-area-inset-bottom)); }
 }
+
+/* 모바일 식단 플래너 요일 탭: 넘칠 때 스크롤바는 감춘다(칩 줄과 동일한 방식) */
+@media (max-width: 699px) {
+  .plantabs { scrollbar-width: none; }
+  .plantabs::-webkit-scrollbar { display: none; }
+}
