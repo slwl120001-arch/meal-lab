@@ -1874,3 +1874,7 @@ body.is-cooking { overflow: hidden; }
   .plantabs { scrollbar-width: none; }
   .plantabs::-webkit-scrollbar { display: none; }
 }
+
+/* 상세(레시피 1편) 화면에서는 추천·페이지 넘김을 감춘다 */
+.results.is-detail .reco,
+.results.is-detail .pager { display: none; }
