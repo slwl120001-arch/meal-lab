@@ -84,3 +84,28 @@
   요리별 사진이 들어간 미리보기가 그 페이지들에는 더 맞다.
 - `tools/build_site.head()`는 사진이 없는 페이지에 `main.jpg`(600×400)를 쓰도록 되어 있어,
   다시 빌드하면 `credits.html` 미리보기는 예전 값으로 돌아간다 → `main_v2.jpg`·1200×630 으로 맞춤.
+
+## 2026-12-01 (2차) — 오른쪽 사진을 블로그 프로필(수채화 캐릭터)로 교체
+
+- 사용자 요청: 배너 오른쪽 연어 포케 실사 사진 대신 우리 블로그 프로필 사진으로. 캐시를 다시
+  비껴가도록 파일명도 새로 → `images/og/main_v3.jpg`.
+- 산출물: `images/og/main_v3.jpg` — 1200×630 JPEG(progressive, q90, 4:4:4, **105KB**).
+  - 왼쪽 문구·배지·칩은 `main_v2.jpg`와 동일(폰트 Pretendard, 브랜드 `#0f9d76`).
+  - 오른쪽: 연어 포케 카드 + `연어 포케 · 426 kcal` 캡션 제거 → 프로필 그림
+    (`blog_health_hand_profile.png`, 1254×1254 수채화 캐릭터)을 **지름 452px 원형 프레임**에
+    `object-fit: cover`·`object-position: 50% 48%`로 배치. 흰 테두리 9px + 은은한 그림자 +
+    뒤쪽 민트 헤일로. 얼굴·아보카도·물병 모두 잘리지 않고, 사각 원본의 여백이 원형 크롭과
+    자연스럽게 맞물린다(원본 네 모서리 색이 배경 크림색과 동일해 이음매 없음).
+  - 렌더: HTML/CSS → Chromium **2배 렌더(2400×1260)** → 1200×630 LANCZOS 축소.
+    ※ 이번엔 3배가 아니라 2배를 썼다(축소 후 글자 획이 더 또렷하고 용량도 105KB로 줄었다).
+- 메타 갱신(3장): `index.html` · `credits.html` · `preview.html`
+  - `og:image`·`twitter:image` → `.../images/og/main_v3.jpg` (width/height 1200/630 유지)
+- `main_v2.jpg`는 지우지 않고 남겨 뒀다. 이미 공유한 링크의 스크랩 캐시가 그 URL을 붙잡고
+  있어도 404가 나지 않게 하기 위함이다. 새 스크랩은 모두 `main_v3.jpg`를 쓴다.
+- 스크립트 정합(다시 빌드해도 되돌아가지 않게):
+  - `tools/build_og.py` — 고아 정리 keep 목록에 `main_v3.jpg` 추가(v2도 유지).
+  - `tools/build_site.py` — 사진 없는 페이지의 기본 `og:image`를 `main_v3.jpg`로,
+    `og:image:width/height` 판정은 `main_v*.jpg` 접두사로 바꿔 다음 배너에도 자동 적용.
+  - `tools/validate.py` — 참조=파일 집합에 v3 추가, 배너 검사를 `main_v3.jpg`(1200×630·200KB
+    이하)로 옮기고 `index.og:image`·`twitter:image` 기대값을 v3로 변경.
+- 검증: `python3 tools/validate.py` — 검사 28,626개 · 실패 0 · **오류 0건**.
