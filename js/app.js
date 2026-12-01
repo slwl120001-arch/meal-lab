@@ -630,8 +630,8 @@
         : 0;
       if (!list.length) els.resultsSub.textContent = "조건에 맞는 레시피가 없습니다";
       else if (pages > 1) {
-        els.resultsSub.textContent = (start + 1) + "–" + (start + pageItems.length) + "번째 / " +
-          list.length + "가지 · 1인분 평균 " + avg + " kcal";
+        els.resultsSub.textContent = (start + 1) + "–" + (start + pageItems.length) + " / " +
+          rest.length + "가지 · 평균 " + avg + " kcal";
       } else {
         els.resultsSub.textContent = list.length + "가지 · 1인분 평균 " + avg + " kcal";
       }
@@ -670,15 +670,24 @@
   }
 
   /* 목록에서 오늘 날짜 + 현재 필터로 고정되는 2종을 뽑고, 나머지를 돌려준다.
-     날짜가 바뀌면 추천도 바뀐다. */
+     날짜가 바뀌면 추천도 바뀐다. 한 끼 메뉴로 볼 만한 것(단백질 20g 이상)을
+     우선하고, 두 장은 가능하면 서로 다른 재료 축에서 고른다. */
   function splitRecs(list) {
     if (list.length < 4) return { recs: [], rest: list };
     var seed = [dayStamp(), state.goal, state.ingredients.join(","),
       state.situations.join(","), state.tools.join(","), state.q, state.sort].join("|");
-    var ranked = list.map(function (m, i) {
+    var mains = list.filter(function (m) { return m.nutrition.protein >= 20 && m.nutrition.kcal >= 250; });
+    var pool = mains.length >= 2 ? mains : list;
+    var ranked = pool.map(function (m, i) {
       return { m: m, i: i, k: hash32(seed + "#" + m.id) };
     }).sort(function (a, b) { return a.k - b.k || a.i - b.i; });
-    var recs = ranked.slice(0, 2).map(function (p) { return p.m; });
+    var first = ranked[0].m;
+    var second = null;
+    for (var i = 1; i < ranked.length; i += 1) {
+      if (ranked[i].m.ingredientId !== first.ingredientId) { second = ranked[i].m; break; }
+    }
+    if (!second && ranked.length > 1) second = ranked[1].m;
+    var recs = second ? [first, second] : [first];
     var rest = list.filter(function (m) { return recs.indexOf(m) < 0; });
     return { recs: recs, rest: rest };
   }
