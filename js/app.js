@@ -30,6 +30,8 @@
   var detailState = { slug: null, pushed: false };
   var scores = {};
   var SYN = {};
+  var PAGE_SIZE = 10;
+  var lastFilterSig = null;
 
   function emptyPlan() { return { breakfast: null, lunch: null, dinner: null }; }
   function emptyWeek() {
@@ -53,7 +55,8 @@
     week: emptyWeek(),
     checks: {},
     onlyFavs: false,
-    advOpen: null
+    advOpen: null,
+    page: 1
   };
 
   /* ── 저장 ─────────────────────────────── */
@@ -510,7 +513,8 @@
   }
 
   /* ── 카드 ─────────────────────────────── */
-  function cardHtml(meal) {
+  function cardHtml(meal, opts) {
+    opts = opts || {};
     var g = goalById(meal.goalId);
     var n = meal.nutrition;
     var tool = toolById(meal.tools[0]);
@@ -518,11 +522,12 @@
       var s = situationById(t);
       return s ? '<span class="tag tag--sit">' + s.emoji + " " + esc(s.label) + "</span>" : "";
     }).join("");
-    return '<article class="card" data-goal="' + esc(meal.goalId) + '" data-meal="' + esc(meal.id) + '">' +
+    return '<article class="card' + (opts.reco ? " card--reco" : "") + '" data-goal="' + esc(meal.goalId) + '" data-meal="' + esc(meal.id) + '">' +
       '<a class="card__link" href="' + esc(pageUrl("recipes/" + meal.id + ".html")) + '" data-dish="' + esc(meal.id) + '">' +
         '<figure class="card__media">' +
           '<img src="' + esc(asset(meal.image.src)) + '" alt="' + esc(meal.image.alt) + '" width="1000" height="667" loading="lazy" decoding="async">' +
           '<span class="card__goal">' + esc(g.emoji) + " " + esc(g.label) + "</span>" +
+          (opts.rank ? '<span class="card__rank">' + opts.rank + "</span>" : "") +
         "</figure>" +
         '<div class="card__body">' +
           '<h3 class="card__name">' + esc(meal.name) + "</h3>" +
@@ -604,17 +609,131 @@
 
   function renderList() {
     var list = filtered();
-    if (els.cards) els.cards.innerHTML = list.map(cardHtml).join("");
+    var sig = filterSignature();
+    if (sig !== lastFilterSig) { lastFilterSig = sig; state.page = 1; }
+
+    var split = splitRecs(list);
+    renderReco(split.recs);
+    var rest = split.rest;
+    var pages = Math.max(1, Math.ceil(rest.length / PAGE_SIZE));
+    if (state.page > pages) state.page = pages;
+    if (state.page < 1) state.page = 1;
+    var start = (state.page - 1) * PAGE_SIZE;
+    var pageItems = rest.slice(start, start + PAGE_SIZE);
+
+    if (els.cards) els.cards.innerHTML = pageItems.map(function (m) { return cardHtml(m); }).join("");
     if (els.cards && window.MealFav) window.MealFav.sync(els.cards);
     if (els.resultsTitle) els.resultsTitle.textContent = summary();
     if (els.resultsSub) {
-      els.resultsSub.textContent = list.length
-        ? list.length + "가지 · 1인분 평균 " + num(Math.round(list.reduce(function (a, m) { return a + m.nutrition.kcal; }, 0) / list.length)) + " kcal"
-        : "조건에 맞는 레시피가 없습니다";
+      var avg = list.length
+        ? num(Math.round(list.reduce(function (a, m) { return a + m.nutrition.kcal; }, 0) / list.length))
+        : 0;
+      if (!list.length) els.resultsSub.textContent = "조건에 맞는 레시피가 없습니다";
+      else if (pages > 1) {
+        els.resultsSub.textContent = (start + 1) + "–" + (start + pageItems.length) + "번째 / " +
+          list.length + "가지 · 1인분 평균 " + avg + " kcal";
+      } else {
+        els.resultsSub.textContent = list.length + "가지 · 1인분 평균 " + avg + " kcal";
+      }
     }
     if (els.empty) els.empty.hidden = list.length > 0;
-    if (els.cards) els.cards.hidden = list.length === 0;
+    if (els.cards) els.cards.hidden = pageItems.length === 0;
+    renderPager(pages);
     renderQuick();
+  }
+
+  /* ── 오늘의 추천(날짜·필터 기준) + 페이지 넘김 ── */
+  function filterSignature() {
+    return [state.goal, state.ingredients.join(","), state.ingMode,
+      state.situations.join(","), state.tools.join(","), state.q, state.sort,
+      state.onlyFavs ? 1 : 0].join("|");
+  }
+
+  function dayStamp() {
+    var d = new Date();
+    return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+  }
+
+  function dayStampKr() {
+    var d = new Date();
+    var wd = ["일", "월", "화", "수", "목", "금", "토"][d.getDay()];
+    return (d.getMonth() + 1) + "월 " + d.getDate() + "일 " + wd + "요일";
+  }
+
+  function hash32(str) {
+    var h = 2166136261;
+    for (var i = 0; i < str.length; i += 1) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
+
+  /* 목록에서 오늘 날짜 + 현재 필터로 고정되는 2종을 뽑고, 나머지를 돌려준다.
+     날짜가 바뀌면 추천도 바뀐다. */
+  function splitRecs(list) {
+    if (list.length < 4) return { recs: [], rest: list };
+    var seed = [dayStamp(), state.goal, state.ingredients.join(","),
+      state.situations.join(","), state.tools.join(","), state.q, state.sort].join("|");
+    var ranked = list.map(function (m, i) {
+      return { m: m, i: i, k: hash32(seed + "#" + m.id) };
+    }).sort(function (a, b) { return a.k - b.k || a.i - b.i; });
+    var recs = ranked.slice(0, 2).map(function (p) { return p.m; });
+    var rest = list.filter(function (m) { return recs.indexOf(m) < 0; });
+    return { recs: recs, rest: rest };
+  }
+
+  function renderReco(recs) {
+    if (!els.reco) return;
+    els.reco.hidden = !recs.length;
+    if (!recs.length) {
+      if (els.recoCards) els.recoCards.innerHTML = "";
+      return;
+    }
+    if (els.recoCards) {
+      els.recoCards.innerHTML = recs.map(function (m, i) {
+        return cardHtml(m, { reco: true, rank: i + 1 });
+      }).join("");
+      if (window.MealFav) window.MealFav.sync(els.recoCards);
+    }
+    if (els.recoHint) els.recoHint.textContent = dayStampKr() + " · " + summary();
+  }
+
+  function renderPager(pages) {
+    if (!els.pager) return;
+    var show = pages > 1;
+    els.pager.hidden = !show;
+    if (!show) return;
+    if (els.pageNow) els.pageNow.textContent = state.page;
+    if (els.pageTotal) els.pageTotal.textContent = pages;
+    els.pager.setAttribute("aria-label", "레시피 페이지 이동 (" + state.page + " / " + pages + ")");
+    var prev = $('[data-page="prev"]', els.pager);
+    var next = $('[data-page="next"]', els.pager);
+    if (prev) prev.disabled = state.page <= 1;
+    if (next) next.disabled = state.page >= pages;
+  }
+
+  /* ── 맨 위로 버튼 ─────────────────────────────────
+     하단 플로팅 바와 겹치지 않게 CSS에서 바 위에 띄워 둔다. */
+  function setupToTop() {
+    var btn = document.getElementById("toTop");
+    if (!btn) return;
+    var ticking = false;
+    function sync() {
+      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+      btn.hidden = y < 520;
+      ticking = false;
+    }
+    window.addEventListener("scroll", function () {
+      if (ticking) return;
+      ticking = true;
+      if (window.requestAnimationFrame) window.requestAnimationFrame(sync); else sync();
+    }, { passive: true });
+    btn.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (window.MealTrack) window.MealTrack.event("to_top", {});
+    });
+    sync();
   }
 
   /* ── 상세 ─────────────────────────────── */
@@ -1266,6 +1385,21 @@
       if (t.closest("#favOnly")) { setFavOnly(!state.onlyFavs); return; }
       if (t.closest("#advToggle")) { state.advOpen = !advIsOpen(); renderAdv(); return; }
 
+      var pageBtn = t.closest("[data-page]");
+      if (pageBtn) {
+        if (!pageBtn.disabled) {
+          var dir = pageBtn.dataset.page === "prev" ? -1 : 1;
+          state.page = Math.max(1, state.page + dir);
+          renderList();
+          var anchor = els.cards && !els.cards.hidden ? els.cards : els.result;
+          if (anchor) anchor.scrollIntoView({ block: "start", behavior: "smooth" });
+          if (window.MealTrack) {
+            window.MealTrack.event("paginate", { page: state.page, direction: pageBtn.dataset.page });
+          }
+        }
+        return;
+      }
+
       var jump = t.closest("[data-jump]");
       if (jump) {
         var target = jump.dataset.jump;
@@ -1477,6 +1611,12 @@
     els.qPlan = $("#qPlan");
     els.qShop = $("#qShop");
     els.qFav = $("#qFav");
+    els.reco = $("#reco");
+    els.recoCards = $("#recoCards");
+    els.recoHint = $("#recoHint");
+    els.pager = $("#pager");
+    els.pageNow = $("#pageNow");
+    els.pageTotal = $("#pageTotal");
 
     if (window.MealTrack) window.MealTrack.configure(data.site && data.site.analytics);
     if (window.MealFav) {
@@ -1513,6 +1653,7 @@
     renderHubLinks();
     renderAdv();
     renderQuick();
+    setupToTop();
     bind();
 
     window.addEventListener("resize", function () { renderAdv(); });
@@ -1589,7 +1730,7 @@
     var goal = savedGoal(idx.defaultGoal);
     var list = idx.meals.filter(function (x) { return x.goal === goal; });
     if (!list.length) list = idx.meals;
-    box.innerHTML = list.map(indexCardHtml).join("");
+    box.innerHTML = list.slice(0, PAGE_SIZE).map(indexCardHtml).join("");
     var sub = document.getElementById("resultsSub");
     if (sub) sub.textContent = list.length + "가지 · 데이터 불러오는 중…";
     var title = document.getElementById("resultsTitle");

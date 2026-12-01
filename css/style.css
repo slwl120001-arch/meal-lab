@@ -1733,3 +1733,136 @@ body.is-cooking { overflow: hidden; }
   .loadfail { background: #2a1c17; border-color: #5a3a2e; }
   .loadfail p { color: #d9c1b5; }
 }
+
+/* ══════════════════════════════════════════════════════════
+   v6 — 모바일 UX 4종 개선
+   ① 오늘의 추천 메뉴 2종(큰 카드) 상단 배치
+   ② 나머지 카드: 모바일 2열 바둑판 + 페이지 넘김
+   ③ 전체 레시피 103종 목록: 접이식(기본 숨김)
+   ④ 맨 위로(↑) 버튼: 하단 플로팅 바 위로 올려 겹침 제거
+   ══════════════════════════════════════════════════════════ */
+
+/* ── ① 오늘의 추천 메뉴 ─────────────────────── */
+.reco {
+  display: grid; gap: 10px;
+  margin: 0 0 14px; padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+.reco__head { align-items: baseline; }
+.reco__head h2 { font-size: 16px; }
+.reco__head .section-head__hint {
+  font-size: 11.5px; max-width: 62%;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.cards--reco { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 700px) { .cards--reco { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.card__rank {
+  position: absolute; left: 10px; bottom: 10px; z-index: 2;
+  display: inline-grid; place-items: center;
+  width: 24px; height: 24px; border-radius: 50%;
+  background: var(--accent); color: var(--on-accent);
+  font-size: 11.5px; font-weight: 900; line-height: 1;
+  box-shadow: 0 3px 10px -5px rgba(0, 0, 0, 0.55);
+}
+.card--reco .card__name { font-size: 17px; }
+.card--reco .card__sub { -webkit-line-clamp: 2; }
+@media (max-width: 699px) {
+  .card--reco .card__name { font-size: 16.5px; }
+  .card--reco .card__body { padding: 11px 13px 13px; }
+}
+
+/* ── ② 모바일 2열 바둑판 ─────────────────────── */
+@media (max-width: 699px) {
+  .cards--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .cards--2 .card { border-radius: 14px; }
+  .cards--2 .card__media { aspect-ratio: 4 / 3; }
+  .cards--2 .card__body { padding: 8px 9px 10px; gap: 2px; }
+  .cards--2 .card__name {
+    font-size: 13px; line-height: 1.32; min-height: 2.64em;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+    overflow: hidden; overflow-wrap: anywhere;
+  }
+  .cards--2 .card__sub { display: none; }
+  .cards--2 .card__meta { font-size: 10px; gap: 2px 6px; margin-top: 1px; line-height: 1.45; }
+  .cards--2 .card__meta b { font-size: 10.5px; }
+  .cards--2 .card__tags { margin-top: 2px; }
+  .cards--2 .card__tags .tag { font-size: 9px; padding: 2px 5px; }
+  .cards--2 .card__tags .tag:nth-child(n+2) { display: none; }
+  .cards--2 .card__goal { left: 6px; top: 6px; padding: 3px 7px; font-size: 9.5px; }
+  .cards--2 .card__fav { width: 27px; height: 27px; top: 6px; right: 6px; font-size: 12px; }
+  .cards--2 .card__rank { left: 6px; bottom: 6px; width: 21px; height: 21px; font-size: 10.5px; }
+}
+
+/* 카드 묶음 → 페이지 넘김 */
+#cards { scroll-margin-top: 78px; }
+.pager {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  margin-top: 16px; padding-top: 2px;
+}
+.pager__btn {
+  width: 42px; height: 42px; border-radius: 13px;
+  border: 1.5px solid var(--line-2); background: var(--surface);
+  color: var(--ink-2); font-size: 19px; font-weight: 800; line-height: 1;
+  cursor: pointer; box-shadow: var(--shadow-sm);
+  transition: border-color 0.16s, color 0.16s, background 0.16s;
+}
+.pager__btn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent-ink); background: var(--accent-soft); }
+.pager__btn:active:not(:disabled) { transform: scale(0.96); }
+.pager__btn:disabled { opacity: 0.32; cursor: default; }
+.pager__status {
+  min-width: 74px; text-align: center;
+  font-size: 13px; font-weight: 800; color: var(--muted); font-variant-numeric: tabular-nums;
+}
+.pager__status b { color: var(--accent-ink); font-size: 15.5px; }
+.pager__sep { margin: 0 3px; opacity: 0.55; }
+
+/* ── ③ 전체 레시피 목록 접기 ─────────────────── */
+.catalog { margin-top: 34px; }
+.catalog__summary {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  padding: 13px 15px; border-radius: 16px;
+  background: var(--surface); border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm); cursor: pointer; list-style: none;
+  transition: border-color 0.16s, background 0.16s;
+}
+.catalog__summary::-webkit-details-marker { display: none; }
+.catalog__summary:hover { border-color: var(--line-2); }
+.catalog__summary h2 { font-size: 14.5px; font-weight: 800; }
+.catalog__hint { font-size: 11px; color: var(--muted); }
+.catalog__more {
+  margin-left: auto; display: inline-flex; align-items: center; gap: 5px;
+  font-size: 11.5px; font-weight: 800; color: var(--accent-ink);
+  padding: 5px 9px; border-radius: 999px; background: var(--accent-soft);
+}
+.catalog__more b { font-size: 12px; display: inline-block; transition: transform 0.2s; }
+.catalog__more-close { display: none; }
+.catalog[open] .catalog__more-open { display: none; }
+.catalog[open] .catalog__more-close { display: inline; }
+.catalog[open] .catalog__more b { transform: rotate(180deg); }
+.catalog[open] .catalog__summary { border-radius: 16px 16px 0 0; }
+.catalog .cat__grid { margin-top: 12px; }
+@media (max-width: 699px) {
+  .catalog { margin-top: 26px; }
+  .catalog__hint { display: none; }
+  .cat__group { padding: 12px 13px; }
+}
+
+/* ── ④ 맨 위로 버튼 (하단 바와 절대 겹치지 않게) ── */
+.totop {
+  position: fixed; right: 18px; bottom: 22px; z-index: 54;
+  width: 46px; height: 46px; border-radius: 50%;
+  display: grid; place-items: center;
+  border: 1px solid var(--line-2); background: var(--glass);
+  backdrop-filter: saturate(1.3) blur(14px);
+  -webkit-backdrop-filter: saturate(1.3) blur(14px);
+  color: var(--accent-ink); font-size: 19px; font-weight: 900; line-height: 1;
+  box-shadow: 0 12px 26px -16px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+}
+.totop:hover { border-color: var(--accent); color: var(--accent); }
+.totop:active { transform: scale(0.94); }
+@media (max-width: 699px) {
+  /* 플로팅 퀵 바(바닥 10px + 높이 ≈55px) 위로 띄운다 → '장보기 0' 글씨와 겹치지 않음 */
+  .totop { right: 14px; bottom: calc(80px + env(safe-area-inset-bottom)); width: 44px; height: 44px; }
+  .toast { bottom: calc(136px + env(safe-area-inset-bottom)); }
+}

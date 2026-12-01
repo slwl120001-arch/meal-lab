@@ -120,6 +120,13 @@
 
     <div class="layout">
       <section class="panel results" id="result" aria-live="polite" tabindex="-1">
+        <section class="reco" id="reco" aria-labelledby="recoTitle" hidden>
+          <div class="section-head reco__head">
+            <h2 id="recoTitle">오늘의 추천 메뉴</h2>
+            <span class="section-head__hint" id="recoHint"></span>
+          </div>
+          <div class="cards cards--reco" id="recoCards"></div>
+        </section>
         <div class="results__head">
           <div>
             <h2 id="resultsTitle">레시피</h2>
@@ -231,6 +238,11 @@
           <button type="button" class="card__fav" data-fav="chicken-fried-rice" aria-pressed="false" aria-label="닭가슴살 볶음밥 찜하기"><span aria-hidden="true">⭐</span></button>
         </article>
 <!-- firstcards:end --></div>
+        <nav class="pager" id="pager" aria-label="레시피 페이지 이동" hidden>
+          <button type="button" class="pager__btn" data-page="prev" aria-label="이전 페이지">‹</button>
+          <p class="pager__status"><b id="pageNow">1</b><span class="pager__sep" aria-hidden="true">/</span><span id="pageTotal">1</span></p>
+          <button type="button" class="pager__btn" data-page="next" aria-label="다음 페이지">›</button>
+        </nav>
         <div class="empty" id="empty" hidden>
           <p><b>조건에 맞는 레시피가 없어요.</b></p>
           <p>상황·도구 필터를 하나 줄이거나 검색어를 짧게 바꿔 보세요.</p>
@@ -285,11 +297,12 @@
     </div>
 
     <!-- catalog:start -->
-    <section class="catalog" aria-labelledby="catalogTitle">
-      <div class="section-head">
+    <details class="catalog" id="catalog">
+      <summary class="catalog__summary">
         <h2 id="catalogTitle">전체 레시피 103종</h2>
-        <span class="section-head__hint">재료별로 묶어 링크했습니다</span>
-      </div>
+        <span class="catalog__hint">재료별로 묶어 링크했습니다</span>
+        <span class="catalog__more" aria-hidden="true"><span class="catalog__more-open">목록 보기</span><span class="catalog__more-close">목록 접기</span> <b>▾</b></span>
+      </summary>
       <div class="cat__grid">
       <div class="cat__group">
         <h3><a href="ingredients/chicken.html">🍗 닭고기 <small>16가지</small></a></h3>
@@ -320,7 +333,7 @@
         <ul><li><a href="recipes/mushroom-rice-bowl.html"><span class="cat__name">버섯솥밥</span><span class="cat__meta">건강식 · 389 kcal · 단백질 16.4g</span></a></li><li><a href="recipes/mushroom-grill.html"><span class="cat__name">버섯구이</span><span class="cat__meta">건강식 · 162 kcal · 단백질 12.3g</span></a></li><li><a href="recipes/tomato-vegetable-soup.html"><span class="cat__name">토마토 채소 수프</span><span class="cat__meta">건강식 · 268 kcal · 단백질 11.8g</span></a></li><li><a href="recipes/mushroom-cream-soup.html"><span class="cat__name">버섯 크림 수프</span><span class="cat__meta">건강식 · 283 kcal · 단백질 12.5g</span></a></li><li><a href="recipes/broccoli-tofu-muchim.html"><span class="cat__name">브로콜리 두부무침</span><span class="cat__meta">건강식 · 338 kcal · 단백질 17.9g</span></a></li><li><a href="recipes/zucchini-tofu-stirfry.html"><span class="cat__name">애호박 두부볶음</span><span class="cat__meta">건강식 · 304 kcal · 단백질 14.6g</span></a></li><li><a href="recipes/sweet-pumpkin-salad.html"><span class="cat__name">단호박 샐러드</span><span class="cat__meta">건강식 · 215 kcal · 단백질 16.4g</span></a></li><li><a href="recipes/mushroom-hotpot.html"><span class="cat__name">버섯 전골</span><span class="cat__meta">다이어트식 · 192 kcal · 단백질 17.1g</span></a></li><li><a href="recipes/cabbage-salad.html"><span class="cat__name">양배추 샐러드</span><span class="cat__meta">다이어트식 · 205 kcal · 단백질 11.9g</span></a></li><li><a href="recipes/mushroom-microwave-steam.html"><span class="cat__name">버섯 전자레인지찜</span><span class="cat__meta">다이어트식 · 151 kcal · 단백질 13.1g</span></a></li><li><a href="recipes/cucumber-tofu-muchim.html"><span class="cat__name">오이 두부무침</span><span class="cat__meta">다이어트식 · 161 kcal · 단백질 12.1g</span></a></li><li><a href="recipes/mushroom-salad.html"><span class="cat__name">버섯 샐러드</span><span class="cat__meta">다이어트식 · 169 kcal · 단백질 11.2g</span></a></li><li><a href="recipes/tomato-cucumber-salad.html"><span class="cat__name">토마토 오이 샐러드</span><span class="cat__meta">다이어트식 · 158 kcal · 단백질 8.6g</span></a></li><li><a href="recipes/cabbage-coleslaw.html"><span class="cat__name">양배추 코울슬로</span><span class="cat__meta">다이어트식 · 126 kcal · 단백질 8.4g</span></a></li><li><a href="recipes/konjac-pasta.html"><span class="cat__name">곤약면 파스타</span><span class="cat__meta">다이어트식 · 192 kcal · 단백질 15.7g</span></a></li><li><a href="recipes/cucumber-gimbap.html"><span class="cat__name">오이 김밥</span><span class="cat__meta">다이어트식 · 254 kcal · 단백질 5.8g</span></a></li></ul>
       </div>
       </div>
-    </section>
+    </details>
     <!-- catalog:end -->
   </main>
 
@@ -343,6 +356,8 @@
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button type="button" class="totop" id="toTop" aria-label="페이지 맨 위로 이동" title="맨 위로" hidden><span aria-hidden="true">↑</span></button>
 
 <nav class="quickbar" id="quickBar" aria-label="빠른 이동">
   <button type="button" data-jump="planner"><span aria-hidden="true">📅</span> 식단 <b id="qPlan">0</b></button>
