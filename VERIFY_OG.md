@@ -65,3 +65,22 @@
   새 링크로 공유하면 새 JPEG가 쓰인다.
 - 이미지가 15장 이상 늘어 총용량이 8MB에 가까워지면 `validate.py`의 한도를 다시 조정해야 한다
   (레시피 1종당 WebP ~45KB + OG ~26KB).
+
+## 2026-12-01 — 메인 공유 썸네일을 배너(1200×630)로 교체
+
+- 기존 `images/og/main.jpg`는 600×400 음식 사진 1장이라 링크 미리보기에서 글자가 없었고,
+  이미 공유된 링크는 캐시가 붙잡고 있었다. 그래서 **새 파일명**으로 배너를 만들었다.
+- 산출물: `images/og/main_v2.jpg` — 1200×630 JPEG(progressive, q90, 4:4:4, 134KB).
+  - 구성: 왼쪽 흰 여백 + 민트(브랜드 `#0f9d76` / `#ecfdf5`) 배지·포인트, 오른쪽 실사 카드.
+  - 사진은 `images/dishes/salmon-poke.webp`(800×533)에서 3:4 크롭 — AI 생성 없음.
+  - 문구: `🥗 먹고 노는 식단연구소` / `건강식 · 다이어트식` / `103종 무료 식단` /
+    `목적·재료만 고르면 오늘 한 끼 + 장보기 끝` + 고단백·저염·10분 컷 칩.
+  - 렌더: HTML/CSS → Chromium 3배 렌더(3600×1890) → 1200×630 LANCZOS 축소.
+    폰트는 Pretendard(오픈 라이선스) — 저장소에 폰트 파일은 넣지 않았다.
+- 메타 갱신(3장): `index.html` · `credits.html` · `preview.html`
+  - `og:image`·`twitter:image` → `.../images/og/main_v2.jpg`
+  - `og:image:width=1200` · `og:image:height=630`
+- 레시피 103장과 허브 17장의 `og:image`(레시피별 `images/og/{slug}.jpg`)는 그대로 둔다.
+  요리별 사진이 들어간 미리보기가 그 페이지들에는 더 맞다.
+- `tools/build_site.head()`는 사진이 없는 페이지에 `main.jpg`(600×400)를 쓰도록 되어 있어,
+  다시 빌드하면 `credits.html` 미리보기는 예전 값으로 돌아간다 → `main_v2.jpg`·1200×630 으로 맞춤.
