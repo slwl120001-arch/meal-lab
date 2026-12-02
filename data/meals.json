@@ -1,6 +1,6 @@
 {
-  "version": "5.1.0",
-  "updated": "2026-11-30",
+  "version": "5.2.0",
+  "updated": "2026-12-02",
   "measure": {
     "tbspMl": 15.0,
     "tspMl": 5.0,
@@ -157,6 +157,25 @@
         "김밥",
         "오이김밥",
         "김말이"
+      ],
+      [
+        "콜리플라워",
+        "콜리플라워라이스",
+        "꽃양배추",
+        "콜리플라워김치볶음밥"
+      ],
+      [
+        "렌틸콩",
+        "렌틸",
+        "렌즈콩",
+        "렌틸스프",
+        "렌틸콩수프"
+      ],
+      [
+        "리코타",
+        "리코타치즈",
+        "루콜라",
+        "피스타치오"
       ]
     ],
     "note": "한글 초성(ㄷㅂ), 동의어(계란→달걀), 1글자 오타까지 찾습니다."
@@ -2634,6 +2653,366 @@
       "allergens": [
         "우유",
         "밀",
+        "닭고기"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "cauliflower-kimchi-fried-rice",
+      "ingredientId": "chicken",
+      "goalId": "health",
+      "name": "콜리플라워 김치볶음밥",
+      "subtitle": "밥 대신 콜리플라워 라이스, 훈제 닭가슴살 김치볶음",
+      "headline": "쌀밥 0g, 콜리플라워 200g으로 볶는 저탄수 김치볶음밥",
+      "time": "25분",
+      "level": "쉬움",
+      "tags": [
+        "high-protein",
+        "low-sugar"
+      ],
+      "tools": [
+        "pan"
+      ],
+      "highlights": [
+        "쌀밥 없이 콜리플라워 200g으로 볶아 376 kcal, 탄수화물은 20.4g입니다.",
+        "훈제 닭가슴살 50g과 달걀로 단백질 24.9g을 채우는 한 그릇입니다.",
+        "김치는 푹 볶아 신맛을 날리고 고춧가루 1큰술로 붉은 색을 올립니다."
+      ],
+      "steps": [
+        {
+          "text": "볼에 물 500ml와 식초 3큰술을 섞어 콜리플라워 200g을 15분 담갔다가 흐르는 물에 헹궈 물기를 털어냅니다.",
+          "timer": 900
+        },
+        {
+          "text": "콜리플라워는 초퍼로 쌀알보다 살짝 굵게 다지고, 마른 팬을 중불로 달궈 2분 30초 수분을 날리며 볶은 뒤 넓은 접시에 펴 식힙니다.",
+          "timer": 150
+        },
+        {
+          "text": "팬에 식용유 2작은술과 대파를 넣어 1분 향을 내고, 김치 100g을 3분 볶다가 훈제 닭가슴살·새송이버섯·참치액 1작은술을 넣어 1분 30초 더 볶습니다.",
+          "timer": 330
+        },
+        {
+          "text": "콜리플라워 라이스와 고춧가루 1큰술을 넣어 2분 볶고, 불을 끈 뒤 들기름 1작은술을 둘러 섞어 그릇에 담고 달걀 프라이를 올립니다.",
+          "timer": 120
+        }
+      ],
+      "tips": [
+        "콜리플라워는 쌀알보다 살짝 굵게 다져야 볶음밥 식감이 살아납니다. 곱게 갈면 죽처럼 뭉갭니다.",
+        "식용유를 1작은술로 줄이고 코팅이 좋은 팬을 쓰면 340 kcal까지 내려갑니다. 들기름은 불을 끈 뒤에 두르세요.",
+        "설원버섯이 없으면 새송이버섯 50g으로 대신하고, 김치가 너무 시면 양파 20g을 함께 볶아 단맛을 더하세요."
+      ],
+      "swap": [
+        "훈제 닭가슴살 → 삶은 닭가슴살 50g으로 바꾸면 나트륨이 줄고 열량은 10 kcal 낮아집니다.",
+        "참치액 → 간장 1작은술 + 물 1작은술로 바꾸면 나트륨이 약 300mg 줄어듭니다.",
+        "새송이버섯 → 설원버섯 50g으로 바꾸면 더 쫄깃한 식감이 납니다."
+      ],
+      "faq": [
+        {
+          "q": "밥이 하나도 안 들어가나요?",
+          "a": "네, 이 레시피는 쌀밥 없이 콜리플라워 200g이 밥 자리를 대신합니다. 밥맛이 그리우면 잡곡밥 50g을 섞어도 451 kcal입니다."
+        },
+        {
+          "q": "김치 대신 다른 걸 넣어도 되나요?",
+          "a": "배추 100g에 고춧가루 1/2작은술과 액젓 1작은술로 대신할 수 있습니다. 다만 발효 향과 깊은 맛은 덜합니다."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 376 kcal, 단백질 24.9g, 지방 22.3g, 당류 7.4g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "9uFzgGXmLls",
+        "channel": "KBS Entertain",
+        "title": "밥인데 밥이 아니야! 도경완의 저탄수 [콜리플라워김치볶음밥] | 신상출시 편스토랑",
+        "timestamps": []
+      },
+      "kit": [
+        "프라이팬",
+        "뒤집개",
+        "채반",
+        "넓은 접시",
+        "도마·칼",
+        "볼",
+        "숟가락",
+        "계량스푼"
+      ],
+      "rescue": [
+        {
+          "situation": "콜리플라워 라이스가 질척할 때",
+          "fix": "팬을 넓게 펴고 센 불에서 1분 더 볶아 수분을 날리세요."
+        },
+        {
+          "situation": "김치가 너무 시거나 짤 때",
+          "fix": "콜리플라워 라이스 50g이나 물 2큰술을 더해 간을 희석하세요."
+        }
+      ],
+      "caution": [
+        "참치액과 김치로 나트륨이 높습니다. 참치액은 1작은술부터 넣고 맛을 보세요.",
+        "고춧가루는 센 불에서 바로 타 쓴맛이 납니다. 중불을 유지하세요."
+      ],
+      "youtubeId": "9uFzgGXmLls",
+      "youtubeChannel": "KBS Entertain",
+      "mealkit": {
+        "name": "콜리플라워 김치볶음밥 세트",
+        "desc": "콜리플라워 라이스 200g + 김치·훈제 닭가슴살",
+        "visual": "🍚",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/cauliflower-kimchi-fried-rice.webp",
+        "alt": "콜리플라워 김치볶음밥에 달걀 프라이를 올린 한 그릇"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "콜리플라워 다지기"
+        },
+        {
+          "src": "images/steps/shared/stirfry.webp",
+          "alt": "마른 팬에 수분 날리기"
+        },
+        {
+          "src": "images/steps/shared/stirfry.webp",
+          "alt": "김치·닭가슴살 볶기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "그릇에 담아 완성"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "콜리플라워",
+          "role": "주재료",
+          "baseAmount": 200,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥬",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "콜리플라워 1통",
+          "pack": {
+            "text": "콜리플라워 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "훈제 닭가슴살",
+          "role": "주재료",
+          "baseAmount": 50,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍗",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "훈제 닭가슴살 100g 1팩",
+          "pack": {
+            "text": "훈제 닭가슴살 100g 1팩",
+            "qty": 100.0,
+            "unit": "g",
+            "qtyText": "100g",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(100g)"
+          }
+        },
+        {
+          "name": "김치",
+          "role": "부재료",
+          "baseAmount": 100,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥬",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "배추김치 500g 1봉",
+          "pack": {
+            "text": "배추김치 500g 1봉",
+            "qty": 500.0,
+            "unit": "g",
+            "qtyText": "500g",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉(500g)"
+          }
+        },
+        {
+          "name": "새송이버섯",
+          "role": "부재료",
+          "baseAmount": 50,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍄",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%83%88%EC%86%A1%EC%9D%B4%EB%B2%84%EC%84%AF&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "새송이버섯 1팩",
+          "pack": {
+            "text": "새송이버섯 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "대파",
+          "role": "양념",
+          "baseAmount": 30,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌿",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "대파 1단",
+          "pack": {
+            "text": "대파 1단",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "단",
+            "label": "1단"
+          }
+        },
+        {
+          "name": "달걀",
+          "role": "주재료",
+          "baseAmount": 50,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "달걀 10구 1판",
+          "pack": {
+            "text": "달걀 10구 1판",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "판",
+            "label": "1판"
+          }
+        },
+        {
+          "name": "참치액",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🫗",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "참치액 1병",
+          "pack": {
+            "text": "참치액 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "고춧가루",
+          "role": "양념",
+          "baseAmount": 8,
+          "unit": "g",
+          "measure": "1큰술",
+          "visual": "🌶️",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "고춧가루 1봉",
+          "pack": {
+            "text": "고춧가루 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "식용유",
+          "role": "양념",
+          "baseAmount": 10,
+          "unit": "ml",
+          "measure": "2작은술",
+          "visual": "🧴",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "식용유 1병",
+          "pack": {
+            "text": "식용유 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "들기름",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🧴",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "들기름 1병",
+          "pack": {
+            "text": "들기름 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "식초",
+          "role": "양념",
+          "baseAmount": 45,
+          "unit": "ml",
+          "measure": "3큰술",
+          "visual": "🍶",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "사과식초 1병",
+          "pack": {
+            "text": "사과식초 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 376,
+        "protein": 24.9,
+        "fat": 22.3,
+        "carb": 20.4,
+        "sugar": 7.4,
+        "vitaminD": 10.8
+      },
+      "allergens": [
+        "달걀",
+        "생선",
         "닭고기"
       ],
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
@@ -25542,6 +25921,722 @@
         "대두",
         "우유",
         "견과류"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "lentil-soup",
+      "ingredientId": "veg",
+      "goalId": "health",
+      "name": "렌틸콩 수프",
+      "subtitle": "토마토 렌틸콩 채소 수프",
+      "headline": "308 kcal, 30분 한 냄비 저속노화 수프",
+      "time": "30분",
+      "level": "쉬움",
+      "tags": [
+        "low-salt"
+      ],
+      "tools": [
+        "pan"
+      ],
+      "highlights": [
+        "렌틸콩 50g이 단백질 15.7g과 식이섬유를 함께 채우는 한 그릇 수프입니다.",
+        "308 kcal에 지방 6.5g — 기름은 올리브오일 1작은술뿐입니다.",
+        "토마토와 토마토퓨레로 감칠맛을 내 소금은 1g만 쓰는 저염 수프입니다."
+      ],
+      "steps": [
+        {
+          "text": "렌틸콩 50g을 체에 밭쳐 흐르는 물에 두세 번 헹구고, 양파·당근·셀러리·마늘은 다지며 토마토 150g은 깍둑썰기합니다.",
+          "timer": null
+        },
+        {
+          "text": "냄비에 올리브오일 1작은술을 두르고 중약불에서 양파·당근·셀러리를 5분 익히다가 마늘·파프리카가루·큐민을 넣어 30초 향을 냅니다.",
+          "timer": 330
+        },
+        {
+          "text": "토마토와 토마토퓨레 1큰술을 넣어 3분 익혀 숨을 죽인 뒤 헹군 렌틸콩과 물 400ml를 넣고, 끓어오르면 약불로 줄여 뚜껑을 살짝 열고 15분 끓입니다.",
+          "timer": 1080
+        },
+        {
+          "text": "소금 1g과 후추로 간하고 5분 더 끓여 농도를 맞춘 뒤 스프 그릇에 담아냅니다.",
+          "timer": 300
+        }
+      ],
+      "tips": [
+        "4인분을 한 번에 끓여 소분 냉동하면 2주까지 갑니다. 데울 때 물 50ml를 넣으면 농도가 돌아옵니다.",
+        "렌틸콩은 불리지 않아도 15분이면 익습니다. 시간이 있으면 찬물에 30분 불려 조리 시간을 5분 줄이세요.",
+        "파프리카가루와 큐민은 마늘과 함께 30초만 볶아 향만 내세요. 오래 볶으면 쓴맛이 납니다."
+      ],
+      "swap": [
+        "레드렌틸콩 → 갈색렌틸콩으로 바꾸면 식감이 더 씹히고 조리 시간은 5분 늘어납니다.",
+        "토마토퓨레 → 홀토마토 100g을 으깨 넣으면 당류가 1g 줄고 식감이 살아납니다.",
+        "올리브오일 1작은술을 빼면 264 kcal, 지방 1.5g이 됩니다. 대신 후추와 레몬으로 향을 보충하세요."
+      ],
+      "faq": [
+        {
+          "q": "렌틸콩은 어디서 사나요?",
+          "a": "대형마트나 쿠팡에서 껍질 벗긴 레드렌틸콩을 500g에서 1kg 단위로 팝니다. 껍질 벗긴 것을 쓰면 불리지 않아도 15분에 익습니다."
+        },
+        {
+          "q": "매일 먹어도 되나요?",
+          "a": "하루 한 끼는 좋습니다. 식이섬유가 많은 음식은 처음 일주일은 반 그릇부터 시작해 장이 적응하도록 하세요."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 308 kcal, 단백질 15.7g, 지방 6.5g, 당류 10.0g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "VbbY0VX_RIs",
+        "channel": "Galaxy recipe",
+        "title": "의사가 추천하는 10년 젊어지는 렌틸콩스프 황금레시피 #저속노화스프 #렌틸콩스프",
+        "timestamps": []
+      },
+      "kit": [
+        "냄비",
+        "국자",
+        "냄비 뚜껑",
+        "스프 그릇",
+        "체",
+        "도마·칼",
+        "계량스푼",
+        "계량컵"
+      ],
+      "rescue": [
+        {
+          "situation": "국물이 너무 졸았을 때",
+          "fix": "물 100ml를 넣고 약불에서 3분만 더 끓이면 농도가 돌아옵니다."
+        },
+        {
+          "situation": "렌틸콩이 아직 씹힐 때",
+          "fix": "물 100ml를 더하고 5분만 더 끓이면 부드러워집니다."
+        }
+      ],
+      "caution": [
+        "렌틸콩은 1회 50g(건조)이 적정입니다. 100g 이상은 복부 팽만이 생길 수 있습니다.",
+        "끓어오를 때 뚜껑이 들썩이며 넘칠 수 있으니 뚜껑을 살짝 열고 약불을 유지하세요."
+      ],
+      "youtubeId": "VbbY0VX_RIs",
+      "youtubeChannel": "Galaxy recipe",
+      "mealkit": {
+        "name": "렌틸콩 토마토 수프 밀키트",
+        "desc": "레드렌틸 50g + 토마토·채소 구성",
+        "visual": "🥣",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/lentil-soup.webp",
+        "alt": "토마토 렌틸콩 채소 수프 한 그릇"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "렌틸콩 헹구고 채소 다지기"
+        },
+        {
+          "src": "images/steps/shared/stirfry.webp",
+          "alt": "채소·향신료 볶기"
+        },
+        {
+          "src": "images/steps/shared/simmer.webp",
+          "alt": "렌틸콩 넣고 끓이기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "그릇에 담아 완성"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "렌틸콩",
+          "role": "주재료",
+          "baseAmount": 50,
+          "unit": "g",
+          "measure": null,
+          "visual": "🫘",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "레드렌틸콩 1kg",
+          "pack": {
+            "text": "레드렌틸콩 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "토마토",
+          "role": "부재료",
+          "baseAmount": 150,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "완숙 토마토 1봉",
+          "pack": {
+            "text": "완숙 토마토 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "양파",
+          "role": "부재료",
+          "baseAmount": 50,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양파 1kg 1봉",
+          "pack": {
+            "text": "양파 1kg 1봉",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉(1kg)"
+          }
+        },
+        {
+          "name": "당근",
+          "role": "부재료",
+          "baseAmount": 30,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥕",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "당근 1kg",
+          "pack": {
+            "text": "당근 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "셀러리",
+          "role": "부재료",
+          "baseAmount": 20,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌿",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "셀러리 1단",
+          "pack": {
+            "text": "셀러리 1단",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "단",
+            "label": "1단"
+          }
+        },
+        {
+          "name": "다진 마늘",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "g",
+          "measure": "1작은술",
+          "visual": "🧄",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "다진 마늘 1통",
+          "pack": {
+            "text": "다진 마늘 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "토마토퓨레",
+          "role": "양념",
+          "baseAmount": 20,
+          "unit": "g",
+          "measure": "1¼큰술",
+          "visual": "🥫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "무가당 토마토퓨레 1병",
+          "pack": {
+            "text": "무가당 토마토퓨레 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "올리브오일",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🫒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "올리브오일 1병",
+          "pack": {
+            "text": "올리브오일 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "파프리카가루",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌶️",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "파프리카가루 1봉",
+          "pack": {
+            "text": "파프리카가루 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "큐민",
+          "role": "양념",
+          "baseAmount": 1,
+          "unit": "g",
+          "measure": null,
+          "visual": "🪵",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "큐민 파우더 1봉",
+          "pack": {
+            "text": "큐민 파우더 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "소금",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "🧂",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "천일염",
+          "pack": {
+            "text": "천일염",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "천일염"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 308,
+        "protein": 15.7,
+        "fat": 6.5,
+        "carb": 48.5,
+        "sugar": 10.0
+      },
+      "allergens": [
+        "토마토",
+        "셀러리"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "ricotta-salad",
+      "ingredientId": "veg",
+      "goalId": "health",
+      "name": "리코타 치즈 샐러드",
+      "subtitle": "피스타치오·루콜라 리코타 샐러드",
+      "headline": "불 안 쓰고 10분, 피스타치오 리코타 샐러드",
+      "time": "10분",
+      "level": "쉬움",
+      "tags": [
+        "low-salt",
+        "ten-min"
+      ],
+      "tools": [
+        "nofire"
+      ],
+      "highlights": [
+        "불을 쓰지 않고 10분, 245 kcal에 끝나는 샐러드입니다.",
+        "리코타 60g과 피스타치오 10g으로 단백질 10.6g, 지방은 불포화지방 중심입니다.",
+        "레몬즙·발사믹·꿀 드레싱이라 소금은 0.5g만 들어가는 저염 샐러드입니다."
+      ],
+      "steps": [
+        {
+          "text": "리코타 치즈 60g을 키친타월에 싸서 접시에 눌러 5분 물을 뺍니다.",
+          "timer": 300
+        },
+        {
+          "text": "루콜라 40g은 씻어 물기를 완전히 털고 방울토마토 80g은 반으로 자르며, 피스타치오 10g은 칼 옆면으로 굵게 다집니다.",
+          "timer": null
+        },
+        {
+          "text": "작은 볼에 올리브오일·레몬즙·발사믹 식초 1작은술씩과 꿀 1/2작은술, 소금·후추를 넣고 30초 잘 섞어 드레싱을 만듭니다.",
+          "timer": 30
+        },
+        {
+          "text": "접시에 루콜라, 방울토마토, 리코타 순으로 올리고 드레싱을 리코타 위에 두른 뒤 피스타치오를 뿌려냅니다.",
+          "timer": null
+        }
+      ],
+      "tips": [
+        "리코타는 키친타월에 싸서 5분 눌러 물기를 빼야 접시가 젖지 않고 드레싱이 붙습니다.",
+        "루콜라는 씻은 뒤 물기를 완전히 털어야 드레싱이 묻습니다. 젖은 잎은 드레싱을 밀어냅니다.",
+        "토마토 리코펜은 기름과 함께 먹을 때 흡수율이 올라가니 올리브오일 드레싱을 아끼지 마세요."
+      ],
+      "swap": [
+        "리코타 60g → 무가당 그릭요거트 80g으로 바꾸면 137 kcal·지방 9.5g으로 더 가볍습니다.",
+        "피스타치오 → 구운 아몬드 10g으로 바꾸면 식감이 더 단단해집니다.",
+        "루콜라 → 어린잎 채소 40g으로 바꾸면 쌉싸름함이 줄어 아이도 먹기 좋습니다."
+      ],
+      "faq": [
+        {
+          "q": "리코타 치즈가 없으면 어떻게 하나요?",
+          "a": "그릭요거트를 면보에 30분 걸러 쓰면 비슷한 질감이 됩니다. 코티지치즈로 바꿔도 좋습니다."
+        },
+        {
+          "q": "샐러드만으로 한 끼가 되나요?",
+          "a": "245 kcal로 한 끼로는 가볍습니다. 통밀식빵 1장이나 삶은 달걀 1개, 닭가슴살 50g을 더하세요."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 245 kcal, 단백질 10.6g, 지방 17.7g, 당류 6.7g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "ZSbIe3Pc7M8",
+        "channel": "냉털다이닝",
+        "title": "집들이 메뉴로 강추하는 리코타치즈루꼴라샐러드 #리코타치즈샐러드",
+        "timestamps": []
+      },
+      "kit": [
+        "접시",
+        "작은 볼",
+        "레몬 짜개",
+        "도마·칼",
+        "볼",
+        "숟가락",
+        "계량스푼",
+        "키친타월"
+      ],
+      "rescue": [
+        {
+          "situation": "리코타가 흘러내릴 때",
+          "fix": "키친타월에 5분 더 눌러 물기를 빼고 스푼으로 한 덩이씩 올리세요."
+        },
+        {
+          "situation": "드레싱이 너무 시거나 맵게 느껴질 때",
+          "fix": "꿀 1/4작은술을 더해 산미와 단맛의 균형을 잡으세요."
+        }
+      ],
+      "caution": [
+        "견과 알레르기가 있으면 피스타치오를 빼고 구운 해바라기씨 10g으로 바꾸세요.",
+        "리코타 같은 연질 치즈는 개봉 후 3일 안에 드시고 임신 중에는 살균 제품인지 확인하세요."
+      ],
+      "youtubeId": "ZSbIe3Pc7M8",
+      "youtubeChannel": "냉털다이닝",
+      "mealkit": {
+        "name": "리코타 치즈 샐러드 세트",
+        "desc": "리코타 60g + 루콜라·방울토마토·피스타치오",
+        "visual": "🥗",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/ricotta-salad.webp",
+        "alt": "루콜라·방울토마토·리코타 치즈 샐러드 한 접시"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "리코타 물 빼고 토마토 손질"
+        },
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "피스타치오 굵게 다지기"
+        },
+        {
+          "src": "images/steps/shared/mix.webp",
+          "alt": "올리브 드레싱 섞기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "접시에 올려 완성"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "리코타 치즈",
+          "role": "주재료",
+          "baseAmount": 60,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧀",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "리코타 치즈 250g 1팩",
+          "pack": {
+            "text": "리코타 치즈 250g 1팩",
+            "qty": 250.0,
+            "unit": "g",
+            "qtyText": "250g",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(250g)"
+          }
+        },
+        {
+          "name": "루콜라",
+          "role": "주재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥬",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "루콜라 1봉",
+          "pack": {
+            "text": "루콜라 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "방울토마토",
+          "role": "부재료",
+          "baseAmount": 80,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "방울토마토 1팩",
+          "pack": {
+            "text": "방울토마토 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "피스타치오",
+          "role": "부재료",
+          "baseAmount": 10,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌰",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "무염 피스타치오 1봉",
+          "pack": {
+            "text": "무염 피스타치오 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "올리브오일",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🫒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "올리브오일 1병",
+          "pack": {
+            "text": "올리브오일 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "레몬즙",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🍋",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "레몬 1팩",
+          "pack": {
+            "text": "레몬 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "발사믹 식초",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🍶",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "발사믹 식초 1병",
+          "pack": {
+            "text": "발사믹 식초 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "꿀",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍯",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "꿀 1병",
+          "pack": {
+            "text": "꿀 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "소금",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "🧂",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "천일염",
+          "pack": {
+            "text": "천일염",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "천일염"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 245,
+        "protein": 10.6,
+        "fat": 17.7,
+        "carb": 12.4,
+        "sugar": 6.7
+      },
+      "allergens": [
+        "우유",
+        "견과류",
+        "토마토"
       ],
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },

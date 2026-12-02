@@ -880,5 +880,32 @@
   "license": "CC0",
   "author": "changupn (Pixabay)",
   "desc": "흰 접시에 담긴 김밥 단면. 오이 김밥 전용 실사가 없어 김밥 대표컷으로 사용."
+ },
+ "cauliflower-kimchi-fried-rice": {
+  "file": "images/dishes/cauliflower-kimchi-fried-rice.jpg",
+  "source": "Pexels",
+  "title": "Close-up of a Bowl of Kimchi Fried Rice with an Egg",
+  "page": "https://www.pexels.com/photo/close-up-of-a-bowl-of-kimchi-fried-rice-with-an-egg-24738523/",
+  "license": "Pexels License",
+  "author": "Nadin Sh",
+  "desc": "김치볶음밥에 달걀 프라이를 올린 한 그릇. 콜리플라워 라이스 버전의 전용 실사가 없어 같은 메뉴인 김치볶음밥 실사로 사용."
+ },
+ "lentil-soup": {
+  "file": "images/dishes/lentil-soup.jpg",
+  "source": "Pexels",
+  "title": "Cooked Food on Ceramic Bowl",
+  "page": "https://www.pexels.com/photo/cooked-food-on-ceramic-bowl-6120503/",
+  "license": "Pexels License",
+  "author": "Alesia Kozik",
+  "desc": "렌틸콩과 채소를 졸인 두툼한 수프 한 그릇."
+ },
+ "ricotta-salad": {
+  "file": "images/dishes/ricotta-salad.jpg",
+  "source": "Pexels",
+  "title": "Salad with Burrata Served in a Restaurant",
+  "page": "https://www.pexels.com/photo/salad-with-burrata-served-in-a-restaurant-24706519/",
+  "license": "Pexels License",
+  "author": "Gonzalo Mendiola",
+  "desc": "루콜라·방울토마토와 흰 생치즈를 담은 샐러드 접시. 리코타 전용 실사가 없어 가장 근접한 부라타 샐러드 컷을 사용."
  }
 }
