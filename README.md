@@ -3,11 +3,25 @@
 목적(**건강식 / 다이어트식**) × 재료(**7종**) × 상황·조리도구로 레시피를 골라
 1인분 영양·재료 구매 링크·조리 단계(**단계별 타이머**)·준비물·실패 복구·자주 묻는 질문·밀키트까지 한 화면에서 보는 정적 사이트입니다.
 
-- **레시피 106종** (건강식 53 · 다이어트식 53, 7재료)
-- **개별 정적 페이지 106장** `recipes/{slug}.html` — Recipe·FAQ·Breadcrumb JSON-LD, OG 태그, 자기 canonical
+- **레시피 109종** (건강식 55 · 다이어트식 54, 7재료)
+- **개별 정적 페이지 109장** `recipes/{slug}.html` — Recipe·FAQ·Breadcrumb JSON-LD, OG 태그, 자기 canonical
 - **허브 17장** — 목적 2 · 재료 7 · 상황 4 · 도구 4 (`goals/` `ingredients/` `situations/` `equipment/`)
 - **다중 필터 + 실시간 검색** — 목적 / 재료(**다중 선택 OR·AND**) / 상황(고단백·혈당저당·저염담백·10분컷) / 도구(프라이팬·에어프라이어·전자레인지·볼노볼) / 정렬
 - 빌드 도구 없이 **순수 HTML + CSS + ES6 JS + JSON**. 폴더째 올리면 GitHub Pages / Cloudflare Pages에서 그대로 동작
+
+## 2026-12-03 트렌드 3종 추가 (106 → 109)
+
+하리보2(@halibo24) 님 개인 비서가 전날 저녁에 조사·전달한 12월 초 트렌드 3종 — 양배추 스테이크 · 고구마 닭가슴살 샐러드 · 들깨 버섯 덮밥.
+
+| 항목 | 내용 |
+|---|---|
+| 데이터 | `build_data.py` 에 `meal()` 3건 + 신규 재료 7종(버터·홀그레인 머스터드·느타리버섯·깻잎·들깨가루·다시마물 등)을 식품성분표 값으로 추가. `version` 5.2.0 → 5.3.0, `updated` 2026-12-03 |
+| 사진 | Wikimedia Commons·Flickr 실사 3장(양배추 스테이크 Andy Li CC0 · 고구마 샐러드 jules:stonesoup CC BY 2.0 · 들깨 버섯밥 Sungmin Yun CC BY-SA 2.0). 800×534 WebP 경량화, `image_credits.json` 104건 |
+| 출처 표기 | `credits.html` 104장 + **CC BY·CC BY-SA 사진은 레시피 사진 아래에 저작자·라이선스를 한 줄로 표기**(`image_credits.json`의 `credit` 값 → `dish__credit`) |
+| 태그 | `low-sugar`+`low-salt`(양배추·들깨) · `high-protein`+`low-salt`(고구마 샐러드). 신규 태그는 만들지 않음 |
+| 영상 | `oembed` 200 3편 — 성시경(양배추 스테이크) · bububap(고구마 닭가슴살 샐러드) · 한의사의 건강한식탁(들깨버섯덮밥) |
+| 문구 | 메인 제목·설명·og:title·배너 카피를 106 → **109** 로 갱신(동적 카운트는 `len(meals)`), `preview.html` 재생성 |
+| 검증 | `validate.py` **30,520항목 0실패**(경고 1: 조합별 편차) · 라이브 sitemap 128 URL 200 · 신규 3종 이미지·OG 200 |
 
 ## 2026-12-02 건강식 3종 추가 (103 → 106)
 
@@ -85,7 +99,7 @@
 ```
 meal-lab/
 ├── index.html                 메인 (필터·검색·카드 그리드·상세 뷰·플래너)  ← catalog 블록은 빌드가 갱신
-├── recipes/{slug}.html        레시피 106장 (자동 생성)
+├── recipes/{slug}.html        레시피 109장 (자동 생성)
 ├── recipes/index.html         전체 레시피 목록 (자동 생성)
 ├── goals/{id}.html            목적 허브 2장 (자동 생성)
 ├── ingredients/{id}.html      재료 허브 7장 (자동 생성)

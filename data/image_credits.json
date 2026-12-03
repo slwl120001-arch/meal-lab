@@ -907,5 +907,35 @@
   "license": "Pexels License",
   "author": "Gonzalo Mendiola",
   "desc": "루콜라·방울토마토와 흰 생치즈를 담은 샐러드 접시. 리코타 전용 실사가 없어 가장 근접한 부라타 샐러드 컷을 사용."
+ },
+ "cabbage-steak": {
+  "file": "images/dishes/cabbage-steak.jpg",
+  "source": "Wikimedia Commons",
+  "title": "File:Charred Hispi Cabbage - Bill's, Lewes 2026-07-03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charred_Hispi_Cabbage_-_Bill%27s,_Lewes_2026-07-03.jpg",
+  "license": "CC0",
+  "author": "Andy Li",
+  "desc": "3cm 두께로 썰어 한 면을 진하게 태운 통양배추 스테이크(Hispi 캐비지). 레스토랑에서 촬영해 배경에 다른 접시가 일부 보인다.",
+  "credit": "사진: Andy Li, CC0, Wikimedia Commons"
+ },
+ "sweet-potato-chicken-salad": {
+  "file": "images/dishes/sweet-potato-chicken-salad.jpg",
+  "source": "Flickr",
+  "title": "Sweet Potato & Chicken Salad-2",
+  "page": "https://www.flickr.com/photos/58367355@N00/15462384540",
+  "license": "CC BY 2.0",
+  "author": "jules:stonesoup",
+  "desc": "구운 고구마 큐브·닭가슴살·루콜라·방울토마토 샐러드. 사진에는 페타 치즈가 올라가 있다(레시피에는 선택 재료).",
+  "credit": "출처: jules:stonesoup / Flickr / CC BY 2.0"
+ },
+ "perilla-mushroom-rice-bowl": {
+  "file": "images/dishes/perilla-mushroom-rice-bowl.jpg",
+  "source": "Wikimedia Commons",
+  "title": "File:Pyogo-beoseot-bap.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pyogo-beoseot-bap.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Sungmin Yun",
+  "desc": "표고버섯을 넣고 지은 한국식 버섯밥과 간장 양념장. 사진은 솥밥 형태이고 들깨 소스는 드러나지 않는다.",
+  "credit": "사진: Sungmin Yun, CC BY-SA 2.0, Wikimedia Commons"
  }
 }

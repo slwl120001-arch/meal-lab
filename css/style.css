@@ -433,6 +433,12 @@ a { color: inherit; }
   aspect-ratio: 3 / 2;
   box-shadow: inset 0 0 0 1px var(--line);
 }
+.dish__credit {
+  margin: 6px 2px 0;
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: var(--muted);
+}
 .dish__hero img {
   display: block;
   width: 100%;
