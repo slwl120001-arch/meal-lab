@@ -15,7 +15,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 데이터 | `build_data.py` 에 `meal()` 3건 + 신규 재료 7종(버터·홀그레인 머스터드·느타리버섯·깻잎·들깨가루·다시마물 등)을 식품성분표 값으로 추가. `version` 5.2.0 → 5.3.0, `updated` 2026-12-03 |
+| 데이터 | `build_data.py` 에 `meal()` 3건 + 신규 재료 6종(버터·홀그레인 머스터드·느타리버섯·깻잎·들깨가루·다시마물)을 식품성분표 값으로 추가. `version` 5.2.0 → 5.3.0, `updated` 2026-12-03 |
 | 사진 | Wikimedia Commons·Flickr 실사 3장(양배추 스테이크 Andy Li CC0 · 고구마 샐러드 jules:stonesoup CC BY 2.0 · 들깨 버섯밥 Sungmin Yun CC BY-SA 2.0). 800×534 WebP 경량화, `image_credits.json` 104건 |
 | 출처 표기 | `credits.html` 104장 + **CC BY·CC BY-SA 사진은 레시피 사진 아래에 저작자·라이선스를 한 줄로 표기**(`image_credits.json`의 `credit` 값 → `dish__credit`) |
 | 태그 | `low-sugar`+`low-salt`(양배추·들깨) · `high-protein`+`low-salt`(고구마 샐러드). 신규 태그는 만들지 않음 |
