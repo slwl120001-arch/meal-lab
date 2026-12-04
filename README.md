@@ -21,7 +21,7 @@
 | 태그 | 「콩비지찌개」 `high-protein`+`low-sugar` · 「샤브샤브」 `high-protein`+`low-salt` · 「북엇국」 `high-protein`+`low-salt`. 샤브샤브는 유자청 5g의 첨가당 2.9g 때문에 사이트 `low-sugar` 기준(첨가당 없이)에 맞지 않아 `low-salt`로 달았다 |
 | 영상 | `oembed` 200 3편 — 쿡피아 Cookpia(비지찌개) · 부산아지매레시피(샤브샤브) · 엄마의손맛(북어국) |
 | 문구 | 메인 제목·설명·og:title·twitter:title·본문 카운트를 109 → **112**, 공유 배너 `images/og/main_v4.jpg`도 "112종 무료 식단"으로 다시 그렸다(직전 회차에 109 배너를 `main_v4_109.jpg`로만 남겨 실제 og:image는 106종이던 것을 함께 바로잡음) |
-| 검증 | `validate.py` **31,528항목 0실패**(경고 1: 조합별 편차) · sitemap 131 URL · 라이브 신규 3종 페이지·이미지 200 |
+| 검증 | `validate.py` **31,527항목 0실패**(경고 1: 조합별 편차) · sitemap 131 URL · 라이브 신규 3종 페이지·이미지 200 |
 
 ## 2026-12-03 트렌드 3종 추가 (106 → 109)
 

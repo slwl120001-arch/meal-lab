@@ -53,7 +53,7 @@
 python3 tools/build_data.py    # 레시피 112종
 python3 tools/build_site.py    # 131개 파일 (recipes 112 · 허브 17 · sitemap/robots · index · credits)
 python3 tools/build_preview.py
-python3 tools/validate.py      # 검사 31,528항목 · 실패 0 (경고 1: 조합별 편차)
+python3 tools/validate.py      # 검사 31,527항목 · 실패 0 (경고 1: 조합별 편차)
 ```
 
 - 재료 행 797개(기존 759 + 38), FAQ 336문항, sitemap 131 URL.
