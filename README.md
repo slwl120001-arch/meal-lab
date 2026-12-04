@@ -3,11 +3,25 @@
 목적(**건강식 / 다이어트식**) × 재료(**7종**) × 상황·조리도구로 레시피를 골라
 1인분 영양·재료 구매 링크·조리 단계(**단계별 타이머**)·준비물·실패 복구·자주 묻는 질문·밀키트까지 한 화면에서 보는 정적 사이트입니다.
 
-- **레시피 109종** (건강식 55 · 다이어트식 54, 7재료)
-- **개별 정적 페이지 109장** `recipes/{slug}.html` — Recipe·FAQ·Breadcrumb JSON-LD, OG 태그, 자기 canonical
+- **레시피 112종** (건강식 57 · 다이어트식 55, 7재료)
+- **개별 정적 페이지 112장** `recipes/{slug}.html` — Recipe·FAQ·Breadcrumb JSON-LD, OG 태그, 자기 canonical
 - **허브 17장** — 목적 2 · 재료 7 · 상황 4 · 도구 4 (`goals/` `ingredients/` `situations/` `equipment/`)
 - **다중 필터 + 실시간 검색** — 목적 / 재료(**다중 선택 OR·AND**) / 상황(고단백·혈당저당·저염담백·10분컷) / 도구(프라이팬·에어프라이어·전자레인지·볼노볼) / 정렬
 - 빌드 도구 없이 **순수 HTML + CSS + ES6 JS + JSON**. 폴더째 올리면 GitHub Pages / Cloudflare Pages에서 그대로 동작
+
+## 2026-12-04 트렌드 3종 추가 (109 → 112)
+
+하리보2(@halibo24) 님 개인 비서가 12-04 13:40 전달한 겨울 국물·전골 3종 — 콩비지찌개 · 소고기 샤브샤브 · 북엇국(건강식 2 · 다이어트식 1).
+
+| 항목 | 내용 |
+|---|---|
+| 데이터 | `build_data.py` 에 `meal()` 3건 + 신규 재료 5종(콩비지·북어채·유자청·청양고추·물). `version` 5.3.0 → 5.4.0, `updated` 2026-12-04 |
+| 영양 | 자체 식품성분표(식약처·농진청) 기준 재계산 — 콩비지찌개 364 kcal·단백질 28.7g / 소고기 샤브샤브 310 kcal·36.0g / 북엇국 325 kcal·36.9g. 전달문서의 콩비지 55 kcal·북어 267 kcal는 성분표 1차값과 달라 65 kcal·339 kcal로 바로잡았다 |
+| 사진 | Wikimedia Commons 실사 3장(콩비지찌개 차차PD CC BY 4.0 · 샤브샤브 Teacher83 CC BY-SA 3.0 · 북엇국 국립국어원 CC BY-SA 2.0 KR). 800×534 WebP, `image_credits.json` 107건, 세 건 모두 `dish__credit` 저작자·라이선스 표기 |
+| 태그 | 「콩비지찌개」 `high-protein`+`low-sugar` · 「샤브샤브」 `high-protein`+`low-salt` · 「북엇국」 `high-protein`+`low-salt`. 샤브샤브는 유자청 5g의 첨가당 2.9g 때문에 사이트 `low-sugar` 기준(첨가당 없이)에 맞지 않아 `low-salt`로 달았다 |
+| 영상 | `oembed` 200 3편 — 쿡피아 Cookpia(비지찌개) · 부산아지매레시피(샤브샤브) · 엄마의손맛(북어국) |
+| 문구 | 메인 제목·설명·og:title·twitter:title·본문 카운트를 109 → **112**, 공유 배너 `images/og/main_v4.jpg`도 "112종 무료 식단"으로 다시 그렸다(직전 회차에 109 배너를 `main_v4_109.jpg`로만 남겨 실제 og:image는 106종이던 것을 함께 바로잡음) |
+| 검증 | `validate.py` **31,528항목 0실패**(경고 1: 조합별 편차) · sitemap 131 URL · 라이브 신규 3종 페이지·이미지 200 |
 
 ## 2026-12-03 트렌드 3종 추가 (106 → 109)
 
@@ -99,7 +113,7 @@
 ```
 meal-lab/
 ├── index.html                 메인 (필터·검색·카드 그리드·상세 뷰·플래너)  ← catalog 블록은 빌드가 갱신
-├── recipes/{slug}.html        레시피 109장 (자동 생성)
+├── recipes/{slug}.html        레시피 112장 (자동 생성)
 ├── recipes/index.html         전체 레시피 목록 (자동 생성)
 ├── goals/{id}.html            목적 허브 2장 (자동 생성)
 ├── ingredients/{id}.html      재료 허브 7장 (자동 생성)
