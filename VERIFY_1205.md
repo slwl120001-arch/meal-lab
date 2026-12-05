@@ -78,4 +78,28 @@ python3 tools/validate.py      # 검사 32,333항목 · 실패 0 (경고 1: 조�
 
 ## 8. 라이브 확인 (GitHub Pages)
 
-(배포 후 기재)
+커밋 `2d35be0` 푸시 후 `https://slwl120001-arch.github.io/meal-lab/` 에서 확인했다.
+
+| 항목 | 결과 |
+|---|---|
+| 배포 | `data/meals.json` **5.5.0 / 2026-12-05 / 115종** |
+| sitemap | 134 URL |
+| 신규 3종 페이지 | 3/3 HTTP 200 (`galchi-gui`·`carrot-rape`·`kongnamul-muchim`) |
+| 신규 3종 이미지 | WebP 3/3 · OG JPEG 3/3 HTTP 200, 페이지 `og:image` 3/3 신규 파일 지정 |
+| 메인 | 제목 "건강식·다이어트식 교차 식단 115종" · 본문 "115가지 레시피" · 프리렌더 카드에 `galchi-gui` 포함 |
+| credits | "무료 라이선스 사진 110장" · 신규 3건 저작자·라이선스 노출 |
+| 배너 | `images/og/main_v4.jpg` 101,523B · "115종 무료 식단" |
+| 허브 카운트 | 저염·담백 74가지 · 버섯·채소 22가지 (자동 갱신) |
+| 영상 | `oembed` 3/3 HTTP 200 |
+| 모바일(390×844) | 가로 넘침 0(스크롤폭 390px) · 콘솔 오류 0 · 4xx 0 |
+
+라이브 스크린샷(Playwright, 라이브 URL 직접 캐프처):
+
+- `browser/meal-lab-1205/live_home_pc.png` — 메인 1280px
+- `browser/meal-lab-1205/live_home_mobile.png` — 메인 390px ("115가지 레시피", "건강식 59종")
+- `browser/meal-lab-1205/live_card_low_salt_mobile.png` — 저염·담백 허브 74가지
+- `browser/meal-lab-1205/live_galchi_mobile.png` — 갈치 소금구이 상세(390px)
+- `browser/meal-lab-1205/live_galchi_page_mobile.png` — 갈치 개별 페이지 390px
+- `browser/meal-lab-1205/live_carrot_page_pc.png` — 당근라페 개별 페이지 1280px(저작권 표기 포함)
+- `browser/meal-lab-1205/live_kongnamul_page_mobile.png` — 콩나물무침 개별 페이지 390px
+- `browser/meal-lab-1205/live_banner.png` — 라이브 공유 배너(115종)
