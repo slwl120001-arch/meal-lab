@@ -43,8 +43,14 @@ python3 tools/validate.py       # 검사 32,333항목 · 통과 32,333 · 실패
 
 ## 5. 라이브 확인 (GitHub Pages)
 
-- 배포 커밋: `c1f06b2` (아래 8절 표 참조)
-- 확인: 메인 라이브 `og:image` = `.../images/og/main_v5.jpg`, 새 이미지 HTTP 200 · 1200×630 · 위 문구.
+커밋 `9aa20fe` 푸시 → Pages `built` 후 `https://slwl120001-arch.github.io/meal-lab/` 에서 확인했다.
+
+| 항목 | 결과 |
+|---|---|
+| 메인 `og:image` · `twitter:image` | `.../images/og/main_v5.jpg` (라이브 HTML 확인) |
+| 새 이미지 URL | HTTP **200** · 101,024B · `image/jpeg` · 1200×630. 내려받아 직접 열어 `맞춤 무료 식단` 문구·캐릭터·레이아웃 확인 |
+| `credits.html` | `og:image` → `main_v5.jpg` |
+| 배포 상태 | `gh api repos/slwl120001-arch/meal-lab/pages` → `status: built` |
 
 ## 6. 남는 것 (SNS 캐시)
 
