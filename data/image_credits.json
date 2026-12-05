@@ -967,5 +967,35 @@
     "author": "국립국어원",
     "desc": "뽀얀 국물의 북엇국 한 그릇. 북어 살점과 대파·홍고추가 보이고 두부·달걀은 드러나지 않는다.",
     "credit": "사진: 국립국어원, CC BY-SA 2.0 KR, Wikimedia Commons"
+  },
+  "galchi-gui": {
+    "file": "images/dishes/galchi-gui.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Jeju Island 20141128 30 (15733204988).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jeju_Island_20141128_30_(15733204988).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Republic of Korea (Korea.net Flickr)",
+    "desc": "흰 긴 접시에 담긴 통갈치 소금구이. 위아래로 제주 한정식 반찬(수육·쌈·무생채·김치)이 함께 놓인 상차림 컷.",
+    "credit": "사진: Republic of Korea, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  "carrot-rape": {
+    "file": "images/dishes/carrot-rape.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:French grated carrot salad.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:French_grated_carrot_salad.jpg",
+    "license": "CC BY 2.0 KR",
+    "author": "건복맘",
+    "desc": "유리 밀폐용기에 담긴 당근 채 샐러드. 가는 당근 채에 홀그레인 머스터드 씨가 박혀 있고 기름에 윤기가 돈다.",
+    "credit": "사진: 건복맘, CC BY 2.0 KR, Wikimedia Commons"
+  },
+  "kongnamul-muchim": {
+    "file": "images/dishes/kongnamul-muchim.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Kongnamul-muchim 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kongnamul-muchim_1.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Charles Haynes",
+    "desc": "흰 그릇에 담긴 하얀 콩나물무침 클로즈업. 통통한 콩나물에 초록 대파가 섞여 있고 참기름 윤기가 보인다.",
+    "credit": "사진: Charles Haynes, CC BY-SA 2.0, Wikimedia Commons"
   }
 }

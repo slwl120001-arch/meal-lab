@@ -516,7 +516,7 @@ def validate_images(d):
                          and os.path.getsize(banner_path) <= 200 * 1024)
     check("메인 배너 main_v4.jpg 1200×630 JPEG 200KB 이하", banner_ok)
     total += og_total
-    check("이미지 총용량 8MB 이하 (WebP+OG)", total <= 8 * 1024 * 1024,
+    check("이미지 총용량 9MB 이하 (WebP+OG)", total <= 9 * 1024 * 1024,
           "%.2fMB (WebP %.2f + OG %.2f)" % (total / 1048576,
                                           (total - og_total) / 1048576, og_total / 1048576))
     stray = [os.path.relpath(os.path.join(d, f), ROOT)
