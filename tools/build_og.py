@@ -89,7 +89,7 @@ def build(data=None, verbose=True):
     else:
         total += os.path.getsize(main_dst)
 
-    keep = {slug + ".jpg" for slug in ids} | {"main.jpg", "main_v2.jpg", "main_v3.jpg", "main_v4.jpg"}
+    keep = {slug + ".jpg" for slug in ids} | {"main.jpg", "main_v2.jpg", "main_v3.jpg", "main_v4.jpg", "main_v5.jpg"}
     removed = []
     for name in os.listdir(OG_DIR):
         if name.lower().endswith((".jpg", ".jpeg")) and name not in keep:

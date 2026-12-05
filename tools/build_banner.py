@@ -1,11 +1,13 @@
 # -*- coding: utf-8 -*-
-"""식단연구소 공유 배너(images/og/main_v4.jpg, 1200×630) 생성.
+"""식단연구소 공유 배너(images/og/main_v5.jpg, 1200×630) 생성.
 
 승인된 배너 디자인(banner/v4.html)을 Pillow 로 같은 배치·색으로 그린다.
-브라우저 렌더가 동작하지 않는 환경에서 레시피 수 문구만 바꿔 다시 만들 때 쓴다.
 
-    python3 tools/build_banner.py            # images/og/main_v4.jpg 로 저장
-    python3 tools/build_banner.py 112        # 112종 문구로
+2026-12-06: 레시피가 매일 늘어나는데 배너의 "115종" 같은 숫자가 SNS 캐시에
+남아 제목과 어긋나는 문제가 있어, 숫자를 아예 빼고 "맞춤 무료 식단"으로 고정했다.
+문구는 더 이상 인자로 받지 않는다(숫자가 다시 들어가지 않도록).
+
+    python3 tools/build_banner.py            # images/og/main_v5.jpg 로 저장
 
 원본 캐릭터 이미지는 /workspace/downloads/blog_health_hand_profile.png 를 쓴다.
 """
@@ -17,7 +19,7 @@ import numpy as np
 FONT_DIR = "/workspace/fonts"
 PHOTO = "/workspace/downloads/blog_health_hand_profile.png"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "images", "og", "main_v4.jpg")
+OUT = os.path.join(ROOT, "images", "og", "main_v5.jpg")
 W, H = 1200, 630
 
 GREEN = (15, 157, 118)
@@ -97,7 +99,6 @@ def emoji(ch, px):
 
 
 def main():
-    num = sys.argv[1] if len(sys.argv) > 1 else "112"
     img = radials()
     d = ImageDraw.Draw(img)
 
@@ -134,14 +135,14 @@ def main():
     t1 = "건강식 · 다이어트식"
     draw_tracked(d, (76, line_y(y1, l1_h, t1, f_l1, -2.0)), t1, f_l1, DARK, -2.0)
 
-    # ── 2행: 112종 무료 식단
+    # ── 2행: 맞춤 무료 식단 (숫자 없이 고정 — 매일 늘어나는 수를 배너에 넣지 않는다)
     y2 = y1 + l1_h
     f_l2 = F("Black", l2_s)
-    rest = "종 무료 식단"
+    accent, rest = "맞춤", " 무료 식단"
     track = -3.6
-    ty2 = line_y(y2, l2_h, num + rest, f_l2, track)
+    ty2 = line_y(y2, l2_h, accent + rest, f_l2, track)
     x = 76.0
-    for c in num:
+    for c in accent:
         d.text((x, ty2), c, font=f_l2, fill=GREEN)
         x += f_l2.getlength(c) + track
     for c in rest:

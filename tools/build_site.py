@@ -117,12 +117,12 @@ class Site:
         """본문 사진은 WebP 그대로, og:image 는 카카오톡이 읽는 소형 JPEG.
 
         images/dishes/{slug}.webp → images/og/{slug}.jpg (600×400 · q55)
-        사진이 없는 페이지(사진 출처 등)는 메인 배너 images/og/main_v3.jpg (1200×630).
+        사진이 없는 페이지(사진 출처 등)는 메인 배너 images/og/main_v5.jpg (1200×630).
         """
         if image and image.startswith("images/dishes/"):
             slug = os.path.basename(image).rsplit(".", 1)[0]
             return "images/og/%s.jpg" % slug
-        return "images/og/main_v4.jpg"
+        return "images/og/main_v5.jpg"
 
     def head(self, title, desc, canonical, prefix, image=None, jsonld=None):
         og_path = self.og_path(image)

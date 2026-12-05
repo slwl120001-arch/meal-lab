@@ -488,13 +488,13 @@ def validate_images(d):
     check("폴더 images/og", os.path.isdir(og_dir))
     ogs = {f for f in os.listdir(og_dir) if f.lower().endswith(".jpg")} if os.path.isdir(og_dir) else set()
     ref_og = {os.path.basename(m["image"]["src"]).rsplit(".", 1)[0] + ".jpg"
-              for m in d["meals"] if m.get("image")} | {"main.jpg", "main_v2.jpg", "main_v3.jpg", "main_v4.jpg"}
+              for m in d["meals"] if m.get("image")} | {"main.jpg", "main_v2.jpg", "main_v3.jpg", "main_v4.jpg", "main_v5.jpg"}
     check("OG 썸네일 참조=파일 %d장" % len(ref_og), ref_og == ogs,
           "%s / %s" % (sorted(ref_og - ogs)[:5], sorted(ogs - ref_og)[:5]))
     og_total = 0
     bad_og, big_og = [], []
     for name in sorted(ogs):
-        if name in ("main_v2.jpg", "main_v3.jpg", "main_v4.jpg"):
+        if name in ("main_v2.jpg", "main_v3.jpg", "main_v4.jpg", "main_v5.jpg"):
             continue  # 메인 배너는 1200×630 로 따로 검사한다
         p = os.path.join(og_dir, name)
         og_total += os.path.getsize(p)
@@ -508,13 +508,13 @@ def validate_images(d):
             bad_og.append((name, str(exc)[:40]))
     check("OG 썸네일 JPEG 600×400", not bad_og, str(bad_og[:5]))
     check("OG 장당 48KB 이하", not big_og, str(big_og[:5]))
-    banner_path = os.path.join(og_dir, "main_v4.jpg")
+    banner_path = os.path.join(og_dir, "main_v5.jpg")
     banner_ok = False
     if os.path.isfile(banner_path):
         with Image.open(banner_path) as im:
             banner_ok = (im.format == "JPEG" and im.size == (1200, 630)
                          and os.path.getsize(banner_path) <= 200 * 1024)
-    check("메인 배너 main_v4.jpg 1200×630 JPEG 200KB 이하", banner_ok)
+    check("메인 배너 main_v5.jpg(숫자 없는 공유 배너) 1200×630 JPEG 200KB 이하", banner_ok)
     total += og_total
     check("이미지 총용량 9MB 이하 (WebP+OG)", total <= 9 * 1024 * 1024,
           "%.2fMB (WebP %.2f + OG %.2f)" % (total / 1048576,
@@ -722,7 +722,7 @@ def validate_pages(d):
     check("index.description", 'name="description"' in html)
     check("index.og", 'property="og:title"' in html and 'property="og:image"' in html)
     og_m = re.search(r'og:image" content="([^"]+)"', html)
-    check("index.og:image 메인 JPEG", bool(og_m) and og_m.group(1).endswith("/images/og/main_v4.jpg"),
+    check("index.og:image 메인 JPEG", bool(og_m) and og_m.group(1).endswith("/images/og/main_v5.jpg"),
           og_m.group(1) if og_m else "")
     check("index.og:image 파일 존재", bool(og_m) and os.path.isfile(
         os.path.join(ROOT, og_m.group(1)[len(base) + 1:])) if og_m else False, og_m.group(1) if og_m else "")
@@ -730,7 +730,7 @@ def validate_pages(d):
         'property="og:image:type" content="image/jpeg"',
         'property="og:image:width" content="1200"',
         'property="og:image:height" content="630"']))
-    check("index.twitter:image", 'name="twitter:image" content="' in html and "/images/og/main_v4.jpg" in html)
+    check("index.twitter:image", 'name="twitter:image" content="' in html and "/images/og/main_v5.jpg" in html)
     check("index JSON-LD", "WebSite" in html and jsonld_blocks(html))
     check("index 카탈로그 마커", "<!-- catalog:start -->" in html and "<!-- catalog:end -->" in html)
     check("index 필터 컨테이너", all(('id="%s"' % i) in html for i in
