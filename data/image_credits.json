@@ -997,5 +997,35 @@
     "author": "Charles Haynes",
     "desc": "흰 그릇에 담긴 하얀 콩나물무침 클로즈업. 통통한 콩나물에 초록 대파가 섞여 있고 참기름 윤기가 보인다.",
     "credit": "사진: Charles Haynes, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  "yeongeun-jorim": {
+    "file": "images/dishes/yeongeun-jorim.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Korean cuisine-Yeongeun jorim-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Yeongeun_jorim-01.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Richy!",
+    "desc": "스테인리스 그릇에 담긴 연근조림 클로즈업. 간장빛으로 윤기 나게 졸인 연근 슬라이스 위에 밤 한 조각과 붉은 고추실이 얹혀 있다.",
+    "credit": "사진: Richy!, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  "ojingeo-bokkeum": {
+    "file": "images/dishes/ojingeo-bokkeum.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Korean cuisine-Ojingeo bokkeum-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Ojingeo_bokkeum-01.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Tammy Green (Chicago, USA)",
+    "desc": "흰 그릇에 담긴 오징어볶음 클로즈업. 오징어 몸통·다리에 양파·당근·애호박·부추가 섞여 붉은 양념에 윤기가 돌고 통깨가 뿌려져 있다.",
+    "credit": "사진: Tammy Green, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  "deulkkae-memil-guksu": {
+    "file": "images/dishes/deulkkae-memil-guksu.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Deulkkae makguksu 20220501 001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Deulkkae_makguksu_20220501_001.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Mobius6",
+    "desc": "놋그릇에 담긴 들깨 막국수. 메밀면 위에 들깨가루가 수북하게 덮여 있고 아래에 갈색 들깨 소스가 고여 있다.",
+    "credit": "사진: Mobius6, CC BY-SA 4.0, Wikimedia Commons"
   }
 }
