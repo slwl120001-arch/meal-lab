@@ -1027,5 +1027,35 @@
     "author": "Mobius6",
     "desc": "놋그릇에 담긴 들깨 막국수. 메밀면 위에 들깨가루가 수북하게 덮여 있고 아래에 갈색 들깨 소스가 고여 있다.",
     "credit": "사진: Mobius6, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  "yukgaejang": {
+    "file": "images/dishes/yukgaejang.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Korean.cuisine-Yukgaejang-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Yukgaejang-01.jpg",
+    "license": "CC BY 2.0",
+    "author": "LWY",
+    "desc": "뚝배기에 끓는 육개장 클로즈업. 붉은 국물에 고사리·대파·달걀·소고기가 보이고 김이 오른다. 젓가락으로 고사리를 들어 올린 장면.",
+    "credit": "사진: LWY, CC BY 2.0, Wikimedia Commons"
+  },
+  "mandu-jeongol": {
+    "file": "images/dishes/mandu-jeongol.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Korean.food-Mandu.Jeongol-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Mandu.Jeongol-01.jpg",
+    "license": "CC BY 2.0",
+    "author": "draq",
+    "desc": "전골냄비에 끓는 만두전골. 만두와 홍합, 팽이버섯, 미나리, 배추가 붉은 국물에 담겨 있고 김이 오른다.",
+    "credit": "사진: draq, CC BY 2.0, Wikimedia Commons"
+  },
+  "maeuntang": {
+    "file": "images/dishes/maeuntang.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Maeuntang.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Maeuntang.jpg",
+    "license": "CC BY-SA 2.0 KR",
+    "author": "국립국어원",
+    "desc": "흰 배경에서 촬영한 매운탕 한 냄비. 붉은 국물에 생선과 홍합·바지락, 미나리·콩나물, 무가 담겨 있다.",
+    "credit": "사진: 국립국어원, CC BY-SA 2.0 KR, Wikimedia Commons"
   }
 }
