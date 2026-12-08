@@ -1,6 +1,6 @@
 {
-  "version": "5.7.0",
-  "updated": "2026-12-07",
+  "version": "5.8.0",
+  "updated": "2026-12-08",
   "measure": {
     "tbspMl": 15.0,
     "tspMl": 5.0,
@@ -13,7 +13,9 @@
       "겨자": 15.0,
       "토마토퓨레": 16.0,
       "파르미지아노 치즈": 5.0,
-      "밀가루": 8.0
+      "밀가루": 8.0,
+      "설탕": 12.0,
+      "케첩": 15.0
     },
     "note": "1큰술 15ml · 1작은술 5ml · 종이컵 200ml 기준"
   },
@@ -276,6 +278,28 @@
         "생선매운탕",
         "매운탕끓이는법",
         "maeuntang"
+      ],
+      [
+        "길거리 토스트",
+        "길거리토스트",
+        "양배추 토스트",
+        "계란 토스트",
+        "햄치즈 토스트",
+        "gilgeori toast"
+      ],
+      [
+        "오트밀 죽",
+        "오트밀죽",
+        "귀리죽",
+        "오트밀 포리지",
+        "oatmeal porridge"
+      ],
+      [
+        "간장 계란밥",
+        "간장계란밥",
+        "계란밥",
+        "간장 비빕밥",
+        "ganjang gyeran bap"
       ],
       [
         "들깨 메밀국수",
@@ -18181,6 +18205,643 @@
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },
     {
+      "id": "gilgeori-toast",
+      "ingredientId": "egg",
+      "goalId": "health",
+      "name": "길거리 토스트",
+      "subtitle": "양배추·당근 넣은 계란을 식빵에 접어 넣은 고소한 아침 토스트",
+      "headline": "10분에 398 kcal·단백질 20g, 채소 55g을 빵 한 쌍에",
+      "time": "10분",
+      "level": "쉬움",
+      "tags": [
+        "ten-min"
+      ],
+      "tools": [
+        "pan"
+      ],
+      "highlights": [
+        "달걀 1개에 양배추 40g·당근 15g을 섞어 부쳐 채소 55g을 아침에 한 번에 먹습니다.",
+        "햄 2장·치즈 1장까지 넣어 단백질 19.9g — 한 끼 기준(20g)에 거의 맞춥니다.",
+        "마가린 대신 버터 5g으로 구워 향을 내고, 첨가당은 설탕 3g뿐입니다."
+      ],
+      "steps": [
+        {
+          "text": "양배추 40g은 가늘게 채 썰고 당근 15g·대파 15g은 잘게 다져 볼에 담습니다. 달걀 1개와 소금 1꼬집을 넣고 고루 섞은 뒤 3분 둡니다.",
+          "timer": 180
+        },
+        {
+          "text": "팬을 약불로 달군 뒤 버터 3g을 녹이고 통밀식빵 2장을 앞뒤로 2분간 노릇하게 굽습니다. 빵은 접시에 잠시 덜어 둡니다.",
+          "timer": 120
+        },
+        {
+          "text": "남은 버터 2g을 두르고 달걀물을 식빵 크기로 펼쳐 앞뒤로 부친 뒤, 한쪽에 슬라이스햄 2장을 올려 2분 30초 굽습니다.",
+          "timer": 150
+        },
+        {
+          "text": "구운 식빵에 계란·햄을 올리고 슬라이스 치즈 1장·설탕 3g·케첩 5g을 얹어 반으로 접어 1분 안에 담습니다.",
+          "timer": 60
+        }
+      ],
+      "tips": [
+        "398 kcal·단백질 19.9g·식이섬유 약 4g. 길거리 토스트는 채소 양이 맛을 좌우합니다 — 계란 1개에 채소는 55g까지가 알맞습니다.",
+        "양배추를 너무 많이 넣으면 계란물이 묽어져 부칠 때 흩어집니다. 계란 1개 기준 40g을 넘기지 마세요.",
+        "설탕 3g은 길거리 토스트의 단맛을 내는 최소량입니다. 케첩에도 당이 있어 빼도 됩니다(12 kcal·첨가당 3g 감소)."
+      ],
+      "swap": [
+        "버터 5g → 올리브오일 3ml: 열량이 약 18 kcal 줄고 향이 가벼워집니다.",
+        "슬라이스햄 2장 → 슬라이스햄 1장: 나트륨이 약 135mg 줄고 열량은 23 kcal 줄어듭니다.",
+        "케첩 5g → 디종 머스타드 5g: 당류가 약 1g 줄고 맛이 깔끔해집니다."
+      ],
+      "faq": [
+        {
+          "q": "설탕을 꼭 넣어야 하나요?",
+          "a": "넣지 않아도 됩니다. 다만 길거리 토스트의 단맛은 설탕에서 오므로, 빼면 케첩을 10g으로 늘리거나 버터를 2g 더 발라 보세요. 설탕 3g은 12 kcal입니다."
+        },
+        {
+          "q": "식빵 한 장으로 만들 수 있나요?",
+          "a": "됩니다. 달걀물을 식빵 한 장 크기로 부친 뒤 빵을 올려 반으로 접으면 됩니다. 열량은 약 140 kcal 줄지만 오전에 배가 고플 수 있어 양배추 20g과 삶은 달걀 1개를 곁들이세요."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 398 kcal, 단백질 19.9g, 지방 18.4g, 당류 9.5g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "z-XcuZL80Lc",
+        "channel": "백종원 PAIK JONG WON",
+        "title": "핫도그보다 맛있는 한국의 진짜 길거리 간식, '이것' 하나로 종결!",
+        "timestamps": []
+      },
+      "kit": [
+        "프라이팬",
+        "뒤집개",
+        "도마·칼",
+        "볼",
+        "숟가락",
+        "계량스푼"
+      ],
+      "rescue": [
+        {
+          "situation": "식빵이 너무 빨리 탈 때",
+          "fix": "불을 약불로 낮추고 탄 부분을 칼로 긁어낸 뒤 버터를 2g 더 두르세요. 한 면이 많이 탔으면 그 면을 안쪽으로 접어 넣으면 보이지 않습니다."
+        },
+        {
+          "situation": "계란물이 팬에 붙어 찢어질 때",
+          "fix": "불을 끄고 30초 두면 팬에서 자연스럽게 떨어집니다. 찢어진 계란은 식빵 위에 겹쳐 놓고 치즈를 덮으면 모양이 살아납니다."
+        }
+      ],
+      "caution": [
+        "접을 때 뜨거운 계란과 팬 가장자리에 손이 닿기 쉽습니다 — 뒤집개로 접고, 담을 때는 키친타월을 두 장 겹쳐 잡으세요.",
+        "달걀은 노른자까지 완전히 익혀 주세요 — 임신부·아이·면역이 약한 사람은 반숙을 피합니다."
+      ],
+      "youtubeId": "z-XcuZL80Lc",
+      "youtubeChannel": "백종원 PAIK JONG WON",
+      "mealkit": {
+        "name": "길거리 토스트 밀키트",
+        "desc": "통밀식빵 2장 + 달걀·양배추·당근·햄·치즈 구성",
+        "visual": "🥪",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/gilgeori-toast.webp",
+        "alt": "구운 식빵 사이에 양배추·당근 계란과 햄·치즈를 넣은 길거리 토스트"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "양배추·당근·대파 채 썰어 계란물 만들기"
+        },
+        {
+          "src": "images/steps/shared/sear.webp",
+          "alt": "버터에 식빵 노릇하게 굽기"
+        },
+        {
+          "src": "images/steps/shared/stirfry.webp",
+          "alt": "달걀물 펼쳐 부치고 햄 굽기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "치즈·설탕·케첩 얹어 접어 담기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "통밀식빵",
+          "role": "주재료",
+          "baseAmount": 60,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍞",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%ED%86%B5%EB%B0%80%EC%8B%9D%EB%B9%B5&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "통밀식빵 1봉",
+          "pack": {
+            "text": "통밀식빵 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "달걀",
+          "role": "주재료",
+          "baseAmount": 50,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "달걀 15구 1판",
+          "pack": {
+            "text": "달걀 15구 1판",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "판",
+            "label": "1판"
+          }
+        },
+        {
+          "name": "양배추",
+          "role": "부재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥬",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양배추 1통",
+          "pack": {
+            "text": "양배추 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "당근",
+          "role": "부재료",
+          "baseAmount": 15,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥕",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "당근 1kg",
+          "pack": {
+            "text": "당근 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "대파",
+          "role": "부재료",
+          "baseAmount": 15,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌿",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "대파 1단",
+          "pack": {
+            "text": "대파 1단",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "단",
+            "label": "1단"
+          }
+        },
+        {
+          "name": "슬라이스햄",
+          "role": "부재료",
+          "baseAmount": 30,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥓",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "슬라이스햄 1팩",
+          "pack": {
+            "text": "슬라이스햄 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "슬라이스 치즈",
+          "role": "부재료",
+          "baseAmount": 20,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧀",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "슬라이스 치즈 1봉",
+          "pack": {
+            "text": "슬라이스 치즈 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "버터",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧈",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "무염 버터 1개",
+          "pack": {
+            "text": "무염 버터 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "설탕",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "g",
+          "measure": "¾작은술",
+          "visual": "🍬",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "설탕 1봉",
+          "pack": {
+            "text": "설탕 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "케첩",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "g",
+          "measure": "1작은술",
+          "visual": "🍅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "케첩 1병",
+          "pack": {
+            "text": "케첩 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "소금",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "🧂",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "천일염",
+          "pack": {
+            "text": "천일염",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "천일염"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 398,
+        "protein": 19.9,
+        "fat": 18.4,
+        "carb": 38.0,
+        "sugar": 9.5,
+        "vitaminD": 10.8
+      },
+      "allergens": [
+        "달걀",
+        "우유",
+        "밀",
+        "토마토",
+        "돼지고기"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "ganjang-gyeran-bap",
+      "ingredientId": "egg",
+      "goalId": "health",
+      "name": "간장 계란밥",
+      "subtitle": "반숙 계란프라이에 간장·참기름·김을 올려 비빈 5분 아침밥",
+      "headline": "잡곡밥 150g에 계란 2개, 5분에 단백질 17g",
+      "time": "5분",
+      "level": "쉬움",
+      "tags": [
+        "low-salt",
+        "ten-min"
+      ],
+      "tools": [
+        "pan"
+      ],
+      "highlights": [
+        "달걀 2개로 단백질 17.1g — 한 끼 기준(20g)의 86%입니다.",
+        "간장 1작은술(5ml)로 나트륨 약 480mg, 김과 참기름 향으로 간을 채웁니다.",
+        "잡곡밥 150g으로 식이섬유 3.7g — 같은 양의 흰쌀밥보다 약 2g 많습니다."
+      ],
+      "steps": [
+        {
+          "text": "잡곡밥 150g을 그릇에 담고 김밥용 김 1장을 가위로 잘라 올려 둡니다. 대파 10g은 송송 썰어 1분 안에 준비합니다.",
+          "timer": 60
+        },
+        {
+          "text": "팬을 중약불로 달구어 참기름 3ml를 두르고 달걀 2개를 깨 넣어 흰자가 익을 때까지 2분 부칩니다(노른자는 터뜨리지 않음).",
+          "timer": 120
+        },
+        {
+          "text": "계란 가장자리에 간장 5ml를 둘러 30초 더 익혀 감칠맛을 냅니다. 바닥이 눌지 않게 팬을 살짝 흔듭니다.",
+          "timer": 30
+        },
+        {
+          "text": "계란을 밥 위에 올리고 남은 참기름 2ml·대파·통깨를 뿌려 1분간 비벼 먹습니다.",
+          "timer": 60
+        }
+      ],
+      "tips": [
+        "421 kcal·단백질 17.1g·식이섬유 3.7g. 간장은 팬 가장자리에 둘러야 타면서 감칠맛이 살아납니다.",
+        "흰자가 반쯤 익었을 때 참기름을 두르면 계란이 팬에 붙지 않고 향이 좋아집니다.",
+        "김과 통깨를 1g씩 더 넣으면 짠맛 없이 감칠맛이 올라 나트륨을 늘리지 않고 먹을 수 있습니다."
+      ],
+      "swap": [
+        "잡곡밥 150g → 흰쌀밥 150g: 열량은 비슷하고 식이섬유가 약 2g 줄어듭니다.",
+        "간장 5ml → 저염간장 5ml: 나트륨이 약 120mg 줄어듭니다.",
+        "달걀 2개 → 달걀 1개 + 두부 50g: 지방이 약 4g 줄고 단백질은 1g 줄어듭니다."
+      ],
+      "faq": [
+        {
+          "q": "계란을 전자레인지로 익혀도 되나요?",
+          "a": "됩니다. 내열그릇에 간장 5ml·물 20ml를 넣고 달걀을 깬 뒤 노른자를 포크로 찌른 상태에서 40초~1분 돌리세요. 노른자를 터뜨리지 않으면 전자레인지 안에서 터질 수 있습니다."
+        },
+        {
+          "q": "간장 대신 무엇을 쓸 수 있나요?",
+          "a": "맛간장이나 저염간장으로 바꾸면 됩니다. 국간장은 염도가 높아 같은 양이면 훨씬 짜니 2ml부터 넣고 맛을 보세요."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 421 kcal, 단백질 17.1g, 지방 16.1g, 당류 1.1g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "x3fKQy6ofj4",
+        "channel": "하루한끼 one meal a day",
+        "title": "전자레인지 간장계란밥",
+        "timestamps": []
+      },
+      "kit": [
+        "프라이팬",
+        "뒤집개",
+        "도마·칼",
+        "볼",
+        "계량스푼",
+        "밥그릇"
+      ],
+      "rescue": [
+        {
+          "situation": "계란 흰자가 팬에 붙었을 때",
+          "fix": "불을 끄고 30초 두면 팬에서 떨어집니다. 뒤집개로 밥 위에 그대로 옮기면 모양이 흐트러지지 않습니다."
+        },
+        {
+          "situation": "간장을 많이 넣어 짤 때",
+          "fix": "밥 30g을 더하고 노른자를 으깨 섞으면 짠맛이 부드러워집니다. 다음에는 간장을 3ml로 줄여 보세요."
+        }
+      ],
+      "caution": [
+        "달걀은 노른자까지 익혀 주세요 — 임신부·아이·면역이 약한 사람은 반숙을 피합니다.",
+        "간장 1작은술에 나트륨이 약 300mg입니다 — 김·통깨로 향을 내고 간장은 5ml를 넘기지 마세요."
+      ],
+      "youtubeId": "x3fKQy6ofj4",
+      "youtubeChannel": "하루한끼 one meal a day",
+      "mealkit": {
+        "name": "간장 계란밥 밀키트",
+        "desc": "잡곡밥 1공기 + 달걀 2개·김·간장 참기름 구성",
+        "visual": "🍳",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/ganjang-gyeran-bap.webp",
+        "alt": "잡곡밥 위에 올린 계란프라이와 통깨"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "김·대파 준비해 밥 담기"
+        },
+        {
+          "src": "images/steps/shared/sear.webp",
+          "alt": "참기름에 달걀 2개 부치기"
+        },
+        {
+          "src": "images/steps/shared/season.webp",
+          "alt": "간장을 가장자리에 둘러 30초 익히기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "참기름·대파·통깨 뿌려 완성"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "잡곡밥",
+          "role": "주재료",
+          "baseAmount": 150,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%9E%A1%EA%B3%A1%EB%B0%A5&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "잡곡 1kg",
+          "pack": {
+            "text": "잡곡 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "달걀",
+          "role": "주재료",
+          "baseAmount": 100,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "달걀 15구 1판",
+          "pack": {
+            "text": "달걀 15구 1판",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "판",
+            "label": "1판"
+          }
+        },
+        {
+          "name": "간장",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🫗",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양조간장 1병",
+          "pack": {
+            "text": "양조간장 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "참기름",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🧴",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "참기름 1병",
+          "pack": {
+            "text": "참기름 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "김밥용 김",
+          "role": "부재료",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌿",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "조미김 1봉",
+          "pack": {
+            "text": "조미김 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "대파",
+          "role": "부재료",
+          "baseAmount": 10,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌿",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "대파 1단",
+          "pack": {
+            "text": "대파 1단",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "단",
+            "label": "1단"
+          }
+        },
+        {
+          "name": "통깨",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "⅔작은술",
+          "visual": "⚪",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통깨 1봉",
+          "pack": {
+            "text": "통깨 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 421,
+        "protein": 17.1,
+        "fat": 16.1,
+        "carb": 50.7,
+        "sugar": 1.1,
+        "vitaminD": 21.7
+      },
+      "allergens": [
+        "달걀",
+        "대두",
+        "참깨"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
       "id": "egg-salad",
       "ingredientId": "egg",
       "goalId": "diet",
@@ -27551,6 +28212,303 @@
       "allergens": [
         "우유",
         "토마토"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "oatmeal-juk",
+      "ingredientId": "yogurt",
+      "goalId": "diet",
+      "name": "오트밀 죽",
+      "subtitle": "우유에 불린 귀리에 바나나·사과·블루베리를 올린 8분 아침죽",
+      "headline": "전자레인지 2분 30초, 337 kcal에 식이섬유 7.1g",
+      "time": "8분",
+      "level": "쉬움",
+      "tags": [
+        "low-salt",
+        "ten-min"
+      ],
+      "tools": [
+        "microwave"
+      ],
+      "highlights": [
+        "귀리 40g으로 식이섬유 7.1g — 하루 권장(20~30g)의 24~36%입니다.",
+        "우유 120ml로 단백질 11.0g, 소금·간장을 넣지 않아 나트륨은 약 60mg입니다.",
+        "바나나·사과·블루베리 100g을 토핑으로 — 설탕 없이 과일 단맛으로 마무리합니다."
+      ],
+      "steps": [
+        {
+          "text": "넉넉한 내열그릇(500ml)에 귀리 40g과 우유 120ml를 넣고 30초 저어 섞습니다. 그릇의 절반만 채워야 넘치지 않습니다.",
+          "timer": 30
+        },
+        {
+          "text": "전자레인지 700W에서 1분 30초 돌린 뒤 꺼내 한 번 저어 줍니다. 부풀어 오르면 중간에 멈추고 젓습니다.",
+          "timer": 90
+        },
+        {
+          "text": "다시 1분 30초 돌린 뒤 바나나 40g을 포크로 으깨 넣고 30초 더 돌려 걸쭉하게 만듭니다.",
+          "timer": 120
+        },
+        {
+          "text": "그릇에 담아 사과 30g(얇게 썰기)·블루베리 30g·아몬드 6g을 올리고 꿀 3g과 시나몬을 뿌려 1분 안에 마무리합니다.",
+          "timer": 60
+        }
+      ],
+      "tips": [
+        "337 kcal·단백질 11.0g·식이섬유 7.1g. 단백질이 아쉬우면 삶은 달걀 1개를 곁들이세요(72 kcal·단백질 6.3g 추가).",
+        "귀리는 1분 단위로 끊어 돌려야 넘치지 않습니다. 그릇은 반드시 깊고 넓은 것을 쓰세요.",
+        "설탕 대신 바나나로 단맛을 냅니다. 더 달게 먹으려면 꿀을 5g까지 늘려도 첨가당은 5g입니다."
+      ],
+      "swap": [
+        "우유 120ml → 무가당 두유 120ml: 열량이 약 20 kcal 줄고 단백질은 비슷합니다.",
+        "아몬드 6g → 호두 6g: 오메가3가 늘고 씹는 맛이 강해집니다.",
+        "바나나 40g → 단감 40g: 겨울철 제철 과일로 바꾸면 당류가 약 2g 줄어듭니다."
+      ],
+      "faq": [
+        {
+          "q": "우유 없이 만들 수 있나요?",
+          "a": "물이나 무가당 두유로 바꿔도 됩니다. 물로 만들면 약 78 kcal 줄지만 고소함이 떨어지니 꿀이나 바나나를 조금 더 넣으세요. 두유는 단백질이 비슷합니다."
+        },
+        {
+          "q": "오트밀과 귀리는 다른 건가요?",
+          "a": "같습니다. 귀리를 납작하게 눌러 말린 것이 오트밀입니다. 즉석(인스턴트) 오트밀이면 1분이면 되니 돌리는 시간을 30초씩 줄여 확인하세요."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 337 kcal, 단백질 11.0g, 지방 10.0g, 당류 19.7g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "h9PM-SW9ln0",
+        "channel": "램블부부 Ramble Couple",
+        "title": "과식한 다음날 늘어난 체중 고민이라면 이것 꼭 드세요 2탄! 램블부부가 챙겨먹는 다이어트 식단 레시피",
+        "timestamps": []
+      },
+      "kit": [
+        "전자레인지 용기",
+        "전자레인지용 랩",
+        "도마·칼",
+        "숟가락",
+        "계량스푼",
+        "그릇"
+      ],
+      "rescue": [
+        {
+          "situation": "전자레인지 안에서 넘쳤을 때",
+          "fix": "바로 멈추고 그릇을 꺼내 한 번 저은 뒤, 넉넉한 새 그릇에 옮겨 남은 시간을 30초씩 나눠 돌리세요. 바닥이 눌었으면 우유 30ml를 더합니다."
+        },
+        {
+          "situation": "죽이 너무 되직할 때",
+          "fix": "우유나 물 30~50ml를 넣고 20초 더 돌려 풀어 주세요. 반대로 묽으면 20초씩 더 돌리며 농도를 맞춥니다."
+        }
+      ],
+      "caution": [
+        "전자레인지에서 막 꺼낸 그릇은 매우 뜨겁습니다 — 마른 키친타월 두 장으로 잡고, 아이에게는 그릇째 건네지 마세요.",
+        "귀리는 돌리는 동안 부풀어 넘칩니다 — 그릇의 절반만 채우고 1분 단위로 확인하세요."
+      ],
+      "youtubeId": "h9PM-SW9ln0",
+      "youtubeChannel": "램블부부 Ramble Couple",
+      "mealkit": {
+        "name": "오트밀 죽 밀키트",
+        "desc": "귀리 40g + 바나나·사과·블루베리·아몬드 구성",
+        "visual": "🥣",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/oatmeal-juk.webp",
+        "alt": "바나나·사과·블루베리를 올린 오트밀 죽"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/season.webp",
+          "alt": "귀리와 우유 계량해 담기"
+        },
+        {
+          "src": "images/steps/shared/microwave.webp",
+          "alt": "전자레인지 1분 30초 돌리기"
+        },
+        {
+          "src": "images/steps/shared/mix.webp",
+          "alt": "바나나 으깨 넣고 30초 더 돌리기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "과일·아몬드·꿀 올려 마무리"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "귀리",
+          "role": "주재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌾",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EA%B7%80%EB%A6%AC&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "귀리 1봉",
+          "pack": {
+            "text": "귀리 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "우유",
+          "role": "부재료",
+          "baseAmount": 120,
+          "unit": "ml",
+          "measure": "약 ⅔종이컵",
+          "visual": "🥛",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "우유 1팩",
+          "pack": {
+            "text": "우유 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "바나나",
+          "role": "부재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍌",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "바나나 1송이",
+          "pack": {
+            "text": "바나나 1송이",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "송이",
+            "label": "1송이"
+          }
+        },
+        {
+          "name": "사과",
+          "role": "부재료",
+          "baseAmount": 30,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍎",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "사과 1봉",
+          "pack": {
+            "text": "사과 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "블루베리",
+          "role": "부재료",
+          "baseAmount": 30,
+          "unit": "g",
+          "measure": null,
+          "visual": "🫐",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "냉동 블루베리 1봉",
+          "pack": {
+            "text": "냉동 블루베리 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "아몬드",
+          "role": "부재료",
+          "baseAmount": 6,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌰",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "생아몬드 1봉",
+          "pack": {
+            "text": "생아몬드 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "꿀",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍯",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "꿀 1병",
+          "pack": {
+            "text": "꿀 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "시나몬",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "🪵",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "시나몬 1병",
+          "pack": {
+            "text": "시나몬 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 337,
+        "protein": 11.0,
+        "fat": 10.0,
+        "carb": 54.2,
+        "sugar": 19.7
+      },
+      "allergens": [
+        "우유",
+        "견과류",
+        "귀리"
       ],
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },
