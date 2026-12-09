@@ -1087,5 +1087,35 @@
   "author": "Mx Lucy",
   "desc": "파란 문양 그릇에 담긴 계란밥. 간이 밴 밥 위에 계란프라이가 올라가고 통깨가 뿌려져 있다.",
   "credit": "사진: Mx Lucy, CC BY-SA 4.0, Wikimedia Commons"
+ },
+ "chickpea-snack": {
+  "file": "images/dishes/chickpea-snack.jpg",
+  "source": "Pexels",
+  "title": "Roasted Chickpeas with Tea in Sunlit Kitchen",
+  "page": "https://www.pexels.com/photo/34298624/",
+  "license": "Pexels License",
+  "author": "Mustafa Akın",
+  "desc": "나무 바닥 위 흰 접시에 수북이 담긴 에어프라이어 병아리콩. 바삭하게 갈색이 오른 콩이 접시 밖으로 흩어져 있고 옆에 홍차 한 잔이 놓여 있다.",
+  "credit": "사진: Mustafa Akın, Pexels License, Pexels"
+ },
+ "mushroom-cheese-grill": {
+  "file": "images/dishes/mushroom-cheese-grill.jpg",
+  "source": "Pexels",
+  "title": "Cooked Mushrooms on White Surface",
+  "page": "https://www.pexels.com/photo/5950435/",
+  "license": "Pexels License",
+  "author": "alleksana",
+  "desc": "하얀 대리석 위에 놓인 치즈를 채워 구운 양송이버섯 다섯 개. 녹은 치즈 위에 후추가 뿌려져 있고 파슬리와 통마늘이 곁들여져 있다.",
+  "credit": "사진: alleksana, Pexels License, Pexels"
+ },
+ "corn-cheese": {
+  "file": "images/dishes/corn-cheese.jpg",
+  "source": "Wikimedia Commons",
+  "title": "File:Korean corn with cheese.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_corn_with_cheese.jpg",
+  "license": "CC0 1.0",
+  "author": "Fumikas Sagisavas",
+  "desc": "나무 받침에 올린 검은 뚝배기에 담긴 콘치즈. 옥수수 위로 마요네즈가 줄무늬로 뿌려지고 검은깨가 올라가 있다.",
+  "credit": "사진: Fumikas Sagisavas, CC0 1.0, Wikimedia Commons"
  }
 }
