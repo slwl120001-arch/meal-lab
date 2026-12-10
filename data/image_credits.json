@@ -1,1121 +1,1151 @@
 {
- "chicken-broccoli-stirfry": {
-  "file": "images/dishes/chicken-broccoli-stirfry.jpg",
-  "source": "Pexels",
-  "title": "Rice With Broccoli and Meat on White Ceramic Plate",
-  "page": "https://www.pexels.com/photo/rice-with-broccoli-and-meat-on-white-ceramic-plate-7111533/",
-  "license": "Pexels License (free for commercial use, attribution not required)",
-  "author": "Piotr Arnoldes",
-  "desc": "Top view of Asian chicken stir fry with rice and broccoli on a white plate."
- },
- "chicken-seaweed-soup": {
-  "file": "images/dishes/chicken-seaweed-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Korean soup-Miyeokguk-01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Miyeokguk-01.jpg",
-  "license": "CC BY 2.0",
-  "author": "karendotcom127",
-  "desc": "seaweed w/ sea urchin soup."
- },
- "chicken-tomato-stew": {
-  "file": "images/dishes/chicken-tomato-stew.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Chicken cacciatore (cropped).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Chicken_cacciatore_(cropped).jpg",
-  "license": "CC BY 2.0",
-  "author": "Evan Joshua Swigart (TheCulinaryGeek)",
-  "desc": "Chicken cacciatore made with mushrooms, onions, and tomatoes, garnished with parsley, and served over pasta noodles. Photographed in the Oakmore neighborhood of Oakland, California, USA."
- },
- "chicken-steak": {
-  "file": "images/dishes/chicken-steak.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Lunch dish (pumpkin sauce, potatoes and chicken steak).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Lunch_dish_(pumpkin_sauce,_potatoes_and_chicken_steak).jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Petar Milošević",
-  "desc": "Lunch dish (pumpkin sauce, potatoes, and chicken steak)"
- },
- "chicken-airfryer": {
-  "file": "images/dishes/chicken-airfryer.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Chicken breast baked in parchment on fried potato pancake, with mixed vegetables - Massachusetts.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Chicken_breast_baked_in_parchment_on_fried_potato_pancake,_with_mixed_vegetables_-_Massachusetts.jpg",
-  "license": "CC0",
-  "author": "Daderot",
-  "desc": "Chicken breast baked in parchment on fried potato pancake, with mixed vegetables - Massachusetts, USA."
- },
- "pork-bulgogi": {
-  "file": "images/dishes/pork-bulgogi.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Pork bulgogi.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Pork_bulgogi.jpg",
-  "license": "CC BY 2.0",
-  "author": "Chloe Lim",
-  "desc": "spicy pork bulgogi and rice"
- },
- "beef-seaweed-soup": {
-  "file": "images/dishes/beef-seaweed-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Miyeok-guk.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Miyeok-guk.jpg",
-  "license": "CC BY-SA 2.0 kr",
-  "author": "국립국어원",
-  "desc": "Miyeok-guk (seaweed soup)"
- },
- "pork-kimchi-stew": {
-  "file": "images/dishes/pork-kimchi-stew.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Korean.food-Kimchi jjigae-01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Kimchi_jjigae-01.jpg",
-  "license": "CC BY 2.0",
-  "author": "by foolishmoon2",
-  "desc": "Kimchi jjigae"
- },
- "beef-steak": {
-  "file": "images/dishes/beef-steak.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Beef Steak on Sizzling Plate.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Beef_Steak_on_Sizzling_Plate.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Ceeseven",
-  "desc": "Beef Steak on Sizzling Plate"
- },
- "beef-bean-sprout-stirfry": {
-  "file": "images/dishes/beef-bean-sprout-stirfry.jpg",
-  "source": "Wikimedia Commons",
-  "title": "DFC 0810 Crispy pan-fried oyster omelette topped with fresh bean sprouts and chopped scallions served sizzling on a hot cast-iron plate.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:DFC_0810_Crispy_pan-fried_oyster_omelette_topped_with_fresh_bean_sprouts_and_chopped_scallions_served_sizzling_on_a_hot_cast-iron_plate.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "PattayaPatrol",
-  "desc": "This photo shows a sizzling hot plate dish, likely served at an Asian restaurant. The plate contains what appears to be a stir-fried or pan-seared meat dish (possibly chicken or pork) with a crispy, browned exterior. On "
- },
- "pork-suyuk": {
-  "file": "images/dishes/pork-suyuk.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Korean cuisine-Suyuk-01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Suyuk-01.jpg",
-  "license": "CC BY 2.0",
-  "author": "egg (Hong, Yun Seon)",
-  "desc": "Suyuk, Korean cuisine"
- },
- "salmon-avocado-salad": {
-  "file": "images/dishes/salmon-avocado-salad.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Tasmanian salmon on a pea and corn fritter.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Tasmanian_salmon_on_a_pea_and_corn_fritter.jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Alpha",
-  "desc": "Smoked Tasmanian Salmon with a pea, feta &amp; corn fritter, avocado, rocket &amp; a dill sour cream. Tasmanian salmon $15.50 Luscious smoked salmon paired with fresh sour cream, all bulked up by a nice heavy pea, feta a"
- },
- "salmon-airfryer": {
-  "file": "images/dishes/salmon-airfryer.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Grilled salmon, potato, and salad - Auckland, New Zealand.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Grilled_salmon,_potato,_and_salad_-_Auckland,_New_Zealand.jpg",
-  "license": "CC0",
-  "author": "Daderot",
-  "desc": "Grilled salmon, potato, and salad - Auckland, New Zealand."
- },
- "cod-clear-soup": {
-  "file": "images/dishes/cod-clear-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "대구탕-확대.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%EB%8C%80%EA%B5%AC%ED%83%95-%ED%99%95%EB%8C%80.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Jocelyndurrey",
-  "desc": "대구탕 상차림"
- },
- "cod-steam": {
-  "file": "images/dishes/cod-steam.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Sauteed Rock Cod Fillets (4048775273).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Sauteed_Rock_Cod_Fillets_(4048775273).jpg",
-  "license": "CC BY 2.0",
-  "author": "Geoff Peters from Vancouver, BC, Canada",
-  "desc": "Tsui Hang Village 1193 Granville Street, Vancouver, BC, Canada, phone: 604-683-6868 Open every day from 5pm to 3am!! As featured on &lt;a href=\" http://www.dineouthere.com \" rel=\"nofollow\"&gt;www.dine"
- },
- "tuna-salad": {
-  "file": "images/dishes/tuna-salad.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Tuna salad Tonnikalasalaatti H8875 C.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Tuna_salad_Tonnikalasalaatti_H8875_C.jpg",
-  "license": "CC BY-SA 3.0",
-  "author": "Anneli Salo",
-  "desc": "Tuna salad"
- },
- "salmon-poke": {
-  "file": "images/dishes/salmon-poke.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Salmon Poke Bowl (S) with Spicy mayo sauce - Kitokito.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Salmon_Poke_Bowl_(S)_with_Spicy_mayo_sauce_-_Kitokito.jpg",
-  "license": "CC0",
-  "author": "Andy Li",
-  "desc": "Salmon Poke Bowl (S) with Spicy mayo sauce - Kitokito"
- },
- "spinach-omelette": {
-  "file": "images/dishes/spinach-omelette.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Spinach omelette (3278835124).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Spinach_omelette_(3278835124).jpg",
-  "license": "CC BY 2.0",
-  "author": "David Pursehouse from Kawasaki, Japan",
-  "desc": "Spinach omelette"
- },
- "egg-steam": {
-  "file": "images/dishes/egg-steam.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Korean.cuisine-Gyeran.jjim-01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Gyeran.jjim-01.jpg",
-  "license": "CC BY 2.0",
-  "author": "by LWY",
-  "desc": "Korean cuisine"
- },
- "egg-avocado-toast": {
-  "source": "Wikimedia Commons",
-  "title": "Avocado and Egg Toast (Unsplash).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Avocado_and_Egg_Toast_(Unsplash).jpg",
-  "license": "CC0",
-  "author": "Joseph Gonzalez miracletwentyone",
-  "desc": "Joseph Gonzalez 2016-12-18",
-  "file": "images/dishes/egg-avocado-toast.jpg"
- },
- "egg-salad": {
-  "source": "Wikimedia Commons",
-  "title": "Egg salad 01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Egg_salad_01.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Mushki Brichta",
-  "desc": "Egg salad",
-  "file": "images/dishes/egg-salad.jpg"
- },
- "egg-vegetable-scramble": {
-  "file": "images/dishes/egg-vegetable-scramble.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Scrambled eggs with cucumbers.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Scrambled_eggs_with_cucumbers.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Zhou Yuji1028",
-  "desc": "Traditional Chinese dish scrambled eggs with cucumber"
- },
- "egg-cabbage-soup": {
-  "source": "Wikimedia Commons",
-  "title": "Napa Cabbage & Tofu soup (白菜豆腐湯).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Napa_Cabbage_%26_Tofu_soup_(%E7%99%BD%E8%8F%9C%E8%B1%86%E8%85%90%E6%B9%AF).jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "NeoBatfreak",
-  "desc": "Napa Cabbage &amp; Tofu soup. Recipe is from (2018) Chinese Soul Food: A Friendly Guide for Homemade Dumplings, Stir-Fries, Soups, and More , Seattle, WA: Sasquatch Books ISBN : 9781632171238 .",
-  "file": "images/dishes/egg-cabbage-soup.jpg"
- },
- "tofu-braised": {
-  "file": "images/dishes/tofu-braised.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Dubu-mu-jorim.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Dubu-mu-jorim.jpg",
-  "license": "CC BY 2.0",
-  "author": "lazy fri13th",
-  "desc": "Dubu-mu-jorim (braised tofu and radishes)"
- },
- "tofu-soybean-soup": {
-  "file": "images/dishes/tofu-soybean-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Ugeoji-doenjang-guk.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Ugeoji-doenjang-guk.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Scudsvlad",
-  "desc": "Ugeoji-doenjang-guk (soybean paste soup with outer leaves of napa cabbage)"
- },
- "tofu-steak": {
-  "source": "Pexels",
-  "title": "Grilled Tofu Dish with Scallions in Kyoto",
-  "page": "https://www.pexels.com/photo/grilled-tofu-dish-with-scallions-in-kyoto-35132137/",
-  "license": "Pexels License (free for commercial use, attribution not required)",
-  "author": "Leongsan Tung",
-  "desc": "Delicious grilled tofu topped with fresh scallions on a ceramic plate in a Kyoto restaurant.",
-  "file": "images/dishes/tofu-steak.jpg"
- },
- "tofu-salad": {
-  "file": "images/dishes/tofu-salad.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Billyfoodtofu1.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Billyfoodtofu1.jpg",
-  "license": "CC BY-SA 3.0",
-  "author": "Archon6812",
-  "desc": "Taiwanese Cold Tofu Salad"
- },
- "greek-yogurt-bowl": {
-  "file": "images/dishes/greek-yogurt-bowl.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Berry Parfait, Chick-fil‐A, Northern Blvd.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Berry_Parfait,_Chick-fil%E2%80%90A,_Northern_Blvd.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Elyaqim Mosheh Adam אליקים משה אדם",
-  "desc": "Berry Parfait, Chick-fil‐A, Northern Blvd."
- },
- "yogurt-oat-pancake": {
-  "file": "images/dishes/yogurt-oat-pancake.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Vegan Blueberry Stuffed Swedish Pancake (3625625820).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Vegan_Blueberry_Stuffed_Swedish_Pancake_(3625625820).jpg",
-  "license": "CC BY 2.0",
-  "author": "Vegan Feast Catering",
-  "desc": "Vegan Blueberry Stuffed Swedish Pancake"
- },
- "yogurt-smoothie": {
-  "source": "Wikimedia Commons",
-  "title": "Umbrella with smoothie (279980521).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Umbrella_with_smoothie_(279980521).jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Danny Nicholson from Southend on Sea, England",
-  "desc": "Some photos taken to accompany a student assignment I had been writing about creating a website for a smoothie / wrap cafe. The smoothie is from Innocent, strawberry and banana iirc.",
-  "file": "images/dishes/yogurt-smoothie.jpg"
- },
- "yogurt-chicken-salad": {
-  "file": "images/dishes/yogurt-chicken-salad.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Chicken salad on striped tablecloth.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Chicken_salad_on_striped_tablecloth.jpg",
-  "license": "CC0",
-  "author": "Kotivalo",
-  "desc": "Mixed salad with chicken slices on a black plate on striped grey tablecloth."
- },
- "yogurt-cucumber-salad": {
-  "file": "images/dishes/yogurt-cucumber-salad.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Tzatziki meze or appetizer, also used as a sauce.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Tzatziki_meze_or_appetizer,_also_used_as_a_sauce.jpg",
-  "license": "CC BY-SA 3.0",
-  "author": "Nikodem Nijaki",
-  "desc": "Tzatziki, tzadziki, or tsatsiki - Greek meze or appetizer, also used as a sauce"
- },
- "mushroom-rice-bowl": {
-  "file": "images/dishes/mushroom-rice-bowl.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Kale & Mushroom Rice (8417170886).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Kale_%26_Mushroom_Rice_(8417170886).jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Cajsa Lilliehook from Portland",
-  "desc": "singleservingrecipes.wordpress.com/2013/01/26/mushroom-ka..."
- },
- "mushroom-grill": {
-  "file": "images/dishes/mushroom-grill.jpg",
-  "source": "Pexels",
-  "title": "Roasted Champignons with Rosemary",
-  "page": "https://www.pexels.com/photo/roasted-champignons-with-rosemary-12077980/",
-  "license": "Pexels License (free for commercial use, attribution not required)",
-  "author": "Alex Bayev",
-  "desc": "Savory roasted mushrooms with rosemary in a dark bowl."
- },
- "tomato-vegetable-soup": {
-  "file": "images/dishes/tomato-vegetable-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Tomato Florentine Soup.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Tomato_Florentine_Soup.jpg",
-  "license": "CC BY 2.0",
-  "author": "Thriving Vegetarian",
-  "desc": "Tomato Florentine Soup recipe available at thrivingvegetarian.com/blog/cooking/tomato-florentine-soup/"
- },
- "mushroom-hotpot": {
-  "file": "images/dishes/mushroom-hotpot.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Duck meat and mushrooms in a hot pot (5259576145).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Duck_meat_and_mushrooms_in_a_hot_pot_(5259576145).jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "pelican from Tokyo, Japan",
-  "desc": "Duck meat and mushrooms in a hot pot"
- },
- "cabbage-salad": {
-  "file": "images/dishes/cabbage-salad.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Apples, Cabbage and Radish Salad (8493359771).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Apples,_Cabbage_and_Radish_Salad_(8493359771).jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Cajsa Lilliehook from Portland",
-  "desc": "singleservingrecipes.wordpress.com/2013/02/21/red-cabbage..."
- },
- "chicken-curry": {
-  "file": "images/dishes/chicken-curry.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Friday dinner - Curry chicken with bell peppers and rice - 01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Friday_dinner_-_Curry_chicken_with_bell_peppers_and_rice_-_01.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Infrogmation of New Orleans",
-  "desc": "Plate of curry chicken with bell peppers and rice"
- },
- "chicken-tteokgalbi": {
-  "file": "images/dishes/chicken-tteokgalbi.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Korean meat dish ddeokgalbi 02.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Korean_meat_dish_ddeokgalbi_02.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Mar del Este",
-  "desc": "Ddeokgalbi, a type of grilled dish in Korea. (Mokpo, South Korea)"
- },
- "chicken-fried-rice": {
-  "file": "images/dishes/chicken-fried-rice.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Fried rice with chicken (17234644521).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Fried_rice_with_chicken_(17234644521).jpg",
-  "license": "CC BY 2.0",
-  "author": "Vee Satayamas from Bangkok, Thailand",
-  "desc": "Fried rice with chicken"
- },
- "chicken-radish-soup": {
-  "file": "images/dishes/chicken-radish-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Waguan.zhu luobo tang.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Waguan.zhu_luobo_tang.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Popolon",
-  "desc": "Bowl of soup of pork meat and daikon cooked in a waguan ( 瓦罐 ), in a Nanchang cuisine restaurant at Paris 11th district"
- },
- "chicken-mushroom-soup": {
-  "file": "images/dishes/chicken-mushroom-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Creamy mushroom soup and malt bread at restaurant Frans & Amélie.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Creamy_mushroom_soup_and_malt_bread_at_restaurant_Frans_%26_Am%C3%A9lie.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "JIP",
-  "desc": "A bowl of creamy mushroom soup along with a slice of malt bread served at restaurant Frans &amp; Amélie in central Helsinki, Finland."
- },
- "chicken-cucumber-naengchae": {
-  "file": "images/dishes/chicken-cucumber-naengchae.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Green Chicken with Rice and cucumber salad.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Green_Chicken_with_Rice_and_cucumber_salad.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Nilofar Kalam",
-  "desc": "This is a very unique chicken dish with fresh herbs like coriander leaves and mint . And other ingredients like ginger- garlic, onion and tomato. It is very rich and tasty dish usually get serve with "
- },
- "chicken-skewer": {
-  "file": "images/dishes/chicken-skewer.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Chicken tandoori and bell pepper on skewers.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Chicken_tandoori_and_bell_pepper_on_skewers.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Netha Hussain",
-  "desc": "Indian dish chicken tandoori and bell pepper on skewers after grilling in oven."
- },
- "chicken-tofu-patty": {
-  "file": "images/dishes/chicken-tofu-patty.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Tofu Hamburg steak 20141107.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Tofu_Hamburg_steak_20141107.jpg",
-  "license": "Public domain",
-  "author": "Tobosha",
-  "desc": "Tofu - Hamburg steak ( 豆腐ハンバーグ )"
- },
- "chicken-cabbage-ssam": {
-  "file": "images/dishes/chicken-cabbage-ssam.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Hapcheongun County 45.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Hapcheongun_County_45.jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "KOREA.NET",
-  "desc": "A slice of grilled beef is wrapped in lettuce."
- },
- "chicken-tomato-salad": {
-  "file": "images/dishes/chicken-tomato-salad.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Spanish Tomato Salad 3.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Spanish_Tomato_Salad_3.jpg",
-  "license": "Public domain",
-  "author": "U.S. Department of Agriculture",
-  "desc": "Spanish Tomato Salad Yields 4 servings Prep Time: 5 minutes | Cook Time: 0 minutes | Total Time: 5 minutes 2 tomatoes 2 cloves of garlic 1 tbsp parsley 3 tbsp olive oil salt and pepper, to taste 1. Wa"
- },
- "beef-mushroom-bulgogi": {
-  "file": "images/dishes/beef-mushroom-bulgogi.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Bulgogi 8.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bulgogi_8.jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "stu_spivack",
-  "desc": "Bulgogi (marinated beef slices)"
- },
- "pork-soybean-stew": {
-  "file": "images/dishes/pork-soybean-stew.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Doenjang-jjigae.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Doenjang-jjigae.jpg",
-  "license": "CC0",
-  "author": "jyleen21",
-  "desc": "Doenjang-jjigae (soybean paste stew)"
- },
- "pork-pumpkin-braise": {
-  "file": "images/dishes/pork-pumpkin-braise.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Roasted Loin of Pork (2287948470).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Roasted_Loin_of_Pork_(2287948470).jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Alpha from Melbourne, Australia",
-  "desc": "Loin of Pork baked with roasted parsnips, onions and pears with an apple cider sauce, served with a vegetable medley Wedding food photos: - Wedding Cake - Menu - Pumpkin Soup - Cream of Mushroom Soup "
- },
- "beef-radish-soup": {
-  "file": "images/dishes/beef-radish-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Soto Bandung.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Soto_Bandung.jpg",
-  "license": "CC BY-SA 3.0",
-  "author": "Gunawan Kartapranata",
-  "desc": "Soto Bandung, a type of soto from Bandung city, West Java, Indonesia. It consist of clear beef broth soup with beef slices, daikon, and fried soy beans."
- },
- "pork-eggplant-stirfry": {
-  "file": "images/dishes/pork-eggplant-stirfry.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Spicy stir-fry of eggplant and bell pepper (3496274009).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Spicy_stir-fry_of_eggplant_and_bell_pepper_(3496274009).jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "pelican from Tokyo, Japan",
-  "desc": "Spicy stir-fry of eggplant and bell pepper"
- },
- "beef-paprika-stirfry": {
-  "file": "images/dishes/beef-paprika-stirfry.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Beef and Pea Pod Stir Fry (4423896316).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Beef_and_Pea_Pod_Stir_Fry_(4423896316).jpg",
-  "license": "CC BY 2.0",
-  "author": "jeffreyw",
-  "desc": "with bell peppers, green onions, and Shiitake mushrooms in a sauce of chicken stock and Chinese cooking wine"
- },
- "pork-mushroom-airfryer": {
-  "file": "images/dishes/pork-mushroom-airfryer.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Samgyeopsal-gui.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Samgyeopsal-gui.jpg",
-  "license": "CC0",
-  "author": "jinsoo jang",
-  "desc": "Samgyeopsal-gui (grilled pork belly)"
- },
- "beef-lettuce-muchim": {
-  "file": "images/dishes/beef-lettuce-muchim.jpg",
-  "source": "Wikimedia Commons",
-  "title": "KOCIS BOSSAM, napa wraps with pork (4618280268).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:KOCIS_BOSSAM,_napa_wraps_with_pork_(4618280268).jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Korea.net / Korean Culture and Information Service",
-  "desc": "Bossam is thin slices of boiled pork, served (wrapped) with leaf vegetable such as kimchi, lettuce or sesame leaf. It is often accompanied by a condiment known as ssamjang and usually topped with raw "
- },
- "mackerel-grill": {
-  "file": "images/dishes/mackerel-grill.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Uskumru (grilled).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Uskumru_(grilled).jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "E4024",
-  "desc": "Grilled \"uskumru\" (mackerel) at a restaurant in Ankara."
- },
- "tuna-bibimbap": {
-  "file": "images/dishes/tuna-bibimbap.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Bibimbap 7.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bibimbap_7.jpg",
-  "license": "CC BY 2.0",
-  "author": "Chloe Lim",
-  "desc": "Bibimbap (mixed rice)"
- },
- "salmon-steak": {
-  "file": "images/dishes/salmon-steak.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Salmon Steak garlic-roasted shrimps, lobster Duus Keflarvik.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Salmon_Steak_garlic-roasted_shrimps,_lobster_Duus_Keflarvik.jpg",
-  "license": "CC BY 3.0",
-  "author": "Benreis",
-  "desc": "Ofengebackenes Lachssteak mit in Knoblauch gerösteten Garnelen und Hummer, serviert mit gemischtem Gemüse, Kartoffelpüree und Sauce. Fotografiert im Café Duus in Keflavík."
- },
- "cod-miso-soup": {
-  "file": "images/dishes/cod-miso-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Daegu-iri-tang.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Daegu-iri-tang.jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "bryan...",
-  "desc": "Daegu-iri-tang (cod milt soup)"
- },
- "shrimp-airfryer": {
-  "file": "images/dishes/shrimp-airfryer.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Grilled Shrimp Skewers.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Grilled_Shrimp_Skewers.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Eximiousincorp",
-  "desc": "Get that fresh ocean taste without all the hassle. These grilled shrimp skewers are the perfect healthy meal. It's marinated in garlic, lemon, and herbs so they're flavorful."
- },
- "tuna-cabbage-wrap": {
-  "file": "images/dishes/tuna-cabbage-wrap.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Shanghai lettuce wraps from Auburn Alehouse.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Shanghai_lettuce_wraps_from_Auburn_Alehouse.JPG",
-  "license": "CC BY-SA 3.0",
-  "author": "Ixfd64",
-  "desc": "These are Shanghai-style lettuce wraps from Auburn Alehouse in Auburn, California . This picture was originally posted at my Flickr account: https://www.flickr.com/photos/ixfd64/14120299383"
- },
- "cod-tomato-braise": {
-  "file": "images/dishes/cod-tomato-braise.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Grilled fish, tomato sauce and chili.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Grilled_fish,_tomato_sauce_and_chili.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Ourmaninafrica",
-  "desc": "This is an image of food from"
- },
- "shrimp-tofu-soup": {
-  "file": "images/dishes/shrimp-tofu-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "DZ3 0598 Fresh clams and greens simmering in a clear flavorful Thai seafood soup ready to be enjoyed.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:DZ3_0598_Fresh_clams_and_greens_simmering_in_a_clear_flavorful_Thai_seafood_soup_ready_to_be_enjoyed.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "PattayaPatrol",
-  "desc": "This close-up food photograph captures a spoonful of hot pot or soup being lifted from a metal bowl, showcasing a vibrant mix of ingredients. The spoon holds tender white pieces of what appears to be "
- },
- "egg-roll": {
-  "file": "images/dishes/egg-roll.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Gyeran-mari 4.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Gyeran-mari_4.jpg",
-  "license": "CC BY 4.0",
-  "author": "Asadal",
-  "desc": "Gyeran-mari with threaded red pepper"
- },
- "egg-tomato-stirfry": {
-  "file": "images/dishes/egg-tomato-stirfry.jpg",
-  "source": "Wikimedia Commons",
-  "title": "番茄炒蛋2.PNG",
-  "page": "https://commons.wikimedia.org/wiki/File:%E7%95%AA%E8%8C%84%E7%82%92%E8%9B%8B2.PNG",
-  "license": "CC BY-SA 4.0",
-  "author": "三島堂",
-  "desc": "番茄炒蛋画像"
- },
- "egg-shrimp-steam": {
-  "file": "images/dishes/egg-shrimp-steam.jpg",
-  "source": "Wikimedia Commons",
-  "title": "鸡蛋羹配野生菌-云南昆明.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%E9%B8%A1%E8%9B%8B%E7%BE%B9%E9%85%8D%E9%87%8E%E7%94%9F%E8%8F%8C-%E4%BA%91%E5%8D%97%E6%98%86%E6%98%8E.jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "tak.wing",
-  "desc": "​鸡蛋羹配野生菌-云南昆明"
- },
- "egg-spinach-soup": {
-  "file": "images/dishes/egg-spinach-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Spenatsoppa.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Spenatsoppa.jpg",
-  "license": "CC BY 2.0",
-  "author": "Axel Pettersson",
-  "desc": "Swedish spinach soup with egg halves."
- },
- "egg-cucumber-salad": {
-  "file": "images/dishes/egg-cucumber-salad.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Boiled Egg and Veggie Ribbon Salad.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Boiled_Egg_and_Veggie_Ribbon_Salad.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Sannidhishetty",
-  "desc": "A popular healthy meal across modern Indian cafes, fitness communities, and home kitchens, this colorful bowl brings together fresh crunch and bold flavor. Thinly shaved ribbons of fresh carrot and cu"
- },
- "egg-soft-tofu-steam": {
-  "file": "images/dishes/egg-soft-tofu-steam.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Korean.Banchan-Gyeran.jjim-01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Korean.Banchan-Gyeran.jjim-01.jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "stuart_spivack (a flickr user)",
-  "desc": "계란찜, Gyeran jjim, steamed egg broth to make into pudding status."
- },
- "egg-mushroom-omelette": {
-  "file": "images/dishes/egg-mushroom-omelette.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Sausage, Mushroom & Chard Omelette (9108798823).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Sausage,_Mushroom_%26_Chard_Omelette_(9108798823).jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Cajsa Lilliehook from Portland",
-  "desc": "singleservingrecipes.wordpress.com/2013/06/22/sausage-mus..."
- },
- "egg-tuna-scramble": {
-  "file": "images/dishes/egg-tuna-scramble.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Scrambled-Eggs-And-Tuna-On-Toast-2007.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Scrambled-Eggs-And-Tuna-On-Toast-2007.jpg",
-  "license": "CC BY-SA 3.0",
-  "author": "Kham Tran - www.khamtran.com",
-  "desc": "Scrambled eggs and tuna on toast."
- },
- "sundubu-egg-soup": {
-  "file": "images/dishes/sundubu-egg-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Korean.cuisine-Sundubu jjigae-01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Sundubu_jjigae-01.jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "by avlxyz",
-  "desc": "en:Sundubu jjigae , a Korean stew made with uncurd tofu, mushroom and vegetables."
- },
- "tofu-yubu-riceball": {
-  "file": "images/dishes/tofu-yubu-riceball.jpg",
-  "source": "Wikimedia Commons",
-  "title": "油揚げ.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%E6%B2%B9%E6%8F%9A%E3%81%92.jpg",
-  "license": "CC0",
-  "author": "Northwalker",
-  "desc": "Abura a-ge, fried tofu"
- },
- "tofu-bean-sprout-soup": {
-  "file": "images/dishes/tofu-bean-sprout-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Korean bean sprout soup-Kongnamulguk-01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Korean_bean_sprout_soup-Kongnamulguk-01.jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "by HapaK at Flickr",
-  "desc": "Kongnamulguk , Korean bean sprout soup."
- },
- "chickpea-curry": {
-  "file": "images/dishes/chickpea-curry.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Chickpea curry on rotini, with corn, hot mixed Indian pickles, peanuts, curry powder, and black pepper - Massachusetts.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Chickpea_curry_on_rotini,_with_corn,_hot_mixed_Indian_pickles,_peanuts,_curry_powder,_and_black_pepper_-_Massachusetts.jpg",
-  "license": "CC0",
-  "author": "Daderot",
-  "desc": "Chickpea curry on rotini, with corn, hot mixed Indian pickles, peanuts, curry powder, and black pepper - Massachusetts, USA."
- },
- "tofu-cabbage-wrap": {
-  "file": "images/dishes/tofu-cabbage-wrap.jpg",
-  "source": "Wikimedia Commons",
-  "title": "豆腐ステーキ (10725311003).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%E8%B1%86%E8%85%90%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD_(10725311003).jpg",
-  "license": "CC BY 2.0",
-  "author": "Masahiko Satoh",
-  "desc": "豆腐ステーキ"
- },
- "tofu-tomato-stew": {
-  "file": "images/dishes/tofu-tomato-stew.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Shakshuka1.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Shakshuka1.jpg",
-  "license": "CC BY 2.0",
-  "author": "Joe Mahoney",
-  "desc": "Shakshuka is one of our favourite brunch recipes. It's basically eggs poached in a chili, paprika and tomato sauce, sprinkled with feta and fresh parsley. Shakshuka is such a versatile dish. Like a Bl"
- },
- "edamame-cucumber-salad": {
-  "file": "images/dishes/edamame-cucumber-salad.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Salmon & Tuna Poke Bowl (M) with Spicy Mayo sauce - Kitokito 2025-04-25.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Salmon_%26_Tuna_Poke_Bowl_(M)_with_Spicy_Mayo_sauce_-_Kitokito_2025-04-25.jpg",
-  "license": "CC0",
-  "author": "Andy Li",
-  "desc": "Description of \"Poke Bowls\" on the menu: \"served with your selection plus avocado, cucumber, pickled radish, edamame, inari beancurd and seaweed salad over sushi rice.\""
- },
- "tofu-seaweed-soup": {
-  "file": "images/dishes/tofu-seaweed-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Korean soup-Miyeokguk-01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Miyeokguk-01.jpg",
-  "license": "CC BY 2.0",
-  "author": "karendotcom127",
-  "desc": "seaweed w/ sea urchin soup."
- },
- "yogurt-granola": {
-  "file": "images/dishes/yogurt-granola.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Yogurt, fruit, granola bowl (34999358091).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Yogurt,_fruit,_granola_bowl_(34999358091).jpg",
-  "license": "CC BY 2.0",
-  "author": "T.Tseng",
-  "desc": "Tulum Art Club, Tulum, Quintana Roo, Mexico."
- },
- "yogurt-chicken-curry": {
-  "file": "images/dishes/yogurt-chicken-curry.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Thai Chicken Curry Laksa - Chilli Cafe AUD10.90 (4159582624).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Thai_Chicken_Curry_Laksa_-_Chilli_Cafe_AUD10.90_(4159582624).jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Alpha from Melbourne, Australia",
-  "desc": "asked the lady if the Thai Curry Laksa was the same as a Chiangmai Khao Soi and she was honest enough to say that it was similar, but the noodles were different. Fair enough. The noodles for a proper "
- },
- "yogurt-potato-salad": {
-  "file": "images/dishes/yogurt-potato-salad.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Wlale meat steak at Norway.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Wlale_meat_steak_at_Norway.jpg",
-  "license": "CC BY 2.0",
-  "author": "Bernt Rostad",
-  "desc": "Norway whale steaks served with potato salad and fried onion and mushroom. Recipe (2 persons) 1 onion 3-4 mushroom 500 g whale meat soy sauce balsamic vinegar pepper Cut the meat up in serving size of"
- },
- "yogurt-pumpkin-soup": {
-  "file": "images/dishes/yogurt-pumpkin-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Pumpkin Cream Soup.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Pumpkin_Cream_Soup.jpg",
-  "license": "CC BY-SA 3.0",
-  "author": "SoHome Jacaranda Lilau , So Home Recreation Club (蘇戶康樂會) / PropLuxurians Health Society (楹豐元氣學會)",
-  "desc": "A bowl of pumpkin cream soup"
- },
- "yogurt-chicken-wrap": {
-  "file": "images/dishes/yogurt-chicken-wrap.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Chicken roll with vegetables & goat cheese (5742199145).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Chicken_roll_with_vegetables_%26_goat_cheese_(5742199145).jpg",
-  "license": "CC BY 2.0",
-  "author": "Luca Nebuloni from Milan, Italy",
-  "desc": "Chicken roll with vegetables &amp; goat cheese (Recipe in italian: www.mangiaconme.it/2013/03/tortilla-wrap-di-pollo-e-verdu... )"
- },
- "yogurt-broccoli-salad": {
-  "file": "images/dishes/yogurt-broccoli-salad.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Broccoli Salad (4847896907).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Broccoli_Salad_(4847896907).jpg",
-  "license": "CC BY 2.0",
-  "author": "Vegan Feast Catering",
-  "desc": "Broccoli Salad"
- },
- "yogurt-tofu-dip": {
-  "file": "images/dishes/yogurt-tofu-dip.jpg",
-  "source": "Wikimedia Commons",
-  "title": "HUMMUS PLATE.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:HUMMUS_PLATE.JPG",
-  "license": "CC BY-SA 3.0",
-  "author": "Israel.clinic",
-  "desc": "HUMMUS PLATE"
- },
- "mushroom-cream-soup": {
-  "file": "images/dishes/mushroom-cream-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Cream Mushroom soup 2.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Cream_Mushroom_soup_2.jpg",
-  "license": "CC BY-SA 3.0",
-  "author": "Redeemer|Vodesnet",
-  "desc": "cream mushroom soup"
- },
- "broccoli-tofu-muchim": {
-  "file": "images/dishes/broccoli-tofu-muchim.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Jamaican stir fry veg.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Jamaican_stir_fry_veg.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Xaymacan",
-  "desc": "Stir-fry vegetables (carrot, broccoli and okra), in Jamaica."
- },
- "zucchini-tofu-stirfry": {
-  "file": "images/dishes/zucchini-tofu-stirfry.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Asian Central Restaurant, Gawler Mill Complex 20250710-125026.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Asian_Central_Restaurant,_Gawler_Mill_Complex_20250710-125026.jpg",
-  "license": "CC0",
-  "author": "RegionVisitor90",
-  "desc": "Honey Soy Crocodile Stir-Fry served at Asian Central restaurant in Gawler"
- },
- "sweet-pumpkin-salad": {
-  "file": "images/dishes/sweet-pumpkin-salad.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Boiled pumpkin with roasted sweet potato and vegetables.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Boiled_pumpkin_with_roasted_sweet_potato_and_vegetables.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Suleiman213",
-  "desc": "This is an image of food from"
- },
- "cucumber-tofu-muchim": {
-  "file": "images/dishes/cucumber-tofu-muchim.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Cucumbers in sesame oil, Chiang Mai, 2018-07-27.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Cucumbers_in_sesame_oil,_Chiang_Mai,_2018-07-27.jpg",
-  "license": "CC0",
-  "author": "Bitterschoko",
-  "desc": "A Korean-style salad of sliced cucumbers in sesame oil, as sold in Chiang Mai , Thailand."
- },
- "mushroom-salad": {
-  "file": "images/dishes/mushroom-salad.jpg",
-  "source": "Wikimedia Commons",
-  "title": "At New York City 2024 120.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:At_New_York_City_2024_120.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Photograph by Mike Peel ( www.mikepeel.net ).",
-  "desc": "Best Vegetarian Teriyaki Bowl: mushrooms, spinach, peppers, bok choy, brown rice. Redeye Grill, 890 7th Avenue, Manhattan"
- },
- "tomato-cucumber-salad": {
-  "file": "images/dishes/tomato-cucumber-salad.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Cucumber, Tomato and Avocado Salad - 50408999363.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Cucumber,_Tomato_and_Avocado_Salad_-_50408999363.jpg",
-  "license": "CC0",
-  "author": "Alabama Extension",
-  "desc": "ACES | Janet Guynn"
- },
- "yogurt-tomato-soup": {
-  "file": "images/dishes/yogurt-tomato-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Gazpacho con su guarnición - jlastras.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Gazpacho_con_su_guarnici%C3%B3n_-_jlastras.jpg",
-  "license": "CC BY 2.0",
-  "author": "Javier Lastras from España/Spain",
-  "desc": "Tazón de gazpacho, con su guarnición."
- },
- "cabbage-coleslaw": {
-  "file": "images/dishes/cabbage-coleslaw.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Bowl'o'Coleslaw modified.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bowl%27o%27Coleslaw_modified.jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Wikimedia Commons contributor",
-  "desc": ""
- },
- "magic-soup": {
-  "file": "images/dishes/magic-soup.jpg",
-  "source": "Wikimedia Commons",
-  "title": "La soupe aux choux (02022 0015).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:02022_0015_La_soupe_aux_choux.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Silar",
-  "desc": "양배추·당근·감자·토마토·월계수잎이 들어간 주황빛 채소 스프(원제 Cabbage Soup). 마녀스프 구성과 가장 가까운 실사 사진."
- },
- "konjac-pasta": {
-  "file": "images/dishes/konjac-pasta.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Shirataki noodle dish.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Shirataki_noodle_dish.jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Craig Dugas",
-  "desc": "채소와 함께 볶아낸 실곤약면 근접 컷. 원본 https://www.flickr.com/photos/crd/2394403625/"
- },
- "cucumber-gimbap": {
-  "file": "images/dishes/cucumber-gimbap.jpg",
-  "source": "Wikimedia Commons",
-  "title": "Gimbap (pixabay).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Gimbap_(pixabay).jpg",
-  "license": "CC0",
-  "author": "changupn (Pixabay)",
-  "desc": "흰 접시에 담긴 김밥 단면. 오이 김밥 전용 실사가 없어 김밥 대표컷으로 사용."
- },
- "cauliflower-kimchi-fried-rice": {
-  "file": "images/dishes/cauliflower-kimchi-fried-rice.jpg",
-  "source": "Pexels",
-  "title": "Close-up of a Bowl of Kimchi Fried Rice with an Egg",
-  "page": "https://www.pexels.com/photo/close-up-of-a-bowl-of-kimchi-fried-rice-with-an-egg-24738523/",
-  "license": "Pexels License",
-  "author": "Nadin Sh",
-  "desc": "김치볶음밥에 달걀 프라이를 올린 한 그릇. 콜리플라워 라이스 버전의 전용 실사가 없어 같은 메뉴인 김치볶음밥 실사로 사용."
- },
- "lentil-soup": {
-  "file": "images/dishes/lentil-soup.jpg",
-  "source": "Pexels",
-  "title": "Cooked Food on Ceramic Bowl",
-  "page": "https://www.pexels.com/photo/cooked-food-on-ceramic-bowl-6120503/",
-  "license": "Pexels License",
-  "author": "Alesia Kozik",
-  "desc": "렌틸콩과 채소를 졸인 두툼한 수프 한 그릇."
- },
- "ricotta-salad": {
-  "file": "images/dishes/ricotta-salad.jpg",
-  "source": "Pexels",
-  "title": "Salad with Burrata Served in a Restaurant",
-  "page": "https://www.pexels.com/photo/salad-with-burrata-served-in-a-restaurant-24706519/",
-  "license": "Pexels License",
-  "author": "Gonzalo Mendiola",
-  "desc": "루콜라·방울토마토와 흰 생치즈를 담은 샐러드 접시. 리코타 전용 실사가 없어 가장 근접한 부라타 샐러드 컷을 사용."
- },
- "cabbage-steak": {
-  "file": "images/dishes/cabbage-steak.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Charred Hispi Cabbage - Bill's, Lewes 2026-07-03.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Charred_Hispi_Cabbage_-_Bill%27s,_Lewes_2026-07-03.jpg",
-  "license": "CC0",
-  "author": "Andy Li",
-  "desc": "3cm 두께로 썰어 한 면을 진하게 태운 통양배추 스테이크(Hispi 캐비지). 레스토랑에서 촬영해 배경에 다른 접시가 일부 보인다.",
-  "credit": "사진: Andy Li, CC0, Wikimedia Commons"
- },
- "sweet-potato-chicken-salad": {
-  "file": "images/dishes/sweet-potato-chicken-salad.jpg",
-  "source": "Flickr",
-  "title": "Sweet Potato & Chicken Salad-2",
-  "page": "https://www.flickr.com/photos/58367355@N00/15462384540",
-  "license": "CC BY 2.0",
-  "author": "jules:stonesoup",
-  "desc": "구운 고구마 큐브·닭가슴살·루콜라·방울토마토 샐러드. 사진에는 페타 치즈가 올라가 있다(레시피에는 선택 재료).",
-  "credit": "출처: jules:stonesoup / Flickr / CC BY 2.0"
- },
- "perilla-mushroom-rice-bowl": {
-  "file": "images/dishes/perilla-mushroom-rice-bowl.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Pyogo-beoseot-bap.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Pyogo-beoseot-bap.jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Sungmin Yun",
-  "desc": "표고버섯을 넣고 지은 한국식 버섯밥과 간장 양념장. 사진은 솥밥 형태이고 들깨 소스는 드러나지 않는다.",
-  "credit": "사진: Sungmin Yun, CC BY-SA 2.0, Wikimedia Commons"
- },
- "kongbiji-jjigae": {
-  "file": "images/dishes/kongbiji-jjigae.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Biji-jjigae 1.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Biji-jjigae_1.jpg",
-  "license": "CC BY 4.0",
-  "author": "차차PD",
-  "desc": "뚝배기에 담긴 콩비지찌개를 숟가락으로 떠 올린 컷. 배경에 멸치볶음 접시와 다른 뚝배기가 일부 보인다.",
-  "credit": "사진: 차차PD, CC BY 4.0, Wikimedia Commons"
- },
- "beef-shabu-shabu": {
-  "file": "images/dishes/beef-shabu-shabu.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:A portion of Korean Shabu-Shabu.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:A_portion_of_Korean_Shabu-Shabu.jpg",
-  "license": "CC BY-SA 3.0",
-  "author": "Teacher83",
-  "desc": "얇게 썬 고기 한 접시와 배추·깻잎·팽이·표고버섯·단호박을 담은 샤브샤브 재료. 배경은 식당 조리대다.",
-  "credit": "사진: Teacher83, CC BY-SA 3.0, Wikimedia Commons"
- },
- "bugeo-guk": {
-  "file": "images/dishes/bugeo-guk.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Bugeo-guk 2.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bugeo-guk_2.jpg",
-  "license": "CC BY-SA 2.0 KR",
-  "author": "국립국어원",
-  "desc": "뽀얀 국물의 북엇국 한 그릇. 북어 살점과 대파·홍고추가 보이고 두부·달걀은 드러나지 않는다.",
-  "credit": "사진: 국립국어원, CC BY-SA 2.0 KR, Wikimedia Commons"
- },
- "galchi-gui": {
-  "file": "images/dishes/galchi-gui.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Jeju Island 20141128 30 (15733204988).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Jeju_Island_20141128_30_(15733204988).jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Republic of Korea (Korea.net Flickr)",
-  "desc": "흰 긴 접시에 담긴 통갈치 소금구이. 위아래로 제주 한정식 반찬(수육·쌈·무생채·김치)이 함께 놓인 상차림 컷.",
-  "credit": "사진: Republic of Korea, CC BY-SA 2.0, Wikimedia Commons"
- },
- "carrot-rape": {
-  "file": "images/dishes/carrot-rape.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:French grated carrot salad.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:French_grated_carrot_salad.jpg",
-  "license": "CC BY 2.0 KR",
-  "author": "건복맘",
-  "desc": "유리 밀폐용기에 담긴 당근 채 샐러드. 가는 당근 채에 홀그레인 머스터드 씨가 박혀 있고 기름에 윤기가 돈다.",
-  "credit": "사진: 건복맘, CC BY 2.0 KR, Wikimedia Commons"
- },
- "kongnamul-muchim": {
-  "file": "images/dishes/kongnamul-muchim.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Kongnamul-muchim 1.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Kongnamul-muchim_1.jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Charles Haynes",
-  "desc": "흰 그릇에 담긴 하얀 콩나물무침 클로즈업. 통통한 콩나물에 초록 대파가 섞여 있고 참기름 윤기가 보인다.",
-  "credit": "사진: Charles Haynes, CC BY-SA 2.0, Wikimedia Commons"
- },
- "yeongeun-jorim": {
-  "file": "images/dishes/yeongeun-jorim.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Korean cuisine-Yeongeun jorim-01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Yeongeun_jorim-01.jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Richy!",
-  "desc": "스테인리스 그릇에 담긴 연근조림 클로즈업. 간장빛으로 윤기 나게 졸인 연근 슬라이스 위에 밤 한 조각과 붉은 고추실이 얹혀 있다.",
-  "credit": "사진: Richy!, CC BY-SA 2.0, Wikimedia Commons"
- },
- "ojingeo-bokkeum": {
-  "file": "images/dishes/ojingeo-bokkeum.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Korean cuisine-Ojingeo bokkeum-01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Ojingeo_bokkeum-01.jpg",
-  "license": "CC BY-SA 2.0",
-  "author": "Tammy Green (Chicago, USA)",
-  "desc": "흰 그릇에 담긴 오징어볶음 클로즈업. 오징어 몸통·다리에 양파·당근·애호박·부추가 섞여 붉은 양념에 윤기가 돌고 통깨가 뿌려져 있다.",
-  "credit": "사진: Tammy Green, CC BY-SA 2.0, Wikimedia Commons"
- },
- "deulkkae-memil-guksu": {
-  "file": "images/dishes/deulkkae-memil-guksu.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Deulkkae makguksu 20220501 001.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Deulkkae_makguksu_20220501_001.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Mobius6",
-  "desc": "놋그릇에 담긴 들깨 막국수. 메밀면 위에 들깨가루가 수북하게 덮여 있고 아래에 갈색 들깨 소스가 고여 있다.",
-  "credit": "사진: Mobius6, CC BY-SA 4.0, Wikimedia Commons"
- },
- "yukgaejang": {
-  "file": "images/dishes/yukgaejang.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Korean.cuisine-Yukgaejang-01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Yukgaejang-01.jpg",
-  "license": "CC BY 2.0",
-  "author": "LWY",
-  "desc": "뚝배기에 끓는 육개장 클로즈업. 붉은 국물에 고사리·대파·달걀·소고기가 보이고 김이 오른다. 젓가락으로 고사리를 들어 올린 장면.",
-  "credit": "사진: LWY, CC BY 2.0, Wikimedia Commons"
- },
- "mandu-jeongol": {
-  "file": "images/dishes/mandu-jeongol.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Korean.food-Mandu.Jeongol-01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Mandu.Jeongol-01.jpg",
-  "license": "CC BY 2.0",
-  "author": "draq",
-  "desc": "전골냄비에 끓는 만두전골. 만두와 홍합, 팽이버섯, 미나리, 배추가 붉은 국물에 담겨 있고 김이 오른다.",
-  "credit": "사진: draq, CC BY 2.0, Wikimedia Commons"
- },
- "maeuntang": {
-  "file": "images/dishes/maeuntang.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Maeuntang.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Maeuntang.jpg",
-  "license": "CC BY-SA 2.0 KR",
-  "author": "국립국어원",
-  "desc": "흰 배경에서 촬영한 매운탕 한 냄비. 붉은 국물에 생선과 홍합·바지락, 미나리·콩나물, 무가 담겨 있다.",
-  "credit": "사진: 국립국어원, CC BY-SA 2.0 KR, Wikimedia Commons"
- },
- "gilgeori-toast": {
-  "file": "images/dishes/gilgeori-toast.jpg",
-  "source": "Flickr",
-  "title": "Korean sandwich / Gilgeori toast",
-  "page": "https://www.flickr.com/photos/156111741@N07/53623252330",
-  "license": "CC BY-SA 2.0",
-  "author": "Delia Lorente / Foodisea",
-  "desc": "나무 도마 위에 반으로 자른 길거리 토스트. 노릇하게 구운 식빵 사이로 양배추·당근이 섞인 계란과 햄·치즈가 층층이 보이고 옆에 당근과 대파가 놓여 있다.",
-  "credit": "사진: Delia Lorente / Foodisea, CC BY-SA 2.0, Flickr"
- },
- "oatmeal-juk": {
-  "file": "images/dishes/oatmeal-juk.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Balanced Vegan Breakfast.png",
-  "page": "https://commons.wikimedia.org/wiki/File:Balanced_Vegan_Breakfast.png",
-  "license": "CC BY-SA 4.0",
-  "author": "Hogan.jac",
-  "desc": "흰 그릇에 담긴 오트밀 죽. 바나나·사과 슬라이스와 블루베리가 올라 있고 견과 버터가 줄무늬로 뿌려져 있다.",
-  "credit": "사진: Hogan.jac, CC BY-SA 4.0, Wikimedia Commons"
- },
- "ganjang-gyeran-bap": {
-  "file": "images/dishes/ganjang-gyeran-bap.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Gyeran bap.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Gyeran_bap.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Mx Lucy",
-  "desc": "파란 문양 그릇에 담긴 계란밥. 간이 밴 밥 위에 계란프라이가 올라가고 통깨가 뿌려져 있다.",
-  "credit": "사진: Mx Lucy, CC BY-SA 4.0, Wikimedia Commons"
- },
- "chickpea-snack": {
-  "file": "images/dishes/chickpea-snack.jpg",
-  "source": "Pexels",
-  "title": "Roasted Chickpeas with Tea in Sunlit Kitchen",
-  "page": "https://www.pexels.com/photo/34298624/",
-  "license": "Pexels License",
-  "author": "Mustafa Akın",
-  "desc": "나무 바닥 위 흰 접시에 수북이 담긴 에어프라이어 병아리콩. 바삭하게 갈색이 오른 콩이 접시 밖으로 흩어져 있고 옆에 홍차 한 잔이 놓여 있다.",
-  "credit": "사진: Mustafa Akın, Pexels License, Pexels"
- },
- "mushroom-cheese-grill": {
-  "file": "images/dishes/mushroom-cheese-grill.jpg",
-  "source": "Pexels",
-  "title": "Cooked Mushrooms on White Surface",
-  "page": "https://www.pexels.com/photo/5950435/",
-  "license": "Pexels License",
-  "author": "alleksana",
-  "desc": "하얀 대리석 위에 놓인 치즈를 채워 구운 양송이버섯 다섯 개. 녹은 치즈 위에 후추가 뿌려져 있고 파슬리와 통마늘이 곁들여져 있다.",
-  "credit": "사진: alleksana, Pexels License, Pexels"
- },
- "corn-cheese": {
-  "file": "images/dishes/corn-cheese.jpg",
-  "source": "Wikimedia Commons",
-  "title": "File:Korean corn with cheese.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Korean_corn_with_cheese.jpg",
-  "license": "CC0 1.0",
-  "author": "Fumikas Sagisavas",
-  "desc": "나무 받침에 올린 검은 뚝배기에 담긴 콘치즈. 옥수수 위로 마요네즈가 줄무늬로 뿌려지고 검은깨가 올라가 있다.",
-  "credit": "사진: Fumikas Sagisavas, CC0 1.0, Wikimedia Commons"
- }
+  "chicken-broccoli-stirfry": {
+    "file": "images/dishes/chicken-broccoli-stirfry.jpg",
+    "source": "Pexels",
+    "title": "Rice With Broccoli and Meat on White Ceramic Plate",
+    "page": "https://www.pexels.com/photo/rice-with-broccoli-and-meat-on-white-ceramic-plate-7111533/",
+    "license": "Pexels License (free for commercial use, attribution not required)",
+    "author": "Piotr Arnoldes",
+    "desc": "Top view of Asian chicken stir fry with rice and broccoli on a white plate."
+  },
+  "chicken-seaweed-soup": {
+    "file": "images/dishes/chicken-seaweed-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Korean soup-Miyeokguk-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Miyeokguk-01.jpg",
+    "license": "CC BY 2.0",
+    "author": "karendotcom127",
+    "desc": "seaweed w/ sea urchin soup."
+  },
+  "chicken-tomato-stew": {
+    "file": "images/dishes/chicken-tomato-stew.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Chicken cacciatore (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_cacciatore_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "author": "Evan Joshua Swigart (TheCulinaryGeek)",
+    "desc": "Chicken cacciatore made with mushrooms, onions, and tomatoes, garnished with parsley, and served over pasta noodles. Photographed in the Oakmore neighborhood of Oakland, California, USA."
+  },
+  "chicken-steak": {
+    "file": "images/dishes/chicken-steak.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Lunch dish (pumpkin sauce, potatoes and chicken steak).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lunch_dish_(pumpkin_sauce,_potatoes_and_chicken_steak).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Petar Milošević",
+    "desc": "Lunch dish (pumpkin sauce, potatoes, and chicken steak)"
+  },
+  "chicken-airfryer": {
+    "file": "images/dishes/chicken-airfryer.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Chicken breast baked in parchment on fried potato pancake, with mixed vegetables - Massachusetts.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_breast_baked_in_parchment_on_fried_potato_pancake,_with_mixed_vegetables_-_Massachusetts.jpg",
+    "license": "CC0",
+    "author": "Daderot",
+    "desc": "Chicken breast baked in parchment on fried potato pancake, with mixed vegetables - Massachusetts, USA."
+  },
+  "pork-bulgogi": {
+    "file": "images/dishes/pork-bulgogi.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Pork bulgogi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pork_bulgogi.jpg",
+    "license": "CC BY 2.0",
+    "author": "Chloe Lim",
+    "desc": "spicy pork bulgogi and rice"
+  },
+  "beef-seaweed-soup": {
+    "file": "images/dishes/beef-seaweed-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Miyeok-guk.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miyeok-guk.jpg",
+    "license": "CC BY-SA 2.0 kr",
+    "author": "국립국어원",
+    "desc": "Miyeok-guk (seaweed soup)"
+  },
+  "pork-kimchi-stew": {
+    "file": "images/dishes/pork-kimchi-stew.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Korean.food-Kimchi jjigae-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Kimchi_jjigae-01.jpg",
+    "license": "CC BY 2.0",
+    "author": "by foolishmoon2",
+    "desc": "Kimchi jjigae"
+  },
+  "beef-steak": {
+    "file": "images/dishes/beef-steak.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Beef Steak on Sizzling Plate.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beef_Steak_on_Sizzling_Plate.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Ceeseven",
+    "desc": "Beef Steak on Sizzling Plate"
+  },
+  "beef-bean-sprout-stirfry": {
+    "file": "images/dishes/beef-bean-sprout-stirfry.jpg",
+    "source": "Wikimedia Commons",
+    "title": "DFC 0810 Crispy pan-fried oyster omelette topped with fresh bean sprouts and chopped scallions served sizzling on a hot cast-iron plate.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DFC_0810_Crispy_pan-fried_oyster_omelette_topped_with_fresh_bean_sprouts_and_chopped_scallions_served_sizzling_on_a_hot_cast-iron_plate.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "PattayaPatrol",
+    "desc": "This photo shows a sizzling hot plate dish, likely served at an Asian restaurant. The plate contains what appears to be a stir-fried or pan-seared meat dish (possibly chicken or pork) with a crispy, browned exterior. On "
+  },
+  "pork-suyuk": {
+    "file": "images/dishes/pork-suyuk.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Korean cuisine-Suyuk-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Suyuk-01.jpg",
+    "license": "CC BY 2.0",
+    "author": "egg (Hong, Yun Seon)",
+    "desc": "Suyuk, Korean cuisine"
+  },
+  "salmon-avocado-salad": {
+    "file": "images/dishes/salmon-avocado-salad.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Tasmanian salmon on a pea and corn fritter.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tasmanian_salmon_on_a_pea_and_corn_fritter.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Alpha",
+    "desc": "Smoked Tasmanian Salmon with a pea, feta &amp; corn fritter, avocado, rocket &amp; a dill sour cream. Tasmanian salmon $15.50 Luscious smoked salmon paired with fresh sour cream, all bulked up by a nice heavy pea, feta a"
+  },
+  "salmon-airfryer": {
+    "file": "images/dishes/salmon-airfryer.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Grilled salmon, potato, and salad - Auckland, New Zealand.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_salmon,_potato,_and_salad_-_Auckland,_New_Zealand.jpg",
+    "license": "CC0",
+    "author": "Daderot",
+    "desc": "Grilled salmon, potato, and salad - Auckland, New Zealand."
+  },
+  "cod-clear-soup": {
+    "file": "images/dishes/cod-clear-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "대구탕-확대.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%EB%8C%80%EA%B5%AC%ED%83%95-%ED%99%95%EB%8C%80.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Jocelyndurrey",
+    "desc": "대구탕 상차림"
+  },
+  "cod-steam": {
+    "file": "images/dishes/cod-steam.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Sauteed Rock Cod Fillets (4048775273).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sauteed_Rock_Cod_Fillets_(4048775273).jpg",
+    "license": "CC BY 2.0",
+    "author": "Geoff Peters from Vancouver, BC, Canada",
+    "desc": "Tsui Hang Village 1193 Granville Street, Vancouver, BC, Canada, phone: 604-683-6868 Open every day from 5pm to 3am!! As featured on &lt;a href=\" http://www.dineouthere.com \" rel=\"nofollow\"&gt;www.dine"
+  },
+  "tuna-salad": {
+    "file": "images/dishes/tuna-salad.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Tuna salad Tonnikalasalaatti H8875 C.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tuna_salad_Tonnikalasalaatti_H8875_C.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Anneli Salo",
+    "desc": "Tuna salad"
+  },
+  "salmon-poke": {
+    "file": "images/dishes/salmon-poke.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Salmon Poke Bowl (S) with Spicy mayo sauce - Kitokito.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Salmon_Poke_Bowl_(S)_with_Spicy_mayo_sauce_-_Kitokito.jpg",
+    "license": "CC0",
+    "author": "Andy Li",
+    "desc": "Salmon Poke Bowl (S) with Spicy mayo sauce - Kitokito"
+  },
+  "spinach-omelette": {
+    "file": "images/dishes/spinach-omelette.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Spinach omelette (3278835124).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Spinach_omelette_(3278835124).jpg",
+    "license": "CC BY 2.0",
+    "author": "David Pursehouse from Kawasaki, Japan",
+    "desc": "Spinach omelette"
+  },
+  "egg-steam": {
+    "file": "images/dishes/egg-steam.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Korean.cuisine-Gyeran.jjim-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Gyeran.jjim-01.jpg",
+    "license": "CC BY 2.0",
+    "author": "by LWY",
+    "desc": "Korean cuisine"
+  },
+  "egg-avocado-toast": {
+    "source": "Wikimedia Commons",
+    "title": "Avocado and Egg Toast (Unsplash).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Avocado_and_Egg_Toast_(Unsplash).jpg",
+    "license": "CC0",
+    "author": "Joseph Gonzalez miracletwentyone",
+    "desc": "Joseph Gonzalez 2016-12-18",
+    "file": "images/dishes/egg-avocado-toast.jpg"
+  },
+  "egg-salad": {
+    "source": "Wikimedia Commons",
+    "title": "Egg salad 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Egg_salad_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Mushki Brichta",
+    "desc": "Egg salad",
+    "file": "images/dishes/egg-salad.jpg"
+  },
+  "egg-vegetable-scramble": {
+    "file": "images/dishes/egg-vegetable-scramble.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Scrambled eggs with cucumbers.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Scrambled_eggs_with_cucumbers.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Zhou Yuji1028",
+    "desc": "Traditional Chinese dish scrambled eggs with cucumber"
+  },
+  "egg-cabbage-soup": {
+    "source": "Wikimedia Commons",
+    "title": "Napa Cabbage & Tofu soup (白菜豆腐湯).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Napa_Cabbage_%26_Tofu_soup_(%E7%99%BD%E8%8F%9C%E8%B1%86%E8%85%90%E6%B9%AF).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "NeoBatfreak",
+    "desc": "Napa Cabbage &amp; Tofu soup. Recipe is from (2018) Chinese Soul Food: A Friendly Guide for Homemade Dumplings, Stir-Fries, Soups, and More , Seattle, WA: Sasquatch Books ISBN : 9781632171238 .",
+    "file": "images/dishes/egg-cabbage-soup.jpg"
+  },
+  "tofu-braised": {
+    "file": "images/dishes/tofu-braised.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Dubu-mu-jorim.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dubu-mu-jorim.jpg",
+    "license": "CC BY 2.0",
+    "author": "lazy fri13th",
+    "desc": "Dubu-mu-jorim (braised tofu and radishes)"
+  },
+  "tofu-soybean-soup": {
+    "file": "images/dishes/tofu-soybean-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Ugeoji-doenjang-guk.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ugeoji-doenjang-guk.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Scudsvlad",
+    "desc": "Ugeoji-doenjang-guk (soybean paste soup with outer leaves of napa cabbage)"
+  },
+  "tofu-steak": {
+    "source": "Pexels",
+    "title": "Grilled Tofu Dish with Scallions in Kyoto",
+    "page": "https://www.pexels.com/photo/grilled-tofu-dish-with-scallions-in-kyoto-35132137/",
+    "license": "Pexels License (free for commercial use, attribution not required)",
+    "author": "Leongsan Tung",
+    "desc": "Delicious grilled tofu topped with fresh scallions on a ceramic plate in a Kyoto restaurant.",
+    "file": "images/dishes/tofu-steak.jpg"
+  },
+  "tofu-salad": {
+    "file": "images/dishes/tofu-salad.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Billyfoodtofu1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Billyfoodtofu1.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Archon6812",
+    "desc": "Taiwanese Cold Tofu Salad"
+  },
+  "greek-yogurt-bowl": {
+    "file": "images/dishes/greek-yogurt-bowl.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Berry Parfait, Chick-fil‐A, Northern Blvd.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Berry_Parfait,_Chick-fil%E2%80%90A,_Northern_Blvd.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Elyaqim Mosheh Adam אליקים משה אדם",
+    "desc": "Berry Parfait, Chick-fil‐A, Northern Blvd."
+  },
+  "yogurt-oat-pancake": {
+    "file": "images/dishes/yogurt-oat-pancake.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Vegan Blueberry Stuffed Swedish Pancake (3625625820).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegan_Blueberry_Stuffed_Swedish_Pancake_(3625625820).jpg",
+    "license": "CC BY 2.0",
+    "author": "Vegan Feast Catering",
+    "desc": "Vegan Blueberry Stuffed Swedish Pancake"
+  },
+  "yogurt-smoothie": {
+    "source": "Wikimedia Commons",
+    "title": "Umbrella with smoothie (279980521).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Umbrella_with_smoothie_(279980521).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Danny Nicholson from Southend on Sea, England",
+    "desc": "Some photos taken to accompany a student assignment I had been writing about creating a website for a smoothie / wrap cafe. The smoothie is from Innocent, strawberry and banana iirc.",
+    "file": "images/dishes/yogurt-smoothie.jpg"
+  },
+  "yogurt-chicken-salad": {
+    "file": "images/dishes/yogurt-chicken-salad.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Chicken salad on striped tablecloth.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_salad_on_striped_tablecloth.jpg",
+    "license": "CC0",
+    "author": "Kotivalo",
+    "desc": "Mixed salad with chicken slices on a black plate on striped grey tablecloth."
+  },
+  "yogurt-cucumber-salad": {
+    "file": "images/dishes/yogurt-cucumber-salad.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Tzatziki meze or appetizer, also used as a sauce.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tzatziki_meze_or_appetizer,_also_used_as_a_sauce.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Nikodem Nijaki",
+    "desc": "Tzatziki, tzadziki, or tsatsiki - Greek meze or appetizer, also used as a sauce"
+  },
+  "mushroom-rice-bowl": {
+    "file": "images/dishes/mushroom-rice-bowl.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Kale & Mushroom Rice (8417170886).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kale_%26_Mushroom_Rice_(8417170886).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Cajsa Lilliehook from Portland",
+    "desc": "singleservingrecipes.wordpress.com/2013/01/26/mushroom-ka..."
+  },
+  "mushroom-grill": {
+    "file": "images/dishes/mushroom-grill.jpg",
+    "source": "Pexels",
+    "title": "Roasted Champignons with Rosemary",
+    "page": "https://www.pexels.com/photo/roasted-champignons-with-rosemary-12077980/",
+    "license": "Pexels License (free for commercial use, attribution not required)",
+    "author": "Alex Bayev",
+    "desc": "Savory roasted mushrooms with rosemary in a dark bowl."
+  },
+  "tomato-vegetable-soup": {
+    "file": "images/dishes/tomato-vegetable-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Tomato Florentine Soup.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tomato_Florentine_Soup.jpg",
+    "license": "CC BY 2.0",
+    "author": "Thriving Vegetarian",
+    "desc": "Tomato Florentine Soup recipe available at thrivingvegetarian.com/blog/cooking/tomato-florentine-soup/"
+  },
+  "mushroom-hotpot": {
+    "file": "images/dishes/mushroom-hotpot.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Duck meat and mushrooms in a hot pot (5259576145).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Duck_meat_and_mushrooms_in_a_hot_pot_(5259576145).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "pelican from Tokyo, Japan",
+    "desc": "Duck meat and mushrooms in a hot pot"
+  },
+  "cabbage-salad": {
+    "file": "images/dishes/cabbage-salad.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Apples, Cabbage and Radish Salad (8493359771).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apples,_Cabbage_and_Radish_Salad_(8493359771).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Cajsa Lilliehook from Portland",
+    "desc": "singleservingrecipes.wordpress.com/2013/02/21/red-cabbage..."
+  },
+  "chicken-curry": {
+    "file": "images/dishes/chicken-curry.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Friday dinner - Curry chicken with bell peppers and rice - 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Friday_dinner_-_Curry_chicken_with_bell_peppers_and_rice_-_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Infrogmation of New Orleans",
+    "desc": "Plate of curry chicken with bell peppers and rice"
+  },
+  "chicken-tteokgalbi": {
+    "file": "images/dishes/chicken-tteokgalbi.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Korean meat dish ddeokgalbi 02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_meat_dish_ddeokgalbi_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Mar del Este",
+    "desc": "Ddeokgalbi, a type of grilled dish in Korea. (Mokpo, South Korea)"
+  },
+  "chicken-fried-rice": {
+    "file": "images/dishes/chicken-fried-rice.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Fried rice with chicken (17234644521).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fried_rice_with_chicken_(17234644521).jpg",
+    "license": "CC BY 2.0",
+    "author": "Vee Satayamas from Bangkok, Thailand",
+    "desc": "Fried rice with chicken"
+  },
+  "chicken-radish-soup": {
+    "file": "images/dishes/chicken-radish-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Waguan.zhu luobo tang.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Waguan.zhu_luobo_tang.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Popolon",
+    "desc": "Bowl of soup of pork meat and daikon cooked in a waguan ( 瓦罐 ), in a Nanchang cuisine restaurant at Paris 11th district"
+  },
+  "chicken-mushroom-soup": {
+    "file": "images/dishes/chicken-mushroom-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Creamy mushroom soup and malt bread at restaurant Frans & Amélie.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Creamy_mushroom_soup_and_malt_bread_at_restaurant_Frans_%26_Am%C3%A9lie.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "JIP",
+    "desc": "A bowl of creamy mushroom soup along with a slice of malt bread served at restaurant Frans &amp; Amélie in central Helsinki, Finland."
+  },
+  "chicken-cucumber-naengchae": {
+    "file": "images/dishes/chicken-cucumber-naengchae.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Green Chicken with Rice and cucumber salad.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Green_Chicken_with_Rice_and_cucumber_salad.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Nilofar Kalam",
+    "desc": "This is a very unique chicken dish with fresh herbs like coriander leaves and mint . And other ingredients like ginger- garlic, onion and tomato. It is very rich and tasty dish usually get serve with "
+  },
+  "chicken-skewer": {
+    "file": "images/dishes/chicken-skewer.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Chicken tandoori and bell pepper on skewers.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_tandoori_and_bell_pepper_on_skewers.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Netha Hussain",
+    "desc": "Indian dish chicken tandoori and bell pepper on skewers after grilling in oven."
+  },
+  "chicken-tofu-patty": {
+    "file": "images/dishes/chicken-tofu-patty.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Tofu Hamburg steak 20141107.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tofu_Hamburg_steak_20141107.jpg",
+    "license": "Public domain",
+    "author": "Tobosha",
+    "desc": "Tofu - Hamburg steak ( 豆腐ハンバーグ )"
+  },
+  "chicken-cabbage-ssam": {
+    "file": "images/dishes/chicken-cabbage-ssam.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Hapcheongun County 45.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hapcheongun_County_45.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "KOREA.NET",
+    "desc": "A slice of grilled beef is wrapped in lettuce."
+  },
+  "chicken-tomato-salad": {
+    "file": "images/dishes/chicken-tomato-salad.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Spanish Tomato Salad 3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Spanish_Tomato_Salad_3.jpg",
+    "license": "Public domain",
+    "author": "U.S. Department of Agriculture",
+    "desc": "Spanish Tomato Salad Yields 4 servings Prep Time: 5 minutes | Cook Time: 0 minutes | Total Time: 5 minutes 2 tomatoes 2 cloves of garlic 1 tbsp parsley 3 tbsp olive oil salt and pepper, to taste 1. Wa"
+  },
+  "beef-mushroom-bulgogi": {
+    "file": "images/dishes/beef-mushroom-bulgogi.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Bulgogi 8.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bulgogi_8.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "stu_spivack",
+    "desc": "Bulgogi (marinated beef slices)"
+  },
+  "pork-soybean-stew": {
+    "file": "images/dishes/pork-soybean-stew.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Doenjang-jjigae.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Doenjang-jjigae.jpg",
+    "license": "CC0",
+    "author": "jyleen21",
+    "desc": "Doenjang-jjigae (soybean paste stew)"
+  },
+  "pork-pumpkin-braise": {
+    "file": "images/dishes/pork-pumpkin-braise.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Roasted Loin of Pork (2287948470).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Roasted_Loin_of_Pork_(2287948470).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Alpha from Melbourne, Australia",
+    "desc": "Loin of Pork baked with roasted parsnips, onions and pears with an apple cider sauce, served with a vegetable medley Wedding food photos: - Wedding Cake - Menu - Pumpkin Soup - Cream of Mushroom Soup "
+  },
+  "beef-radish-soup": {
+    "file": "images/dishes/beef-radish-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Soto Bandung.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Soto_Bandung.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Gunawan Kartapranata",
+    "desc": "Soto Bandung, a type of soto from Bandung city, West Java, Indonesia. It consist of clear beef broth soup with beef slices, daikon, and fried soy beans."
+  },
+  "pork-eggplant-stirfry": {
+    "file": "images/dishes/pork-eggplant-stirfry.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Spicy stir-fry of eggplant and bell pepper (3496274009).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Spicy_stir-fry_of_eggplant_and_bell_pepper_(3496274009).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "pelican from Tokyo, Japan",
+    "desc": "Spicy stir-fry of eggplant and bell pepper"
+  },
+  "beef-paprika-stirfry": {
+    "file": "images/dishes/beef-paprika-stirfry.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Beef and Pea Pod Stir Fry (4423896316).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beef_and_Pea_Pod_Stir_Fry_(4423896316).jpg",
+    "license": "CC BY 2.0",
+    "author": "jeffreyw",
+    "desc": "with bell peppers, green onions, and Shiitake mushrooms in a sauce of chicken stock and Chinese cooking wine"
+  },
+  "pork-mushroom-airfryer": {
+    "file": "images/dishes/pork-mushroom-airfryer.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Samgyeopsal-gui.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Samgyeopsal-gui.jpg",
+    "license": "CC0",
+    "author": "jinsoo jang",
+    "desc": "Samgyeopsal-gui (grilled pork belly)"
+  },
+  "beef-lettuce-muchim": {
+    "file": "images/dishes/beef-lettuce-muchim.jpg",
+    "source": "Wikimedia Commons",
+    "title": "KOCIS BOSSAM, napa wraps with pork (4618280268).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:KOCIS_BOSSAM,_napa_wraps_with_pork_(4618280268).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Korea.net / Korean Culture and Information Service",
+    "desc": "Bossam is thin slices of boiled pork, served (wrapped) with leaf vegetable such as kimchi, lettuce or sesame leaf. It is often accompanied by a condiment known as ssamjang and usually topped with raw "
+  },
+  "mackerel-grill": {
+    "file": "images/dishes/mackerel-grill.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Uskumru (grilled).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Uskumru_(grilled).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "E4024",
+    "desc": "Grilled \"uskumru\" (mackerel) at a restaurant in Ankara."
+  },
+  "tuna-bibimbap": {
+    "file": "images/dishes/tuna-bibimbap.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Bibimbap 7.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bibimbap_7.jpg",
+    "license": "CC BY 2.0",
+    "author": "Chloe Lim",
+    "desc": "Bibimbap (mixed rice)"
+  },
+  "salmon-steak": {
+    "file": "images/dishes/salmon-steak.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Salmon Steak garlic-roasted shrimps, lobster Duus Keflarvik.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Salmon_Steak_garlic-roasted_shrimps,_lobster_Duus_Keflarvik.jpg",
+    "license": "CC BY 3.0",
+    "author": "Benreis",
+    "desc": "Ofengebackenes Lachssteak mit in Knoblauch gerösteten Garnelen und Hummer, serviert mit gemischtem Gemüse, Kartoffelpüree und Sauce. Fotografiert im Café Duus in Keflavík."
+  },
+  "cod-miso-soup": {
+    "file": "images/dishes/cod-miso-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Daegu-iri-tang.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Daegu-iri-tang.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "bryan...",
+    "desc": "Daegu-iri-tang (cod milt soup)"
+  },
+  "shrimp-airfryer": {
+    "file": "images/dishes/shrimp-airfryer.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Grilled Shrimp Skewers.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_Shrimp_Skewers.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Eximiousincorp",
+    "desc": "Get that fresh ocean taste without all the hassle. These grilled shrimp skewers are the perfect healthy meal. It's marinated in garlic, lemon, and herbs so they're flavorful."
+  },
+  "tuna-cabbage-wrap": {
+    "file": "images/dishes/tuna-cabbage-wrap.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Shanghai lettuce wraps from Auburn Alehouse.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Shanghai_lettuce_wraps_from_Auburn_Alehouse.JPG",
+    "license": "CC BY-SA 3.0",
+    "author": "Ixfd64",
+    "desc": "These are Shanghai-style lettuce wraps from Auburn Alehouse in Auburn, California . This picture was originally posted at my Flickr account: https://www.flickr.com/photos/ixfd64/14120299383"
+  },
+  "cod-tomato-braise": {
+    "file": "images/dishes/cod-tomato-braise.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Grilled fish, tomato sauce and chili.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grilled_fish,_tomato_sauce_and_chili.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Ourmaninafrica",
+    "desc": "This is an image of food from"
+  },
+  "shrimp-tofu-soup": {
+    "file": "images/dishes/shrimp-tofu-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "DZ3 0598 Fresh clams and greens simmering in a clear flavorful Thai seafood soup ready to be enjoyed.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DZ3_0598_Fresh_clams_and_greens_simmering_in_a_clear_flavorful_Thai_seafood_soup_ready_to_be_enjoyed.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "PattayaPatrol",
+    "desc": "This close-up food photograph captures a spoonful of hot pot or soup being lifted from a metal bowl, showcasing a vibrant mix of ingredients. The spoon holds tender white pieces of what appears to be "
+  },
+  "egg-roll": {
+    "file": "images/dishes/egg-roll.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Gyeran-mari 4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gyeran-mari_4.jpg",
+    "license": "CC BY 4.0",
+    "author": "Asadal",
+    "desc": "Gyeran-mari with threaded red pepper"
+  },
+  "egg-tomato-stirfry": {
+    "file": "images/dishes/egg-tomato-stirfry.jpg",
+    "source": "Wikimedia Commons",
+    "title": "番茄炒蛋2.PNG",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%95%AA%E8%8C%84%E7%82%92%E8%9B%8B2.PNG",
+    "license": "CC BY-SA 4.0",
+    "author": "三島堂",
+    "desc": "番茄炒蛋画像"
+  },
+  "egg-shrimp-steam": {
+    "file": "images/dishes/egg-shrimp-steam.jpg",
+    "source": "Wikimedia Commons",
+    "title": "鸡蛋羹配野生菌-云南昆明.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%B8%A1%E8%9B%8B%E7%BE%B9%E9%85%8D%E9%87%8E%E7%94%9F%E8%8F%8C-%E4%BA%91%E5%8D%97%E6%98%86%E6%98%8E.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "tak.wing",
+    "desc": "​鸡蛋羹配野生菌-云南昆明"
+  },
+  "egg-spinach-soup": {
+    "file": "images/dishes/egg-spinach-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Spenatsoppa.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Spenatsoppa.jpg",
+    "license": "CC BY 2.0",
+    "author": "Axel Pettersson",
+    "desc": "Swedish spinach soup with egg halves."
+  },
+  "egg-cucumber-salad": {
+    "file": "images/dishes/egg-cucumber-salad.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Boiled Egg and Veggie Ribbon Salad.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Boiled_Egg_and_Veggie_Ribbon_Salad.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Sannidhishetty",
+    "desc": "A popular healthy meal across modern Indian cafes, fitness communities, and home kitchens, this colorful bowl brings together fresh crunch and bold flavor. Thinly shaved ribbons of fresh carrot and cu"
+  },
+  "egg-soft-tofu-steam": {
+    "file": "images/dishes/egg-soft-tofu-steam.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Korean.Banchan-Gyeran.jjim-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean.Banchan-Gyeran.jjim-01.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "stuart_spivack (a flickr user)",
+    "desc": "계란찜, Gyeran jjim, steamed egg broth to make into pudding status."
+  },
+  "egg-mushroom-omelette": {
+    "file": "images/dishes/egg-mushroom-omelette.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Sausage, Mushroom & Chard Omelette (9108798823).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sausage,_Mushroom_%26_Chard_Omelette_(9108798823).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Cajsa Lilliehook from Portland",
+    "desc": "singleservingrecipes.wordpress.com/2013/06/22/sausage-mus..."
+  },
+  "egg-tuna-scramble": {
+    "file": "images/dishes/egg-tuna-scramble.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Scrambled-Eggs-And-Tuna-On-Toast-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Scrambled-Eggs-And-Tuna-On-Toast-2007.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Kham Tran - www.khamtran.com",
+    "desc": "Scrambled eggs and tuna on toast."
+  },
+  "sundubu-egg-soup": {
+    "file": "images/dishes/sundubu-egg-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Korean.cuisine-Sundubu jjigae-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Sundubu_jjigae-01.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "by avlxyz",
+    "desc": "en:Sundubu jjigae , a Korean stew made with uncurd tofu, mushroom and vegetables."
+  },
+  "tofu-yubu-riceball": {
+    "file": "images/dishes/tofu-yubu-riceball.jpg",
+    "source": "Wikimedia Commons",
+    "title": "油揚げ.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E6%B2%B9%E6%8F%9A%E3%81%92.jpg",
+    "license": "CC0",
+    "author": "Northwalker",
+    "desc": "Abura a-ge, fried tofu"
+  },
+  "tofu-bean-sprout-soup": {
+    "file": "images/dishes/tofu-bean-sprout-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Korean bean sprout soup-Kongnamulguk-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_bean_sprout_soup-Kongnamulguk-01.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "by HapaK at Flickr",
+    "desc": "Kongnamulguk , Korean bean sprout soup."
+  },
+  "chickpea-curry": {
+    "file": "images/dishes/chickpea-curry.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Chickpea curry on rotini, with corn, hot mixed Indian pickles, peanuts, curry powder, and black pepper - Massachusetts.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chickpea_curry_on_rotini,_with_corn,_hot_mixed_Indian_pickles,_peanuts,_curry_powder,_and_black_pepper_-_Massachusetts.jpg",
+    "license": "CC0",
+    "author": "Daderot",
+    "desc": "Chickpea curry on rotini, with corn, hot mixed Indian pickles, peanuts, curry powder, and black pepper - Massachusetts, USA."
+  },
+  "tofu-cabbage-wrap": {
+    "file": "images/dishes/tofu-cabbage-wrap.jpg",
+    "source": "Wikimedia Commons",
+    "title": "豆腐ステーキ (10725311003).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E8%B1%86%E8%85%90%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD_(10725311003).jpg",
+    "license": "CC BY 2.0",
+    "author": "Masahiko Satoh",
+    "desc": "豆腐ステーキ"
+  },
+  "tofu-tomato-stew": {
+    "file": "images/dishes/tofu-tomato-stew.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Shakshuka1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shakshuka1.jpg",
+    "license": "CC BY 2.0",
+    "author": "Joe Mahoney",
+    "desc": "Shakshuka is one of our favourite brunch recipes. It's basically eggs poached in a chili, paprika and tomato sauce, sprinkled with feta and fresh parsley. Shakshuka is such a versatile dish. Like a Bl"
+  },
+  "edamame-cucumber-salad": {
+    "file": "images/dishes/edamame-cucumber-salad.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Salmon & Tuna Poke Bowl (M) with Spicy Mayo sauce - Kitokito 2025-04-25.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Salmon_%26_Tuna_Poke_Bowl_(M)_with_Spicy_Mayo_sauce_-_Kitokito_2025-04-25.jpg",
+    "license": "CC0",
+    "author": "Andy Li",
+    "desc": "Description of \"Poke Bowls\" on the menu: \"served with your selection plus avocado, cucumber, pickled radish, edamame, inari beancurd and seaweed salad over sushi rice.\""
+  },
+  "tofu-seaweed-soup": {
+    "file": "images/dishes/tofu-seaweed-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Korean soup-Miyeokguk-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_soup-Miyeokguk-01.jpg",
+    "license": "CC BY 2.0",
+    "author": "karendotcom127",
+    "desc": "seaweed w/ sea urchin soup."
+  },
+  "yogurt-granola": {
+    "file": "images/dishes/yogurt-granola.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Yogurt, fruit, granola bowl (34999358091).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yogurt,_fruit,_granola_bowl_(34999358091).jpg",
+    "license": "CC BY 2.0",
+    "author": "T.Tseng",
+    "desc": "Tulum Art Club, Tulum, Quintana Roo, Mexico."
+  },
+  "yogurt-chicken-curry": {
+    "file": "images/dishes/yogurt-chicken-curry.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Thai Chicken Curry Laksa - Chilli Cafe AUD10.90 (4159582624).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Thai_Chicken_Curry_Laksa_-_Chilli_Cafe_AUD10.90_(4159582624).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Alpha from Melbourne, Australia",
+    "desc": "asked the lady if the Thai Curry Laksa was the same as a Chiangmai Khao Soi and she was honest enough to say that it was similar, but the noodles were different. Fair enough. The noodles for a proper "
+  },
+  "yogurt-potato-salad": {
+    "file": "images/dishes/yogurt-potato-salad.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Wlale meat steak at Norway.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wlale_meat_steak_at_Norway.jpg",
+    "license": "CC BY 2.0",
+    "author": "Bernt Rostad",
+    "desc": "Norway whale steaks served with potato salad and fried onion and mushroom. Recipe (2 persons) 1 onion 3-4 mushroom 500 g whale meat soy sauce balsamic vinegar pepper Cut the meat up in serving size of"
+  },
+  "yogurt-pumpkin-soup": {
+    "file": "images/dishes/yogurt-pumpkin-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Pumpkin Cream Soup.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pumpkin_Cream_Soup.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "SoHome Jacaranda Lilau , So Home Recreation Club (蘇戶康樂會) / PropLuxurians Health Society (楹豐元氣學會)",
+    "desc": "A bowl of pumpkin cream soup"
+  },
+  "yogurt-chicken-wrap": {
+    "file": "images/dishes/yogurt-chicken-wrap.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Chicken roll with vegetables & goat cheese (5742199145).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicken_roll_with_vegetables_%26_goat_cheese_(5742199145).jpg",
+    "license": "CC BY 2.0",
+    "author": "Luca Nebuloni from Milan, Italy",
+    "desc": "Chicken roll with vegetables &amp; goat cheese (Recipe in italian: www.mangiaconme.it/2013/03/tortilla-wrap-di-pollo-e-verdu... )"
+  },
+  "yogurt-broccoli-salad": {
+    "file": "images/dishes/yogurt-broccoli-salad.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Broccoli Salad (4847896907).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Broccoli_Salad_(4847896907).jpg",
+    "license": "CC BY 2.0",
+    "author": "Vegan Feast Catering",
+    "desc": "Broccoli Salad"
+  },
+  "yogurt-tofu-dip": {
+    "file": "images/dishes/yogurt-tofu-dip.jpg",
+    "source": "Wikimedia Commons",
+    "title": "HUMMUS PLATE.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:HUMMUS_PLATE.JPG",
+    "license": "CC BY-SA 3.0",
+    "author": "Israel.clinic",
+    "desc": "HUMMUS PLATE"
+  },
+  "mushroom-cream-soup": {
+    "file": "images/dishes/mushroom-cream-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Cream Mushroom soup 2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cream_Mushroom_soup_2.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Redeemer|Vodesnet",
+    "desc": "cream mushroom soup"
+  },
+  "broccoli-tofu-muchim": {
+    "file": "images/dishes/broccoli-tofu-muchim.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Jamaican stir fry veg.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jamaican_stir_fry_veg.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Xaymacan",
+    "desc": "Stir-fry vegetables (carrot, broccoli and okra), in Jamaica."
+  },
+  "zucchini-tofu-stirfry": {
+    "file": "images/dishes/zucchini-tofu-stirfry.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Asian Central Restaurant, Gawler Mill Complex 20250710-125026.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Asian_Central_Restaurant,_Gawler_Mill_Complex_20250710-125026.jpg",
+    "license": "CC0",
+    "author": "RegionVisitor90",
+    "desc": "Honey Soy Crocodile Stir-Fry served at Asian Central restaurant in Gawler"
+  },
+  "sweet-pumpkin-salad": {
+    "file": "images/dishes/sweet-pumpkin-salad.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Boiled pumpkin with roasted sweet potato and vegetables.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Boiled_pumpkin_with_roasted_sweet_potato_and_vegetables.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Suleiman213",
+    "desc": "This is an image of food from"
+  },
+  "cucumber-tofu-muchim": {
+    "file": "images/dishes/cucumber-tofu-muchim.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Cucumbers in sesame oil, Chiang Mai, 2018-07-27.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cucumbers_in_sesame_oil,_Chiang_Mai,_2018-07-27.jpg",
+    "license": "CC0",
+    "author": "Bitterschoko",
+    "desc": "A Korean-style salad of sliced cucumbers in sesame oil, as sold in Chiang Mai , Thailand."
+  },
+  "mushroom-salad": {
+    "file": "images/dishes/mushroom-salad.jpg",
+    "source": "Wikimedia Commons",
+    "title": "At New York City 2024 120.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:At_New_York_City_2024_120.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Photograph by Mike Peel ( www.mikepeel.net ).",
+    "desc": "Best Vegetarian Teriyaki Bowl: mushrooms, spinach, peppers, bok choy, brown rice. Redeye Grill, 890 7th Avenue, Manhattan"
+  },
+  "tomato-cucumber-salad": {
+    "file": "images/dishes/tomato-cucumber-salad.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Cucumber, Tomato and Avocado Salad - 50408999363.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cucumber,_Tomato_and_Avocado_Salad_-_50408999363.jpg",
+    "license": "CC0",
+    "author": "Alabama Extension",
+    "desc": "ACES | Janet Guynn"
+  },
+  "yogurt-tomato-soup": {
+    "file": "images/dishes/yogurt-tomato-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Gazpacho con su guarnición - jlastras.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gazpacho_con_su_guarnici%C3%B3n_-_jlastras.jpg",
+    "license": "CC BY 2.0",
+    "author": "Javier Lastras from España/Spain",
+    "desc": "Tazón de gazpacho, con su guarnición."
+  },
+  "cabbage-coleslaw": {
+    "file": "images/dishes/cabbage-coleslaw.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Bowl'o'Coleslaw modified.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bowl%27o%27Coleslaw_modified.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Wikimedia Commons contributor",
+    "desc": ""
+  },
+  "magic-soup": {
+    "file": "images/dishes/magic-soup.jpg",
+    "source": "Wikimedia Commons",
+    "title": "La soupe aux choux (02022 0015).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:02022_0015_La_soupe_aux_choux.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Silar",
+    "desc": "양배추·당근·감자·토마토·월계수잎이 들어간 주황빛 채소 스프(원제 Cabbage Soup). 마녀스프 구성과 가장 가까운 실사 사진."
+  },
+  "konjac-pasta": {
+    "file": "images/dishes/konjac-pasta.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Shirataki noodle dish.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shirataki_noodle_dish.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Craig Dugas",
+    "desc": "채소와 함께 볶아낸 실곤약면 근접 컷. 원본 https://www.flickr.com/photos/crd/2394403625/"
+  },
+  "cucumber-gimbap": {
+    "file": "images/dishes/cucumber-gimbap.jpg",
+    "source": "Wikimedia Commons",
+    "title": "Gimbap (pixabay).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gimbap_(pixabay).jpg",
+    "license": "CC0",
+    "author": "changupn (Pixabay)",
+    "desc": "흰 접시에 담긴 김밥 단면. 오이 김밥 전용 실사가 없어 김밥 대표컷으로 사용."
+  },
+  "cauliflower-kimchi-fried-rice": {
+    "file": "images/dishes/cauliflower-kimchi-fried-rice.jpg",
+    "source": "Pexels",
+    "title": "Close-up of a Bowl of Kimchi Fried Rice with an Egg",
+    "page": "https://www.pexels.com/photo/close-up-of-a-bowl-of-kimchi-fried-rice-with-an-egg-24738523/",
+    "license": "Pexels License",
+    "author": "Nadin Sh",
+    "desc": "김치볶음밥에 달걀 프라이를 올린 한 그릇. 콜리플라워 라이스 버전의 전용 실사가 없어 같은 메뉴인 김치볶음밥 실사로 사용."
+  },
+  "lentil-soup": {
+    "file": "images/dishes/lentil-soup.jpg",
+    "source": "Pexels",
+    "title": "Cooked Food on Ceramic Bowl",
+    "page": "https://www.pexels.com/photo/cooked-food-on-ceramic-bowl-6120503/",
+    "license": "Pexels License",
+    "author": "Alesia Kozik",
+    "desc": "렌틸콩과 채소를 졸인 두툼한 수프 한 그릇."
+  },
+  "ricotta-salad": {
+    "file": "images/dishes/ricotta-salad.jpg",
+    "source": "Pexels",
+    "title": "Salad with Burrata Served in a Restaurant",
+    "page": "https://www.pexels.com/photo/salad-with-burrata-served-in-a-restaurant-24706519/",
+    "license": "Pexels License",
+    "author": "Gonzalo Mendiola",
+    "desc": "루콜라·방울토마토와 흰 생치즈를 담은 샐러드 접시. 리코타 전용 실사가 없어 가장 근접한 부라타 샐러드 컷을 사용."
+  },
+  "cabbage-steak": {
+    "file": "images/dishes/cabbage-steak.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Charred Hispi Cabbage - Bill's, Lewes 2026-07-03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Charred_Hispi_Cabbage_-_Bill%27s,_Lewes_2026-07-03.jpg",
+    "license": "CC0",
+    "author": "Andy Li",
+    "desc": "3cm 두께로 썰어 한 면을 진하게 태운 통양배추 스테이크(Hispi 캐비지). 레스토랑에서 촬영해 배경에 다른 접시가 일부 보인다.",
+    "credit": "사진: Andy Li, CC0, Wikimedia Commons"
+  },
+  "sweet-potato-chicken-salad": {
+    "file": "images/dishes/sweet-potato-chicken-salad.jpg",
+    "source": "Flickr",
+    "title": "Sweet Potato & Chicken Salad-2",
+    "page": "https://www.flickr.com/photos/58367355@N00/15462384540",
+    "license": "CC BY 2.0",
+    "author": "jules:stonesoup",
+    "desc": "구운 고구마 큐브·닭가슴살·루콜라·방울토마토 샐러드. 사진에는 페타 치즈가 올라가 있다(레시피에는 선택 재료).",
+    "credit": "출처: jules:stonesoup / Flickr / CC BY 2.0"
+  },
+  "perilla-mushroom-rice-bowl": {
+    "file": "images/dishes/perilla-mushroom-rice-bowl.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Pyogo-beoseot-bap.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyogo-beoseot-bap.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Sungmin Yun",
+    "desc": "표고버섯을 넣고 지은 한국식 버섯밥과 간장 양념장. 사진은 솥밥 형태이고 들깨 소스는 드러나지 않는다.",
+    "credit": "사진: Sungmin Yun, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  "kongbiji-jjigae": {
+    "file": "images/dishes/kongbiji-jjigae.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Biji-jjigae 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Biji-jjigae_1.jpg",
+    "license": "CC BY 4.0",
+    "author": "차차PD",
+    "desc": "뚝배기에 담긴 콩비지찌개를 숟가락으로 떠 올린 컷. 배경에 멸치볶음 접시와 다른 뚝배기가 일부 보인다.",
+    "credit": "사진: 차차PD, CC BY 4.0, Wikimedia Commons"
+  },
+  "beef-shabu-shabu": {
+    "file": "images/dishes/beef-shabu-shabu.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:A portion of Korean Shabu-Shabu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_portion_of_Korean_Shabu-Shabu.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Teacher83",
+    "desc": "얇게 썬 고기 한 접시와 배추·깻잎·팽이·표고버섯·단호박을 담은 샤브샤브 재료. 배경은 식당 조리대다.",
+    "credit": "사진: Teacher83, CC BY-SA 3.0, Wikimedia Commons"
+  },
+  "bugeo-guk": {
+    "file": "images/dishes/bugeo-guk.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Bugeo-guk 2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bugeo-guk_2.jpg",
+    "license": "CC BY-SA 2.0 KR",
+    "author": "국립국어원",
+    "desc": "뽀얀 국물의 북엇국 한 그릇. 북어 살점과 대파·홍고추가 보이고 두부·달걀은 드러나지 않는다.",
+    "credit": "사진: 국립국어원, CC BY-SA 2.0 KR, Wikimedia Commons"
+  },
+  "galchi-gui": {
+    "file": "images/dishes/galchi-gui.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Jeju Island 20141128 30 (15733204988).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jeju_Island_20141128_30_(15733204988).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Republic of Korea (Korea.net Flickr)",
+    "desc": "흰 긴 접시에 담긴 통갈치 소금구이. 위아래로 제주 한정식 반찬(수육·쌈·무생채·김치)이 함께 놓인 상차림 컷.",
+    "credit": "사진: Republic of Korea, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  "carrot-rape": {
+    "file": "images/dishes/carrot-rape.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:French grated carrot salad.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:French_grated_carrot_salad.jpg",
+    "license": "CC BY 2.0 KR",
+    "author": "건복맘",
+    "desc": "유리 밀폐용기에 담긴 당근 채 샐러드. 가는 당근 채에 홀그레인 머스터드 씨가 박혀 있고 기름에 윤기가 돈다.",
+    "credit": "사진: 건복맘, CC BY 2.0 KR, Wikimedia Commons"
+  },
+  "kongnamul-muchim": {
+    "file": "images/dishes/kongnamul-muchim.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Kongnamul-muchim 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kongnamul-muchim_1.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Charles Haynes",
+    "desc": "흰 그릇에 담긴 하얀 콩나물무침 클로즈업. 통통한 콩나물에 초록 대파가 섞여 있고 참기름 윤기가 보인다.",
+    "credit": "사진: Charles Haynes, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  "yeongeun-jorim": {
+    "file": "images/dishes/yeongeun-jorim.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Korean cuisine-Yeongeun jorim-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Yeongeun_jorim-01.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Richy!",
+    "desc": "스테인리스 그릇에 담긴 연근조림 클로즈업. 간장빛으로 윤기 나게 졸인 연근 슬라이스 위에 밤 한 조각과 붉은 고추실이 얹혀 있다.",
+    "credit": "사진: Richy!, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  "ojingeo-bokkeum": {
+    "file": "images/dishes/ojingeo-bokkeum.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Korean cuisine-Ojingeo bokkeum-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Ojingeo_bokkeum-01.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Tammy Green (Chicago, USA)",
+    "desc": "흰 그릇에 담긴 오징어볶음 클로즈업. 오징어 몸통·다리에 양파·당근·애호박·부추가 섞여 붉은 양념에 윤기가 돌고 통깨가 뿌려져 있다.",
+    "credit": "사진: Tammy Green, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  "deulkkae-memil-guksu": {
+    "file": "images/dishes/deulkkae-memil-guksu.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Deulkkae makguksu 20220501 001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Deulkkae_makguksu_20220501_001.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Mobius6",
+    "desc": "놋그릇에 담긴 들깨 막국수. 메밀면 위에 들깨가루가 수북하게 덮여 있고 아래에 갈색 들깨 소스가 고여 있다.",
+    "credit": "사진: Mobius6, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  "yukgaejang": {
+    "file": "images/dishes/yukgaejang.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Korean.cuisine-Yukgaejang-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Yukgaejang-01.jpg",
+    "license": "CC BY 2.0",
+    "author": "LWY",
+    "desc": "뚝배기에 끓는 육개장 클로즈업. 붉은 국물에 고사리·대파·달걀·소고기가 보이고 김이 오른다. 젓가락으로 고사리를 들어 올린 장면.",
+    "credit": "사진: LWY, CC BY 2.0, Wikimedia Commons"
+  },
+  "mandu-jeongol": {
+    "file": "images/dishes/mandu-jeongol.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Korean.food-Mandu.Jeongol-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean.food-Mandu.Jeongol-01.jpg",
+    "license": "CC BY 2.0",
+    "author": "draq",
+    "desc": "전골냄비에 끓는 만두전골. 만두와 홍합, 팽이버섯, 미나리, 배추가 붉은 국물에 담겨 있고 김이 오른다.",
+    "credit": "사진: draq, CC BY 2.0, Wikimedia Commons"
+  },
+  "maeuntang": {
+    "file": "images/dishes/maeuntang.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Maeuntang.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Maeuntang.jpg",
+    "license": "CC BY-SA 2.0 KR",
+    "author": "국립국어원",
+    "desc": "흰 배경에서 촬영한 매운탕 한 냄비. 붉은 국물에 생선과 홍합·바지락, 미나리·콩나물, 무가 담겨 있다.",
+    "credit": "사진: 국립국어원, CC BY-SA 2.0 KR, Wikimedia Commons"
+  },
+  "gilgeori-toast": {
+    "file": "images/dishes/gilgeori-toast.jpg",
+    "source": "Flickr",
+    "title": "Korean sandwich / Gilgeori toast",
+    "page": "https://www.flickr.com/photos/156111741@N07/53623252330",
+    "license": "CC BY-SA 2.0",
+    "author": "Delia Lorente / Foodisea",
+    "desc": "나무 도마 위에 반으로 자른 길거리 토스트. 노릇하게 구운 식빵 사이로 양배추·당근이 섞인 계란과 햄·치즈가 층층이 보이고 옆에 당근과 대파가 놓여 있다.",
+    "credit": "사진: Delia Lorente / Foodisea, CC BY-SA 2.0, Flickr"
+  },
+  "oatmeal-juk": {
+    "file": "images/dishes/oatmeal-juk.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Balanced Vegan Breakfast.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Balanced_Vegan_Breakfast.png",
+    "license": "CC BY-SA 4.0",
+    "author": "Hogan.jac",
+    "desc": "흰 그릇에 담긴 오트밀 죽. 바나나·사과 슬라이스와 블루베리가 올라 있고 견과 버터가 줄무늬로 뿌려져 있다.",
+    "credit": "사진: Hogan.jac, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  "ganjang-gyeran-bap": {
+    "file": "images/dishes/ganjang-gyeran-bap.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Gyeran bap.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gyeran_bap.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Mx Lucy",
+    "desc": "파란 문양 그릇에 담긴 계란밥. 간이 밴 밥 위에 계란프라이가 올라가고 통깨가 뿌려져 있다.",
+    "credit": "사진: Mx Lucy, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  "chickpea-snack": {
+    "file": "images/dishes/chickpea-snack.jpg",
+    "source": "Pexels",
+    "title": "Roasted Chickpeas with Tea in Sunlit Kitchen",
+    "page": "https://www.pexels.com/photo/34298624/",
+    "license": "Pexels License",
+    "author": "Mustafa Akın",
+    "desc": "나무 바닥 위 흰 접시에 수북이 담긴 에어프라이어 병아리콩. 바삭하게 갈색이 오른 콩이 접시 밖으로 흩어져 있고 옆에 홍차 한 잔이 놓여 있다.",
+    "credit": "사진: Mustafa Akın, Pexels License, Pexels"
+  },
+  "mushroom-cheese-grill": {
+    "file": "images/dishes/mushroom-cheese-grill.jpg",
+    "source": "Pexels",
+    "title": "Cooked Mushrooms on White Surface",
+    "page": "https://www.pexels.com/photo/5950435/",
+    "license": "Pexels License",
+    "author": "alleksana",
+    "desc": "하얀 대리석 위에 놓인 치즈를 채워 구운 양송이버섯 다섯 개. 녹은 치즈 위에 후추가 뿌려져 있고 파슬리와 통마늘이 곁들여져 있다.",
+    "credit": "사진: alleksana, Pexels License, Pexels"
+  },
+  "corn-cheese": {
+    "file": "images/dishes/corn-cheese.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Korean corn with cheese.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korean_corn_with_cheese.jpg",
+    "license": "CC0 1.0",
+    "author": "Fumikas Sagisavas",
+    "desc": "나무 받침에 올린 검은 뚝배기에 담긴 콘치즈. 옥수수 위로 마요네즈가 줄무늬로 뿌려지고 검은깨가 올라가 있다.",
+    "credit": "사진: Fumikas Sagisavas, CC0 1.0, Wikimedia Commons"
+  },
+  "chicken-tteokguk": {
+    "file": "images/dishes/chicken-tteokguk.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Tteokguk.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tteokguk.jpg",
+    "license": "CC0",
+    "author": "soscs",
+    "desc": "흰 꽃무늬 사발에 담긴 떡국. 뽀얀 국물에 가래떡이 깔리고 그 위로 달걀지단 채와 갈색 고기 고명이 올라가 있으며, 뒤로 나물·잡채 반찬이 함께 놓여 있다.",
+    "credit": "사진: soscs, CC0, Wikimedia Commons · ※ 예시 사진(실제 조리 시 소고기 대신 닭가슴살 고명 사용)"
+  },
+  "oyster-gukbap": {
+    "file": "images/dishes/oyster-gukbap.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Gul-gukbap.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gul-gukbap.jpg",
+    "license": "CC BY 4.0",
+    "author": "Dr 방원장",
+    "desc": "돌결 그릇에 담긴 굴국. 맑은 국물에 굴·미역·두부·대파·무가 보이고, 옆에 놋수저와 젓가락이 놓여 있다.",
+    "credit": "사진: Dr 방원장, CC BY 4.0, Wikimedia Commons"
+  },
+  "dongji-patjuk": {
+    "file": "images/dishes/dongji-patjuk.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Patjuk.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Patjuk.jpg",
+    "license": "CC0",
+    "author": "wizdata",
+    "desc": "국화무늬 흰 사발에 담긴 팥죽. 붉은 팥 앙금 사이로 흰 새알심이 여러 개 보이고, 짚색 매트 위에 놓여 있다.",
+    "credit": "사진: wizdata, CC0, Wikimedia Commons"
+  }
 }

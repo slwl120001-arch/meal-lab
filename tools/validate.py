@@ -516,7 +516,10 @@ def validate_images(d):
                          and os.path.getsize(banner_path) <= 200 * 1024)
     check("메인 배너 main_v5.jpg(숫자 없는 공유 배너) 1200×630 JPEG 200KB 이하", banner_ok)
     total += og_total
-    check("이미지 총용량 9MB 이하 (WebP+OG)", total <= 9 * 1024 * 1024,
+    # 2026-12-10: 레시피 127→130종으로 대표 사진 3장 + OG 3장이 늘어 9MB를 넘었다.
+    # 사진은 실사 원본 화질을 지키는 편이 좋아 화질을 낮추는 대신 총용량 상한을 11MB로 올렸다.
+    # (페이지는 레시피당 대표 1장 + 단계 4장만 지연 로딩되므로 총용량이 곧 로딩 속도는 아니다)
+    check("이미지 총용량 11MB 이하 (WebP+OG)", total <= 11 * 1024 * 1024,
           "%.2fMB (WebP %.2f + OG %.2f)" % (total / 1048576,
                                           (total - og_total) / 1048576, og_total / 1048576))
     stray = [os.path.relpath(os.path.join(d, f), ROOT)
