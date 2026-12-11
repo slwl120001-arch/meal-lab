@@ -266,7 +266,9 @@ def validate_data(d):
             check(p + ".%s 양수" % key, n[key] > 0, str(n[key]))
         if vd:
             check(p + ".vitaminD 일치", abs(n.get("vitaminD", 0) - round(vd, 1)) <= 0.2, str(n.get("vitaminD")))
-        check(p + ".1인분 kcal 범위", 120 <= n["kcal"] <= 560, str(n["kcal"]))
+        # 2026-12-11: 반찬(1접시) 카드를 열면서 하한을 120 → 90 kcal로 낮췄다.
+        # 겨울 생채(무생채 98 kcal)처럼 한 끼 메인이 아닌 반찬 카드는 100 kcal 아래도 정상이다.
+        check(p + ".1인분 kcal 범위", 90 <= n["kcal"] <= 560, str(n["kcal"]))
 
         # 태그가 영양·시간과 맞는지 (느슨한 규칙이지만 화면 문구와 어긋나지 않게)
         if "high-protein" in m["tags"]:

@@ -1147,5 +1147,35 @@
     "author": "wizdata",
     "desc": "국화무늬 흰 사발에 담긴 팥죽. 붉은 팥 앙금 사이로 흰 새알심이 여러 개 보이고, 짚색 매트 위에 놓여 있다.",
     "credit": "사진: wizdata, CC0, Wikimedia Commons"
+  },
+  "musaengchae": {
+    "file": "images/dishes/musaengchae.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Mu-saengchae.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mu-saengchae.jpg",
+    "license": "CC BY 2.0",
+    "author": "chomjong",
+    "desc": "꽃무늬 흰 사발에 담긴 무생채. 가는 무채가 고춧가루로 붉게 들고 위에 쪽파를 길게 올렸으며 국물이 살짝 고여 있다.",
+    "credit": "사진: chomjong, CC BY 2.0, Wikimedia Commons"
+  },
+  "dongtae-jeon": {
+    "file": "images/dishes/dongtae-jeon.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Dongtae-jeon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dongtae-jeon.jpg",
+    "license": "CC0",
+    "author": "wizdata",
+    "desc": "대나무 바구니에 담아 낸 동태전 6~7장. 노란 달걀옷이 고르게 입고 가장자리가 노릇하게 익었다.",
+    "credit": "사진: wizdata, CC0, Wikimedia Commons"
+  },
+  "kkomak-muchim": {
+    "file": "images/dishes/kkomak-muchim.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Kkomak-muchim.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kkomak-muchim.jpg",
+    "license": "CC BY 4.0",
+    "author": "박家상민",
+    "desc": "흰 물결무늬 접시에 담긴 꼬막무침. 껍질째 삶은 꼬막에 붉은 양념과 대파·청양고추·통깨를 올렸다.",
+    "credit": "사진: 박家상민, CC BY 4.0, Wikimedia Commons"
   }
 }
