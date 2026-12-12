@@ -1177,5 +1177,35 @@
     "author": "박家상민",
     "desc": "흰 물결무늬 접시에 담긴 꼬막무침. 껍질째 삶은 꼬막에 붉은 양념과 대파·청양고추·통깨를 올렸다.",
     "credit": "사진: 박家상민, CC BY 4.0, Wikimedia Commons"
+  },
+  "chicken-janchi-guksu": {
+    "file": "images/dishes/chicken-janchi-guksu.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Janchi guksu (noodle soup).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Janchi_guksu_(noodle_soup).jpg",
+    "license": "CC0",
+    "author": "daecheonnet",
+    "desc": "금속 그릇에 담긴 잔치국수. 가는 소면이 맑은 장국에 잠기고 위에 황백 지단 채·홍고추·김가루·대파·통깨가 올라가 있다.",
+    "credit": "사진: daecheonnet, CC0, Wikimedia Commons · ※ 예시 사진(닭가슴살 고명 없이 지단·김 고명으로 촬영)"
+  },
+  "jangeo-deopbap": {
+    "file": "images/dishes/jangeo-deopbap.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Jangeo-deopbap.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jangeo-deopbap.jpg",
+    "license": "CC0",
+    "author": "박진영",
+    "desc": "꽃무늬 사기 그릇에 담긴 장어덮밥. 노릇하게 구운 장어 토막이 윤기 나게 올라가고 송송 썬 대파·쪽파·통깨가 뿌려져 있다.",
+    "credit": "사진: 박진영, CC0, Wikimedia Commons"
+  },
+  "tofu-noodle-bibim-guksu": {
+    "file": "images/dishes/tofu-noodle-bibim-guksu.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Bibim-guksu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bibim-guksu.jpg",
+    "license": "CC0",
+    "author": "JeongHO Suh (daecheonnet)",
+    "desc": "흰 대접에 담긴 비빔국수. 가는 면에 붉은 양념이 골고루 배고 위에 오이·애호박 채와 통깨가 올라가 있다.",
+    "credit": "사진: JeongHO Suh (daecheonnet), CC0, Wikimedia Commons · ※ 예시 사진(밀 소면으로 촬영)"
   }
 }
