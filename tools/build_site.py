@@ -241,11 +241,14 @@ class Site:
                 continue
             author = c.get("author") or "Wikimedia Commons 기여자"
             page = c.get("page") or ""
+            lic = esc(c.get("license", ""))
+            if c.get("licenseUrl"):
+                lic = '<a href="%s" rel="noopener nofollow">%s</a>' % (esc(c["licenseUrl"]), lic)
             link = '<a href="%s" rel="noopener nofollow">원본 보기</a>' % esc(page) if page else ""
             rows.append(
                 '<li><img src="images/dishes/%s.webp" alt="" loading="lazy" width="120" height="80">'
                 '<div><b>%s</b> — %s<br><span>%s · %s</span><br>%s</div></li>'
-                % (esc(slug), esc(m["name"]), esc(c.get("license", "")), esc(c.get("source", "")),
+                % (esc(slug), esc(m["name"]), lic, esc(c.get("source", "")),
                    esc(author), link))
         count = len(rows)
         title = "요리 사진 출처 — 무료 라이선스 사진 %d장" % count
