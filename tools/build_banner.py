@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""식단연구소 공유 배너(images/og/main_v5.jpg, 1200×630) 생성.
+"""식단연구소 공유 배너(images/og/main_v6.jpg, 1200×630) 생성.
 
 승인된 배너 디자인(banner/v4.html)을 Pillow 로 같은 배치·색으로 그린다.
 
@@ -7,7 +7,10 @@
 남아 제목과 어긋나는 문제가 있어, 숫자를 아예 빼고 "맞춤 무료 식단"으로 고정했다.
 문구는 더 이상 인자로 받지 않는다(숫자가 다시 들어가지 않도록).
 
-    python3 tools/build_banner.py            # images/og/main_v5.jpg 로 저장
+2026-12-13: 출력 파일명을 main_v6.jpg 로 옮겼다. 그림은 v5와 같고,
+main_v5.jpg 는 이미 공유된 링크의 404 를 막기 위해 그대로 둔다.
+
+    python3 tools/build_banner.py            # images/og/main_v6.jpg 로 저장
 
 원본 캐릭터 이미지는 /workspace/downloads/blog_health_hand_profile.png 를 쓴다.
 """
@@ -19,7 +22,7 @@ import numpy as np
 FONT_DIR = "/workspace/fonts"
 PHOTO = "/workspace/downloads/blog_health_hand_profile.png"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "images", "og", "main_v5.jpg")
+OUT = os.path.join(ROOT, "images", "og", "main_v6.jpg")
 W, H = 1200, 630
 
 GREEN = (15, 157, 118)
