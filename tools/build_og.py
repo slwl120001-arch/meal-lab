@@ -89,7 +89,9 @@ def build(data=None, verbose=True):
     else:
         total += os.path.getsize(main_dst)
 
-    keep = {slug + ".jpg" for slug in ids} | {"main.jpg", "main_v2.jpg", "main_v3.jpg", "main_v4.jpg", "main_v5.jpg", "main_v6.jpg"}
+    # 메인 공유 배너(main.jpg·main_vN.jpg)는 바뀔 때마다 버전을 올려 쌓아 둔다 — 고아 삭제 대상이 아니다
+    keep = {slug + ".jpg" for slug in ids}
+    keep |= {f for f in os.listdir(OG_DIR) if f.startswith("main") and f.lower().endswith((".jpg", ".jpeg"))}
     removed = []
     for name in os.listdir(OG_DIR):
         if name.lower().endswith((".jpg", ".jpeg")) and name not in keep:

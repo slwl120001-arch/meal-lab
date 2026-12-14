@@ -1240,5 +1240,38 @@
     "author": "enow",
     "desc": "냄비에 담긴 홍합탕. 껍데기가 벌어져 주황색 홍합살이 보이고 맑은 국물이 잠겨 있다.",
     "credit": "사진: enow, CC0, Wikimedia Commons"
+  },
+  "chicken-grain-bowl": {
+    "file": "images/dishes/chicken-grain-bowl.jpg",
+    "source": "Pexels",
+    "title": "Healthy Grilled Chicken Bowl with Quinoa and Vegetables",
+    "page": "https://www.pexels.com/photo/34227769/",
+    "license": "Pexels License (free for commercial use, attribution not required)",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "author": "Novkov Visuals",
+    "desc": "검은 그릇에 곡물을 깔고 구운 닭가슴살 조각·채 썬 당근·잎채소를 올린 그레인볼.",
+    "credit": "사진: Novkov Visuals, Pexels"
+  },
+  "tofu-poke": {
+    "file": "images/dishes/tofu-poke.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Fried Tofu Poke Bowl (S) with kimchi sauce - Kitokito.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fried_Tofu_Poke_Bowl_(S)_with_kimchi_sauce_-_Kitokito.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Andy Li",
+    "desc": "크라프트 볼에 담긴 두부 포케. 구운 두부·아보카도·오이·에다마메·파프리카·미역에 김가루와 통깨를 올렸다.",
+    "credit": "사진: Andy Li, CC0, Wikimedia Commons"
+  },
+  "quinoa-warm-salad": {
+    "file": "images/dishes/quinoa-warm-salad.jpg",
+    "source": "Pexels",
+    "title": "Healthy Quinoa Salad with Chickpeas on Wooden Table",
+    "page": "https://www.pexels.com/photo/38499046/",
+    "license": "Pexels License (free for commercial use, attribution not required)",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "author": "Mohammed-Ali Hamadache",
+    "desc": "나무 테이블 위 흰 접시에 담긴 퀴노아 샐러드. 구운 병아리콩·페타 치즈·붉은 파프리카·애호박이 올라가 있다.",
+    "credit": "사진: Mohammed-Ali Hamadache, Pexels"
   }
 }

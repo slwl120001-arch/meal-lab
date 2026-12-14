@@ -1,6 +1,6 @@
 {
-  "version": "5.13.0",
-  "updated": "2026-12-13",
+  "version": "5.14.0",
+  "updated": "2026-12-14",
   "measure": {
     "tbspMl": 15.0,
     "tspMl": 5.0,
@@ -431,6 +431,27 @@
         "홍합국",
         "mussel soup",
         "honghap tang"
+      ],
+      [
+        "닭가슴살 그레인볼",
+        "그레인볼",
+        "건강 그레인볼",
+        "닭가슴살볼",
+        "grain bowl"
+      ],
+      [
+        "두부 포케",
+        "두부포케",
+        "포케",
+        "두부 샐러드 포케",
+        "tofu poke"
+      ],
+      [
+        "퀴노아 웜 샐러드",
+        "퀴노아샐러드",
+        "퀴노아 샐러드",
+        "퀴노아",
+        "quinoa salad"
       ]
     ],
     "note": "한글 초성(ㄷㅂ), 동의어(계란→달걀), 1글자 오타까지 찾습니다."
@@ -6976,6 +6997,449 @@
         "대두",
         "토마토",
         "닭고기"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "chicken-grain-bowl",
+      "ingredientId": "chicken",
+      "goalId": "diet",
+      "name": "닭가슴살 그레인볼",
+      "subtitle": "잡곡밥·병아리콩·구운 채소에 요거트 머스터드 드레싱, 20분 한 그릇",
+      "headline": "20분 421 kcal에 단백질 35.8g, 당류 7.9g 닭가슴살 그레인볼",
+      "time": "20분",
+      "level": "쉬움",
+      "tags": [
+        "high-protein",
+        "low-sugar",
+        "low-salt"
+      ],
+      "tools": [
+        "pan"
+      ],
+      "highlights": [
+        "닭가슴살 100g과 병아리콩 40g으로 단백질 35.8g — 잡곡밥 80g을 깔아도 421 kcal입니다.",
+        "그릭요거트 드레싱이라 마요네즈 2큰술(약 180 kcal)을 쓰지 않고 지방 10.0g으로 끝냅니다.",
+        "월요일에 한 번 만들면 이틀치 도시락이 되는, 밥·단백질·채소를 한 볼에 담은 구성입니다."
+      ],
+      "steps": [
+        {
+          "text": "애호박 40g·파프리카 30g·양파 20g은 1.5cm 깍둑으로, 방울토마토 30g은 반으로 썰고 시금치 30g은 씻어 물기를 뺍니다. 닭가슴살 100g은 두께를 반으로 갈라 간장 3ml와 후추로 밑간합니다.",
+          "timer": null
+        },
+        {
+          "text": "달군 팬에 올리브오일 2ml를 두르고 닭가슴살을 중불에서 앞뒤 3분씩, 속까지 하얗게 익도록 굽습니다. 익으면 도마에 옮겨 한 김 식힌 뒤 1.5cm로 썹니다.",
+          "timer": 180
+        },
+        {
+          "text": "같은 팬에 올리브오일 3ml를 두르고 애호박·파프리카·양파를 4분 볶다가 시금치를 넣어 1분만 더 볶아 숨을 죽입니다.",
+          "timer": 300
+        },
+        {
+          "text": "볼에 잡곡밥 80g을 깔고 병아리콩 40g, 구운 채소, 닭가슴살을 돌려 담습니다. 그릭요거트(무가당) 40g·홀그레인 머스터드 5g·레몬즙 5ml를 섞은 드레싱을 뿌리고 통깨 2g을 올립니다.",
+          "timer": null
+        }
+      ],
+      "tips": [
+        "421 kcal·단백질 35.8g·당류 7.9g·나트륨 약 319mg이에요. 닭가슴살 100g이 단백질 23.0g, 병아리콩 40g이 3.6g, 그릭요거트 40g이 3.6g을 보탭니다.",
+        "드레싱은 먹기 직전에 뿌리세요. 미리 버무려 두면 잡곡밥이 물기를 머금어 다음 날 불어요.",
+        "잡곡밥은 밥 기준 80g으로 잡았어요. 퀴노아밥이나 곤약잡곡밥으로 바꾸면 탄수화물을 30g 안쪽으로 낮출 수 있습니다."
+      ],
+      "swap": [
+        "닭가슴살 100g → 훈제 닭가슴살 80g: 굽는 시간이 줄고 나트륨이 약 180mg 늘어납니다.",
+        "그릭요거트(무가당) 40g → 두부 50g(으깬 것): 유제품을 빼고 싶을 때 쓰는 대체로, 열량이 약 19 kcal 늘어납니다.",
+        "병아리콩 40g → 렌틸콩 40g(삶은 것): 식감이 더 부드럽고 국물 요리에 잘 어울립니다."
+      ],
+      "faq": [
+        {
+          "q": "닭가슴살이 퍽퍽해져요.",
+          "a": "두께를 반으로 갈라 두면 앞뒤 3분씩 구해도 속까지 익어요. 불을 끄고 3분 그대로 두었다가 썰면 육즙이 덜 빠집니다."
+        },
+        {
+          "q": "아침에 미리 만들어 둘 수 있나요?",
+          "a": "드레싱만 따로 담아 두면 냉장 2일은 괜찮아요. 시금치는 먹기 직전에 올리면 색과 식감이 살아 있습니다."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 421 kcal, 단백질 35.8g, 지방 10.0g, 당류 7.9g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "VoGYRGU8EEI",
+        "channel": "타조엄마",
+        "title": "[포케] 닭가슴살 새우포케~완전 대박! 황금레시피 /#shorts #포케 #닭가슴살포케 #새우포케 #다이어트 #건강식",
+        "timestamps": []
+      },
+      "kit": [
+        "프라이팬",
+        "뒤집개",
+        "도마·칼",
+        "볼",
+        "숟가락",
+        "계량스푼",
+        "키친타월",
+        "밥그릇"
+      ],
+      "rescue": [
+        {
+          "situation": "닭가슴살 겉이 타고 속이 덜 익었을 때",
+          "fix": "불을 약불로 낮추고 물 2큰술을 넣어 뚜껑을 덮은 뒤 3분 더 익히세요. 두꺼운 부분을 갈라 핏물이 없으면 다 익은 것입니다."
+        },
+        {
+          "situation": "채소에서 물이 나와 볼이 질척할 때",
+          "fix": "구운 채소를 키친타월 위에 1분 펴 두어 물기를 뺀 뒤 담으세요. 잡곡밥은 따뜻할 때 깔아야 물이 스며들지 않습니다."
+        }
+      ],
+      "caution": [
+        "기름이 튈 수 있습니다 — 애호박과 파프리카는 물기를 닦은 뒤 넣고, 팬 손잡이는 안쪽으로 돌려 두세요.",
+        "생닭을 만진 칼과 도마는 채소를 만지기 전에 씻으세요 — 채소를 먼저 썰고 닭을 마지막에 손질하면 번거로움이 줄어듭니다."
+      ],
+      "youtubeId": "VoGYRGU8EEI",
+      "youtubeChannel": "타조엄마",
+      "mealkit": {
+        "name": "닭가슴살 그레인볼 세트",
+        "desc": "닭가슴살 100g + 병아리콩·잡곡밥·채소",
+        "visual": "🥗",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/chicken-grain-bowl.webp",
+        "alt": "구운 닭가슴살과 채소, 곡물을 한 볼에 담은 그레인볼"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "채소 깍둑 썰고 닭가슴살 밑간하기"
+        },
+        {
+          "src": "images/steps/shared/sear.webp",
+          "alt": "닭가슴살 앞뒤로 굽기"
+        },
+        {
+          "src": "images/steps/shared/stirfry.webp",
+          "alt": "애호박·파프리카·양파 볶고 시금치 넣기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "잡곡밥 위에 재료 돌려 담고 드레싱 뿌리기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "닭가슴살",
+          "role": "주재료",
+          "baseAmount": 100,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍗",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "닭가슴살 600g 1팩",
+          "pack": {
+            "text": "닭가슴살 600g 1팩",
+            "qty": 600.0,
+            "unit": "g",
+            "qtyText": "600g",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(600g)"
+          }
+        },
+        {
+          "name": "잡곡밥",
+          "role": "주재료",
+          "baseAmount": 80,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%9E%A1%EA%B3%A1%EB%B0%A5&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "잡곡 1kg",
+          "pack": {
+            "text": "잡곡 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "병아리콩",
+          "role": "주재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🫘",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%B3%91%EC%95%84%EB%A6%AC%EC%BD%A9&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "병아리콩 1봉",
+          "pack": {
+            "text": "병아리콩 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "애호박",
+          "role": "부재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "애호박 1개",
+          "pack": {
+            "text": "애호박 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "파프리카",
+          "role": "부재료",
+          "baseAmount": 30,
+          "unit": "g",
+          "measure": null,
+          "visual": "🫑",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "파프리카 1개",
+          "pack": {
+            "text": "파프리카 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "방울토마토",
+          "role": "부재료",
+          "baseAmount": 30,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "방울토마토 1팩",
+          "pack": {
+            "text": "방울토마토 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "시금치",
+          "role": "부재료",
+          "baseAmount": 30,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥬",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "시금치 1단",
+          "pack": {
+            "text": "시금치 1단",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "단",
+            "label": "1단"
+          }
+        },
+        {
+          "name": "양파",
+          "role": "부재료",
+          "baseAmount": 20,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양파 1개",
+          "pack": {
+            "text": "양파 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "그릭요거트(무가당)",
+          "role": "주재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥣",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%AC%B4%EA%B0%80%EB%8B%B9%20%EA%B7%B8%EB%A6%AD%EC%9A%94%EA%B1%B0%ED%8A%B8&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "무가당 그릭요거트 1통",
+          "pack": {
+            "text": "무가당 그릭요거트 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "홀그레인 머스터드",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧂",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "홀그레인 머스터드 1병",
+          "pack": {
+            "text": "홀그레인 머스터드 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "레몬즙",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🍋",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "레몬 1팩",
+          "pack": {
+            "text": "레몬 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "간장",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "ml",
+          "measure": "약 ⅔작은술",
+          "visual": "🫗",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양조간장 1병",
+          "pack": {
+            "text": "양조간장 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "올리브오일",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🫒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "올리브오일 1병",
+          "pack": {
+            "text": "올리브오일 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "통깨",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "⅔작은술",
+          "visual": "⚪",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통깨 1봉",
+          "pack": {
+            "text": "통깨 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 421,
+        "protein": 35.8,
+        "fat": 10.0,
+        "carb": 46.7,
+        "sugar": 7.9
+      },
+      "allergens": [
+        "대두",
+        "우유",
+        "참깨",
+        "토마토",
+        "닭고기",
+        "겨자"
       ],
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },
@@ -28731,6 +29195,465 @@
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },
     {
+      "id": "tofu-poke",
+      "ingredientId": "soy",
+      "goalId": "diet",
+      "name": "두부 포케",
+      "subtitle": "구운 두부에 아보카도·미역을 올린 20분 저탄수 한 그릇",
+      "headline": "20분 369 kcal에 단백질 24.9g, 탄수화물 27.3g 두부 포케",
+      "time": "20분",
+      "level": "쉬움",
+      "tags": [
+        "high-protein",
+        "low-sugar",
+        "low-salt"
+      ],
+      "tools": [
+        "pan"
+      ],
+      "highlights": [
+        "두부 200g으로 단백질 24.9g — 밥은 40g만 깔아 탄수화물 27.3g, 당류 3.7g입니다.",
+        "들기름·간장·식초 드레싱에 알룰로스를 써서 마요네즈 포케 소스보다 당류를 5g 이상 줄였습니다.",
+        "두부를 팬에 노릇하게 구워 넣어, 생두부 특유의 물기 없이 포케 특유의 고소함을 냅니다."
+      ],
+      "steps": [
+        {
+          "text": "두부(부침용) 200g은 키친타월로 물기를 꼭 누른 뒤 2cm 깍둑으로 썹니다. 오이 40g은 반달, 아보카도 30g은 1cm로 썰고 청양고추 3g은 어슷 썹니다.",
+          "timer": null
+        },
+        {
+          "text": "달군 팬에 올리브오일 없이 두부를 넣고 중불에서 4분, 뒤집어 3분 더 구워 겉면을 노릇하게 만듭니다.",
+          "timer": 420
+        },
+        {
+          "text": "볼에 간장 5ml·들기름 2ml·식초 4ml·다진 마늘 2g·알룰로스 2g·청양고추를 넣고 섞어 드레싱을 만듭니다.",
+          "timer": null
+        },
+        {
+          "text": "그릇에 잡곡밥 40g을 깔고 두부·오이·아보카도·에다마메 25g·파프리카 30g·미역(불린) 20g을 돌려 담습니다. 김가루 1g과 통깨 2g을 뿌리고 드레싱을 곁들입니다.",
+          "timer": null
+        }
+      ],
+      "tips": [
+        "369 kcal·단백질 24.9g·탄수화물 27.3g·당류 3.7g·나트륨 약 324mg이에요. 두부 200g이 단백질 18.0g, 에다마메 25g이 3.0g을 보탭니다.",
+        "두부는 물기를 빼야 팬에 달라붙지 않고 기름 없이도 노릇하게 구워져요. 키친타월로 30초만 눌러 주세요.",
+        "드레싱은 먹기 직전에 뿌리세요. 미역과 오이에서 물이 나와 포케가 질척해지는 것을 막아 줍니다."
+      ],
+      "swap": [
+        "두부(부침용) 200g → 순두부 250g: 부드러워지지만 물기가 많아 드레싱을 따로 담아야 하고, 열량은 약 53 kcal 낮습니다.",
+        "잡곡밥 40g → 곤약밥 100g: 탄수화물이 약 20g 줄고 열량도 30 kcal 안팎 내려갑니다.",
+        "아보카도 30g → 삶은 달걀 1/2개: 지방이 약 2g 줄고 단백질이 2.6g 늘어납니다."
+      ],
+      "faq": [
+        {
+          "q": "두부가 부서져요.",
+          "a": "부침용(단단한) 두부를 쓰고, 뒤집을 때 뒤집개를 넓게 대고 한 번에 뒤집으세요. 부서진 조각은 그대로 담아도 맛은 같습니다."
+        },
+        {
+          "q": "아보카도가 갈변하지 않게 하려면?",
+          "a": "썬 뒤 레몬즙 1작은술을 살짝 발라 두세요. 드레싱의 식초도 갈변을 늦춰 줍니다."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 369 kcal, 단백질 24.9g, 지방 19.3g, 당류 3.7g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "A9HA_wHzmgI",
+        "channel": "Seonkyoung Longest",
+        "title": "Tofu Poke Bowl: Healthy Poke with Tofu Recipe at Home",
+        "timestamps": []
+      },
+      "kit": [
+        "프라이팬",
+        "뒤집개",
+        "도마·칼",
+        "볼",
+        "숟가락",
+        "계량스푼",
+        "키친타월",
+        "밥그릇"
+      ],
+      "rescue": [
+        {
+          "situation": "두부가 팬에 달라붙을 때",
+          "fix": "불을 약불로 낮추고 1분 기다린 뒤 뒤집개로 밀어 떼어내세요. 물기가 남아 있으면 다시 키친타월로 눌러 구우면 붙지 않습니다."
+        },
+        {
+          "situation": "간이 세졌을 때",
+          "fix": "간장을 더 넣지 말고 잡곡밥 20g이나 오이 30g을 더해 간을 나눠 드세요. 드레싱은 곁들여 찍어 먹으면 섭취량을 조절할 수 있습니다."
+        }
+      ],
+      "caution": [
+        "구운 두부는 속이 뜨겁습니다 — 한입 크기로 썰어 30초 식힌 뒤 드세요.",
+        "미역(불린)은 물기를 꼭 짜야 드레싱이 묽어지지 않습니다 — 손으로 3번 눌러 물을 빼세요."
+      ],
+      "youtubeId": "A9HA_wHzmgI",
+      "youtubeChannel": "Seonkyoung Longest",
+      "mealkit": {
+        "name": "두부 포케 세트",
+        "desc": "부침용 두부 200g + 아보카도·미역·잡곡밥",
+        "visual": "🍱",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/tofu-poke.webp",
+        "alt": "구운 두부와 아보카도·오이·에다마메를 담은 두부 포케"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "두부 물기 빼고 오이·아보카도 썰기"
+        },
+        {
+          "src": "images/steps/shared/sear.webp",
+          "alt": "기름 없이 두부 노릇하게 굽기"
+        },
+        {
+          "src": "images/steps/shared/season.webp",
+          "alt": "들기름·간장 드레싱 섞기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "밥 위에 두부·채소 돌려 담고 드레싱 곁들이기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "두부(부침용)",
+          "role": "주재료",
+          "baseAmount": 200,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧊",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%B6%80%EC%B9%A8%EC%9A%A9%20%EB%91%90%EB%B6%80&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "부침용 두부 1모",
+          "pack": {
+            "text": "부침용 두부 1모",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "모",
+            "label": "1모"
+          }
+        },
+        {
+          "name": "잡곡밥",
+          "role": "주재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%9E%A1%EA%B3%A1%EB%B0%A5&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "잡곡 1kg",
+          "pack": {
+            "text": "잡곡 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "오이",
+          "role": "부재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "오이 5입 1봉",
+          "pack": {
+            "text": "오이 5입 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "아보카도",
+          "role": "부재료",
+          "baseAmount": 30,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥑",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "아보카도 1개",
+          "pack": {
+            "text": "아보카도 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "에다마메",
+          "role": "주재료",
+          "baseAmount": 25,
+          "unit": "g",
+          "measure": null,
+          "visual": "🫛",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%97%90%EB%8B%A4%EB%A7%88%EB%A9%94&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "냉동 에다마메 1봉",
+          "pack": {
+            "text": "냉동 에다마메 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "파프리카",
+          "role": "부재료",
+          "baseAmount": 30,
+          "unit": "g",
+          "measure": null,
+          "visual": "🫑",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "파프리카 1개",
+          "pack": {
+            "text": "파프리카 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "미역(불린)",
+          "role": "부재료",
+          "baseAmount": 20,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌊",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "건미역 1봉",
+          "pack": {
+            "text": "건미역 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "김가루",
+          "role": "부재료",
+          "baseAmount": 1,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌿",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "김가루 1봉",
+          "pack": {
+            "text": "김가루 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "간장",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🫗",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양조간장 1병",
+          "pack": {
+            "text": "양조간장 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "들기름",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "ml",
+          "measure": "약 ⅓작은술",
+          "visual": "🧴",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "들기름 1병",
+          "pack": {
+            "text": "들기름 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "식초",
+          "role": "양념",
+          "baseAmount": 4,
+          "unit": "ml",
+          "measure": "약 ¾작은술",
+          "visual": "🍶",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "사과식초 1병",
+          "pack": {
+            "text": "사과식초 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "알룰로스",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍯",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "알룰로스 1병",
+          "pack": {
+            "text": "알룰로스 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "다진 마늘",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "약 ⅓작은술",
+          "visual": "🧄",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "다진 마늘 1통",
+          "pack": {
+            "text": "다진 마늘 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "청양고추",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌶️",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "청양고추 1봉",
+          "pack": {
+            "text": "청양고추 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "통깨",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "⅔작은술",
+          "visual": "⚪",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통깨 1봉",
+          "pack": {
+            "text": "통깨 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 369,
+        "protein": 24.9,
+        "fat": 19.3,
+        "carb": 27.3,
+        "sugar": 3.7
+      },
+      "allergens": [
+        "대두",
+        "참깨"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
       "id": "greek-yogurt-bowl",
       "ingredientId": "yogurt",
       "goalId": "health",
@@ -37020,6 +37943,385 @@
       },
       "allergens": [
         "우유"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "quinoa-warm-salad",
+      "ingredientId": "veg",
+      "goalId": "health",
+      "name": "퀴노아 웜 샐러드",
+      "subtitle": "구운 병아리콩·채소를 따뜻한 퀴노아에 버무린 25분 샐러드",
+      "headline": "25분 447 kcal에 단백질 18.4g, 당류 7.6g 퀴노아 웜 샐러드",
+      "time": "25분",
+      "level": "쉬움",
+      "tags": [
+        "low-sugar",
+        "low-salt"
+      ],
+      "tools": [
+        "pan"
+      ],
+      "highlights": [
+        "퀴노아 50g과 병아리콩 70g으로 식이섬유와 식물성 단백질 18.4g을 한 접시에 담았습니다.",
+        "따뜻할 때 버무려 겨울에도 차갑지 않게 먹는 웜 샐러드 — 당류 7.6g, 나트륨 약 328mg입니다.",
+        "팬 하나로 퀴노아를 삶고 채소를 굽는 25분 구성이라 오븐이 없어도 됩니다."
+      ],
+      "steps": [
+        {
+          "text": "퀴노아 50g은 고운 체에 밭쳐 흐르는 물에 3번 헹굽니다. 파프리카 40g·애호박 40g은 1.5cm 깍둑, 방울토마토 50g은 반으로 썰고 병아리콩 70g은 체에 밭쳐 물기를 뺍니다.",
+          "timer": null
+        },
+        {
+          "text": "냄비에 퀴노아와 물 100ml를 넣고 센 불에서 끓이다가 끓어오르면 약불로 줄여 뚜껑을 덮고 10분 익힙니다. 불을 끄고 5분 뜸을 들인 뒤 포크로 풀어 둡니다.",
+          "timer": 600
+        },
+        {
+          "text": "팬에 올리브오일 3ml를 두르고 병아리콩·애호박·파프리카를 중불에서 5분 굽다가 방울토마토를 넣어 1분 더 굽습니다.",
+          "timer": 360
+        },
+        {
+          "text": "볼에 뜨거운 퀴노아와 구운 채소, 시금치 30g, 페타 치즈 20g을 넣고 올리브오일 3ml·레몬즙 7ml·다진 마늘 2g·소금 0.3g·후추를 섞어 버무립니다.",
+          "timer": null
+        }
+      ],
+      "tips": [
+        "447 kcal·단백질 18.4g·당류 7.6g·나트륨 약 328mg이에요. 페타 치즈 20g이 지방 4.3g과 나트륨 184mg을 차지하니, 저염으로 가려면 10g으로 줄이세요.",
+        "퀴노아는 씻어서 사포닌을 빼야 쓴맛이 없어요. 알갱이에 하얀 눈이 터지고 투명해지면 다 익은 것입니다.",
+        "뜨거울 때 버무려야 채소에 드레싱이 배어요. 완전히 식힌 뒤 버무리면 맛이 밋밋해집니다."
+      ],
+      "swap": [
+        "병아리콩 70g → 렌틸콩 70g(삶은 것): 식감이 더 부드럽고 씹기 편합니다.",
+        "페타 치즈 20g → 리코타 치즈 25g: 나트륨이 약 160mg 줄고 담백해집니다.",
+        "퀴노아 50g → 현미 50g(생): 익는 시간이 20분으로 늘지만 식감이 더 쫄깃합니다."
+      ],
+      "faq": [
+        {
+          "q": "차갑게 먹어도 되나요?",
+          "a": "네. 한 김 식힌 뒤 냉장고에 1시간 두면 다음 날 도시락으로도 좋아요. 다만 드레싱은 먹기 직전에 섞으세요."
+        },
+        {
+          "q": "퀴노아가 자꾸 눌어붙어요.",
+          "a": "불을 약불로 줄이고 뚜껑을 덮은 채 익히세요. 물이 다 졸았는데 알갱이가 딱딱하면 물 30ml를 더 넣고 3분 더 익힙니다."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 447 kcal, 단백질 18.4g, 지방 15.6g, 당류 7.6g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "ClfiXlg7bqg",
+        "channel": "우리의식탁 W TABLE",
+        "title": "슈퍼곡물 퀴노아는 꼭 이렇게 드셔보세요❗#퀴노아샐러드 레시피 대공개❗",
+        "timestamps": []
+      },
+      "kit": [
+        "냄비",
+        "국자",
+        "프라이팬",
+        "뒤집개",
+        "도마·칼",
+        "볼",
+        "숟가락",
+        "계량스푼"
+      ],
+      "rescue": [
+        {
+          "situation": "퀴노아가 질척할 때",
+          "fix": "뜸을 들인 뒤 뚜껑을 열고 약불에서 1분 더 두어 수분을 날리세요. 그래도 질면 체에 밭쳐 물기를 빼고 버무립니다."
+        },
+        {
+          "situation": "간이 싱거울 때",
+          "fix": "소금 대신 레몬즙 2ml와 후추를 더하세요. 페타 치즈를 5g 더 부수어 올리면 나트륨을 46mg만 늘리고 간을 맞출 수 있습니다."
+        }
+      ],
+      "caution": [
+        "퀴노아를 삶을 때 거품이 올라 냄비가 넘칠 수 있습니다 — 뚜껑을 반만 덮고 3분마다 확인하세요.",
+        "팬에 구운 방울토마토는 속이 뜨겁습니다 — 반으로 썬 면을 위로 두고 1분 식힌 뒤 드세요."
+      ],
+      "youtubeId": "ClfiXlg7bqg",
+      "youtubeChannel": "우리의식탁 W TABLE",
+      "mealkit": {
+        "name": "퀴노아 웜 샐러드 세트",
+        "desc": "퀴노아 50g + 병아리콩·채소·페타 치즈",
+        "visual": "🌾",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/quinoa-warm-salad.webp",
+        "alt": "퀴노아에 구운 병아리콩·파프리카·페타 치즈를 올린 웜 샐러드"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "퀴노아 씻고 채소 깍둑 썰기"
+        },
+        {
+          "src": "images/steps/shared/boil.webp",
+          "alt": "퀴노아 10분 삶고 5분 뜸 들이기"
+        },
+        {
+          "src": "images/steps/shared/stirfry.webp",
+          "alt": "병아리콩·애호박·파프리카 굽기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "뜨거울 때 페타 치즈와 드레싱 버무리기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "퀴노아",
+          "role": "주재료",
+          "baseAmount": 50,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌾",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "퀴노아 500g",
+          "pack": {
+            "text": "퀴노아 500g",
+            "qty": 500.0,
+            "unit": "g",
+            "qtyText": "500g",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(500g)"
+          }
+        },
+        {
+          "name": "병아리콩",
+          "role": "주재료",
+          "baseAmount": 70,
+          "unit": "g",
+          "measure": null,
+          "visual": "🫘",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%B3%91%EC%95%84%EB%A6%AC%EC%BD%A9&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "병아리콩 1봉",
+          "pack": {
+            "text": "병아리콩 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "파프리카",
+          "role": "부재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🫑",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "파프리카 1개",
+          "pack": {
+            "text": "파프리카 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "애호박",
+          "role": "부재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "애호박 1개",
+          "pack": {
+            "text": "애호박 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "방울토마토",
+          "role": "부재료",
+          "baseAmount": 50,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "방울토마토 1팩",
+          "pack": {
+            "text": "방울토마토 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "시금치",
+          "role": "부재료",
+          "baseAmount": 30,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥬",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "시금치 1단",
+          "pack": {
+            "text": "시금치 1단",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "단",
+            "label": "1단"
+          }
+        },
+        {
+          "name": "페타 치즈",
+          "role": "부재료",
+          "baseAmount": 20,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧀",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "페타 치즈 200g",
+          "pack": {
+            "text": "페타 치즈 200g",
+            "qty": 200.0,
+            "unit": "g",
+            "qtyText": "200g",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(200g)"
+          }
+        },
+        {
+          "name": "올리브오일",
+          "role": "양념",
+          "baseAmount": 6,
+          "unit": "ml",
+          "measure": "약 1¼작은술",
+          "visual": "🫒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "올리브오일 1병",
+          "pack": {
+            "text": "올리브오일 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "레몬즙",
+          "role": "양념",
+          "baseAmount": 7,
+          "unit": "ml",
+          "measure": "약 1⅓작은술",
+          "visual": "🍋",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "레몬 1팩",
+          "pack": {
+            "text": "레몬 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "다진 마늘",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "약 ⅓작은술",
+          "visual": "🧄",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "다진 마늘 1통",
+          "pack": {
+            "text": "다진 마늘 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "소금",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "🧂",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "천일염",
+          "pack": {
+            "text": "천일염",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "천일염"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 447,
+        "protein": 18.4,
+        "fat": 15.6,
+        "carb": 59.9,
+        "sugar": 7.6
+      },
+      "allergens": [
+        "대두",
+        "우유",
+        "토마토"
       ],
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },

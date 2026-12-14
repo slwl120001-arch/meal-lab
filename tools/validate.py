@@ -490,14 +490,14 @@ def validate_images(d):
     check("폴더 images/og", os.path.isdir(og_dir))
     ogs = {f for f in os.listdir(og_dir) if f.lower().endswith(".jpg")} if os.path.isdir(og_dir) else set()
     ref_og = {os.path.basename(m["image"]["src"]).rsplit(".", 1)[0] + ".jpg"
-              for m in d["meals"] if m.get("image")} | {"main.jpg", "main_v2.jpg", "main_v3.jpg", "main_v4.jpg", "main_v5.jpg", "main_v6.jpg"}
+              for m in d["meals"] if m.get("image")} | {"main.jpg", "main_v2.jpg", "main_v3.jpg", "main_v4.jpg", "main_v5.jpg", "main_v6.jpg", "main_v7.jpg"}
     check("OG 썸네일 참조=파일 %d장" % len(ref_og), ref_og == ogs,
           "%s / %s" % (sorted(ref_og - ogs)[:5], sorted(ogs - ref_og)[:5]))
     og_total = 0
     bad_og, big_og = [], []
     for name in sorted(ogs):
-        if name in ("main_v2.jpg", "main_v3.jpg", "main_v4.jpg", "main_v5.jpg", "main_v6.jpg"):
-            continue  # 메인 배너는 1200×630 로 따로 검사한다
+        if name.startswith("main"):
+            continue  # 메인 배너(main.jpg·main_vN.jpg)는 1200×630 로 따로 검사한다
         p = os.path.join(og_dir, name)
         og_total += os.path.getsize(p)
         if os.path.getsize(p) > 48 * 1024:
@@ -510,13 +510,16 @@ def validate_images(d):
             bad_og.append((name, str(exc)[:40]))
     check("OG 썸네일 JPEG 600×400", not bad_og, str(bad_og[:5]))
     check("OG 장당 48KB 이하", not big_og, str(big_og[:5]))
-    banner_path = os.path.join(og_dir, "main_v6.jpg")
+    banner_path = os.path.join(og_dir, "main_v7.jpg")
     banner_ok = False
     if os.path.isfile(banner_path):
         with Image.open(banner_path) as im:
             banner_ok = (im.format == "JPEG" and im.size == (1200, 630)
                          and os.path.getsize(banner_path) <= 200 * 1024)
-    check("메인 배너 main_v6.jpg(숫자 없는 공유 배너) 1200×630 JPEG 200KB 이하", banner_ok)
+    check("메인 배너 main_v7.jpg(숫자 없는 공유 배너) 1200×630 JPEG 200KB 이하", banner_ok)
+    check("main.jpg = 최신 배너(main_v7.jpg) 같은 파일",
+          os.path.isfile(os.path.join(og_dir, "main.jpg"))
+          and open(os.path.join(og_dir, "main.jpg"), "rb").read() == open(banner_path, "rb").read())
     total += og_total
     # 2026-12-10: 레시피 127→130종으로 대표 사진 3장 + OG 3장이 늘어 9MB를 넘었다.
     # 사진은 실사 원본 화질을 지키는 편이 좋아 화질을 낮추는 대신 총용량 상한을 11MB로 올렸다.
@@ -727,7 +730,7 @@ def validate_pages(d):
     check("index.description", 'name="description"' in html)
     check("index.og", 'property="og:title"' in html and 'property="og:image"' in html)
     og_m = re.search(r'og:image" content="([^"]+)"', html)
-    check("index.og:image 메인 JPEG", bool(og_m) and og_m.group(1).endswith("/images/og/main_v6.jpg"),
+    check("index.og:image 메인 JPEG", bool(og_m) and og_m.group(1).endswith("/images/og/main_v7.jpg"),
           og_m.group(1) if og_m else "")
     check("index.og:image 파일 존재", bool(og_m) and os.path.isfile(
         os.path.join(ROOT, og_m.group(1)[len(base) + 1:])) if og_m else False, og_m.group(1) if og_m else "")
@@ -735,7 +738,7 @@ def validate_pages(d):
         'property="og:image:type" content="image/jpeg"',
         'property="og:image:width" content="1200"',
         'property="og:image:height" content="630"']))
-    check("index.twitter:image", 'name="twitter:image" content="' in html and "/images/og/main_v6.jpg" in html)
+    check("index.twitter:image", 'name="twitter:image" content="' in html and "/images/og/main_v7.jpg" in html)
     check("index JSON-LD", "WebSite" in html and jsonld_blocks(html))
     check("index 카탈로그 마커", "<!-- catalog:start -->" in html and "<!-- catalog:end -->" in html)
     check("index 필터 컨테이너", all(('id="%s"' % i) in html for i in
