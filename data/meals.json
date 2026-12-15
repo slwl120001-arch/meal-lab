@@ -1,6 +1,6 @@
 {
-  "version": "5.14.0",
-  "updated": "2026-12-14",
+  "version": "5.15.0",
+  "updated": "2026-12-15",
   "measure": {
     "tbspMl": 15.0,
     "tspMl": 5.0,
@@ -452,6 +452,29 @@
         "퀴노아 샐러드",
         "퀴노아",
         "quinoa salad"
+      ],
+      [
+        "전자레인지 새우 볶음밥",
+        "새우볶음밥",
+        "전자레인지 볶음밥",
+        "새우 계란 볶음밥",
+        "shrimp fried rice"
+      ],
+      [
+        "관자 버터구이",
+        "관자버터구이",
+        "관자구이",
+        "가리비관자",
+        "에어프라이어 관자",
+        "scallop butter grill"
+      ],
+      [
+        "삼치 구이",
+        "삼치구이",
+        "삼치 굽는법",
+        "에어프라이어 삼치",
+        "삼치 버터구이",
+        "grilled spanish mackerel"
       ]
     ],
     "note": "한글 초성(ㄷㅂ), 동의어(계란→달걀), 1글자 오타까지 찾습니다."
@@ -16514,6 +16537,285 @@
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },
     {
+      "id": "samchi-gui",
+      "ingredientId": "fish",
+      "goalId": "health",
+      "name": "삼치 구이",
+      "subtitle": "12월 제철 삼치에 버터를 끼워 에어프라이어 10분, 밥 한 공기와 먹는 생선구이",
+      "headline": "10분 478 kcal에 단백질 35.9g, 나트륨 약 250mg 삼치 구이",
+      "time": "10분",
+      "level": "쉬움",
+      "tags": [
+        "high-protein",
+        "low-salt",
+        "ten-min"
+      ],
+      "tools": [
+        "airfryer"
+      ],
+      "highlights": [
+        "삼치 150g과 밥 한 공기로 단백질 35.9g — 등푸른생선의 지방 14.1g까지 함께 채운 한 상입니다.",
+        "소금은 0.3g만. 나트륨 약 250mg으로 저염 기준(600mg 이하)에 넉넉히 들어갑니다.",
+        "칼집에 얇게 썬 버터를 끼워 굽는 방식이라 기름을 따로 두르지 않아도 겉이 노릇하고 속이 촉촉합니다."
+      ],
+      "steps": [
+        {
+          "text": "삼치 150g은 흐르는 물에 살짝 헹궈 키친타월로 물기를 꼭 닦고, 껍질 쪽에 2cm 간격으로 칼집을 냅니다. 레몬은 반달로 썰어 둡니다.",
+          "timer": null
+        },
+        {
+          "text": "칼집 사이에 얇게 썬 버터 5g을 끼워 넣고 소금 0.3g과 후추를 앞뒤로 뿌려 1분 30초 둡니다.",
+          "timer": 90
+        },
+        {
+          "text": "에어프라이어 바스켓에 종이호일을 깔고 삼치를 껍질이 위로 가게 놓아 200도에서 5분 굽습니다.",
+          "timer": 300
+        },
+        {
+          "text": "뒤집어 레몬 2조각을 올리고 2분 더 구운 뒤, 따뜻한 잡곡밥 150g과 함께 담고 통깨 2g을 뿌립니다.",
+          "timer": 120
+        }
+      ],
+      "tips": [
+        "478 kcal·단백질 35.9g·지방 14.1g·나트륨 약 250mg이에요. 삼치 150g이 단백질 30.2g, 등푸른생선 지방을 함께 냅니다.",
+        "비린내가 신경 쓰이면 굽기 전에 쌀뜨물에 10분 담갔다가 물기를 닦으세요. 조리 시간에 넣지 않아도 되는 준비입니다.",
+        "껍질이 위로 가게 넣으면 기름이 아래로 흘러 바스켓이 덜 지저분해지고 살이 촉촉하게 익습니다."
+      ],
+      "swap": [
+        "삼치 150g → 고등어 120g(토막): 지방이 약 14g 늘고 열량은 약 98 kcal 올라갑니다.",
+        "버터 5g → 올리브오일 5ml: 유제품을 뺄 수 있고 열량은 약 8 kcal 늘어납니다.",
+        "잡곡밥 150g → 잡곡밥 100g: 약 75 kcal 줄어 403 kcal이 되고, 단백질은 그대로입니다."
+      ],
+      "faq": [
+        {
+          "q": "냉동 삼치는 어떻게 준비하나요?",
+          "a": "전날 냉장실로 옮겨 해동하면 살이 덜 부서져요. 급하면 비닐봉지에 넣어 찬물에 20분 담그고, 물기를 완전히 닦은 뒤 굽습니다."
+        },
+        {
+          "q": "다른 생선으로 바꿔도 되나요?",
+          "a": "됩니다. 갈치·고등어·대구 토막 모두 같은 방법으로 200도에서 앞뒤 5분+2분이면 익어요. 두께가 2cm를 넘으면 1분씩 더하세요."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 478 kcal, 단백질 35.9g, 지방 14.1g, 당류 0.7g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "GlUQ6FXQdLk",
+        "channel": "알토란 - 집밥 레시피",
+        "title": "[레시피] 등푸른 제철 생선, 세 가지 대삼치요리",
+        "timestamps": []
+      },
+      "kit": [
+        "에어프라이어",
+        "종이호일",
+        "집게",
+        "도마·칼",
+        "계량스푼",
+        "키친타월",
+        "밥그릇"
+      ],
+      "rescue": [
+        {
+          "situation": "겉은 노릇한데 속이 덜 익었을 때",
+          "fix": "온도를 180도로 낮추고 2분 더 구우세요. 두꺼운 부분에 젓가락을 넣어 저항 없이 들어가면 다 익은 것입니다."
+        },
+        {
+          "situation": "껍질이 종이호일에 붙어 찢어질 때",
+          "fix": "뜨거울 때 뒤집지 말고 1분 식힌 뒤 뒤집개를 넓게 대고 한 번에 뒤집으세요. 살이 부서졌다면 그대로 담아도 맛은 같습니다."
+        }
+      ],
+      "caution": [
+        "생선 껍질에 기름이 튀며 달라붙습니다 — 종이호일을 깔고, 뒤집을 때는 반드시 뒤집개를 쓰세요.",
+        "속에서 뜨거운 김이 나옵니다 — 젓가락으로 가른 뒤 1분 식혀 드세요."
+      ],
+      "youtubeId": "GlUQ6FXQdLk",
+      "youtubeChannel": "알토란 - 집밥 레시피",
+      "mealkit": {
+        "name": "삼치 구이 세트",
+        "desc": "1인분 478 kcal · 단백질 35.9g 구성",
+        "visual": "🐟",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/samchi-gui.webp",
+        "alt": "칼집 낸 생선구이 두 토막과 젓가락, 앞에 밥 한 그릇"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "삼치 물기 닦고 껍질에 칼집 내기"
+        },
+        {
+          "src": "images/steps/shared/season.webp",
+          "alt": "칼집에 버터 끼우고 소금·후추 간하기"
+        },
+        {
+          "src": "images/steps/shared/airfryer.webp",
+          "alt": "200도 에어프라이어에 삼치 굽기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "뒤집어 레몬 올리고 밥과 담기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "삼치",
+          "role": "주재료",
+          "baseAmount": 150,
+          "unit": "g",
+          "measure": null,
+          "visual": "🐟",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "손질 삼치 1팩",
+          "pack": {
+            "text": "손질 삼치 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "잡곡밥",
+          "role": "주재료",
+          "baseAmount": 150,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%9E%A1%EA%B3%A1%EB%B0%A5&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "잡곡 1kg",
+          "pack": {
+            "text": "잡곡 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "버터",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧈",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "가염버터 1개",
+          "pack": {
+            "text": "가염버터 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "레몬",
+          "role": "양념",
+          "baseAmount": 10,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍋",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "레몬 1팩",
+          "pack": {
+            "text": "레몬 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "통깨",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "⅔작은술",
+          "visual": "⚪",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통깨 1봉",
+          "pack": {
+            "text": "통깨 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "소금",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "🧂",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "천일염",
+          "pack": {
+            "text": "천일염",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "천일염"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 478,
+        "protein": 35.9,
+        "fat": 14.1,
+        "carb": 49.4,
+        "sugar": 0.7
+      },
+      "allergens": [
+        "우유",
+        "생선",
+        "참깨"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
       "id": "cod-steam",
       "ingredientId": "fish",
       "goalId": "diet",
@@ -19868,6 +20170,728 @@
       "allergens": [
         "대두",
         "참깨",
+        "조개류"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "microwave-shrimp-fried-rice",
+      "ingredientId": "fish",
+      "goalId": "diet",
+      "name": "전자레인지 새우 볶음밥",
+      "subtitle": "불 없이 전자레인지 10분, 새우·달걀·채소를 한 그릇에 볶아낸 볶음밥",
+      "headline": "10분 412 kcal에 단백질 31.2g, 당류 3.6g 전자레인지 새우 볶음밥",
+      "time": "10분",
+      "level": "쉬움",
+      "tags": [
+        "high-protein",
+        "low-sugar",
+        "ten-min"
+      ],
+      "tools": [
+        "microwave"
+      ],
+      "highlights": [
+        "새우 100g과 달걀 1개로 단백질 31.2g — 기름은 참기름 3ml만 써서 412 kcal에 맞췄습니다.",
+        "팬을 꺼내지 않고 전자레인지 4분 + 1분 30초. 설거지는 그릇 하나로 끝납니다.",
+        "간장 4ml로 간을 해 나트륨 약 560mg — 볶음밥 소스(굴소스 1큰술 기준 약 900mg)를 쓰지 않았습니다."
+      ],
+      "steps": [
+        {
+          "text": "양배추 40g·당근 20g은 5mm로 다지고 대파 15g은 송송 썹니다. 냉동 새우 100g은 찬물에 2분 담가 해동한 뒤 키친타월로 물기를 닦습니다.",
+          "timer": 120
+        },
+        {
+          "text": "전자레인지용 그릇에 잡곡밥 120g을 담아 고루 편 뒤 채소·새우·간장 4ml·소금 0.3g·후추를 올리고 뚜껑을 덮어 700W에서 4분 돌립니다.",
+          "timer": 240
+        },
+        {
+          "text": "달걀 1개를 풀어 2번 위에 고루 붓고 뚜껑을 덮어 1분 30초 더 돌린 뒤, 뜨거울 때 주걱으로 밑에서부터 뒤집듯 섞습니다.",
+          "timer": 90
+        },
+        {
+          "text": "참기름 3ml와 통깨 2g을 넣고 한 번 더 섞어 담고, 어슷 썬 오이 30g을 곁들입니다.",
+          "timer": null
+        }
+      ],
+      "tips": [
+        "412 kcal·단백질 31.2g·당류 3.6g·나트륨 약 560mg이에요. 새우 100g이 단백질 20.0g, 달걀 1개가 5.3g을 보탭니다.",
+        "밥은 냉장고 밥이면 물 1큰술을 뿌려 30초 먼저 데운 뒤 쓰세요. 찬밥을 그대로 넣으면 4분으로는 속이 차갑습니다.",
+        "달걀은 마지막 1분 30초에 넣어야 뭉치지 않고 밥알 사이에 고루 섞여요. 한 번에 다 돌리면 바닥에 눌어붙습니다."
+      ],
+      "swap": [
+        "새우 100g → 닭가슴살 80g(다진 것): 단백질은 18.4g으로 1.6g 줄고 열량은 약 11 kcal 낮아집니다.",
+        "잡곡밥 120g → 곤약잡곡밥 130g: 탄수화물이 약 20g 줄어 290 kcal대가 됩니다.",
+        "참기름 3ml → 들기름 3ml: 향이 더 진해지고 열량은 같습니다."
+      ],
+      "faq": [
+        {
+          "q": "전자레인지로 볶음밥이 되나요?",
+          "a": "됩니다. 다만 밥알이 뭉치지 않게 물 1큰술을 뿌리고 뚜껑을 덮어 돌린 뒤, 뜨거울 때 주걱으로 밑부터 뒤집어 섞는 게 핵심이에요. 눌어붙은 부분은 30초만 더 돌리면 떨어집니다."
+        },
+        {
+          "q": "700W가 아닌 전자레인지인데 시간을 어떻게 하나요?",
+          "a": "1000W 이상이면 4분을 3분으로, 1분 30초를 1분으로 줄이세요. 500W 이하면 4분 30초로 늘리고, 달걀을 넣은 뒤 30초씩 나눠 돌리며 익힘을 확인하세요."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 412 kcal, 단백질 31.2g, 지방 11.0g, 당류 3.6g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "F4oL382wZb0",
+        "channel": "정호영의 오늘도 요리 Kitchen Caden",
+        "title": "맛있새우 1편, 한 그릇 뚝딱 비우는 새우볶음밥 [Shrimp Fried Rice] | 정호영의 오늘도 요리",
+        "timestamps": []
+      },
+      "kit": [
+        "전자레인지 용기",
+        "전자레인지용 랩",
+        "도마·칼",
+        "볼",
+        "숟가락",
+        "계량스푼",
+        "키친타월",
+        "밥그릇"
+      ],
+      "rescue": [
+        {
+          "situation": "밥알이 뭉치고 바닥이 눌어붙었을 때",
+          "fix": "물 1큰술을 뿌려 뚜껑을 덮고 30초 더 돌린 뒤 주걱으로 밑부터 떼어 섞으세요. 그래도 뭉치면 젖은 키친타월을 1분 덮어 두면 풀립니다."
+        },
+        {
+          "situation": "달걀이 익지 않고 흐를 때",
+          "fix": "달걀을 한쪽으로 모아 뚜껑을 덮고 30초씩 두 번 더 돌리세요. 노른자가 터지지 않게 붓고, 남은 물기는 그릇을 기울여 따라내면 됩니다."
+        }
+      ],
+      "caution": [
+        "그릇이 매우 뜨거워집니다 — 꺼낼 때 마른 행주나 오븐 장갑을 쓰고, 물이 묻은 손으로 잡지 마세요.",
+        "달걀을 넣은 뒤에는 뚜껑을 완전히 닫지 말고 2mm 틈을 두세요. 밀폐하면 증기가 차 달걀이 터질 수 있습니다."
+      ],
+      "youtubeId": "F4oL382wZb0",
+      "youtubeChannel": "정호영의 오늘도 요리 Kitchen Caden",
+      "mealkit": {
+        "name": "전자레인지 새우 볶음밥 세트",
+        "desc": "1인분 412 kcal · 단백질 31.2g 구성",
+        "visual": "🍤",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/microwave-shrimp-fried-rice.webp",
+        "alt": "분홍 그릇에 담긴 새우와 달걀·당근이 섞인 볶음밥, 가장자리에 오이 슬라이스"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "양배추·당근 다지고 새우 해동해 물기 닦기"
+        },
+        {
+          "src": "images/steps/shared/microwave.webp",
+          "alt": "밥과 채소·새우 담아 전자레인지에 돌리기"
+        },
+        {
+          "src": "images/steps/shared/mix.webp",
+          "alt": "달걀물 부어 돌리고 주걱으로 섞기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "참기름·통깨 넣고 오이 곁들여 담기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "새우",
+          "role": "주재료",
+          "baseAmount": 100,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍤",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%83%88%EC%9A%B0&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "냉동 새우 500g",
+          "pack": {
+            "text": "냉동 새우 500g",
+            "qty": 500.0,
+            "unit": "g",
+            "qtyText": "500g",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(500g)"
+          }
+        },
+        {
+          "name": "잡곡밥",
+          "role": "주재료",
+          "baseAmount": 120,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%9E%A1%EA%B3%A1%EB%B0%A5&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "잡곡 1kg",
+          "pack": {
+            "text": "잡곡 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "달걀",
+          "role": "주재료",
+          "baseAmount": 50,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "달걀 10구",
+          "pack": {
+            "text": "달걀 10구",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "달걀 10구"
+          }
+        },
+        {
+          "name": "양배추",
+          "role": "부재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥬",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양배추 1통",
+          "pack": {
+            "text": "양배추 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "당근",
+          "role": "부재료",
+          "baseAmount": 20,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥕",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "당근 1봉",
+          "pack": {
+            "text": "당근 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "대파",
+          "role": "양념",
+          "baseAmount": 15,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌿",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "대파 1단",
+          "pack": {
+            "text": "대파 1단",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "단",
+            "label": "1단"
+          }
+        },
+        {
+          "name": "오이",
+          "role": "부재료",
+          "baseAmount": 30,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "오이 5입 1봉",
+          "pack": {
+            "text": "오이 5입 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "간장",
+          "role": "양념",
+          "baseAmount": 4,
+          "unit": "ml",
+          "measure": "약 ¾작은술",
+          "visual": "🫗",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양조간장 1병",
+          "pack": {
+            "text": "양조간장 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "참기름",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "ml",
+          "measure": "약 ⅔작은술",
+          "visual": "🧴",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "참기름 1병",
+          "pack": {
+            "text": "참기름 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "통깨",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "⅔작은술",
+          "visual": "⚪",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통깨 1봉",
+          "pack": {
+            "text": "통깨 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "소금",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "🧂",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "천일염",
+          "pack": {
+            "text": "천일염",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "천일염"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 412,
+        "protein": 31.2,
+        "fat": 11.0,
+        "carb": 45.4,
+        "sugar": 3.6,
+        "vitaminD": 10.8
+      },
+      "allergens": [
+        "달걀",
+        "대두",
+        "갑각류",
+        "참깨"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "scallop-butter-grill",
+      "ingredientId": "fish",
+      "goalId": "diet",
+      "name": "관자 버터구이",
+      "subtitle": "에어프라이어 10분, 냉동 관자를 버터마늘에 노릇하게 구운 단백질 한 접시",
+      "headline": "10분 304 kcal에 단백질 39.0g, 지방 9.9g 관자 버터구이",
+      "time": "10분",
+      "level": "쉬움",
+      "tags": [
+        "high-protein",
+        "low-sugar",
+        "ten-min"
+      ],
+      "tools": [
+        "airfryer"
+      ],
+      "highlights": [
+        "관자 200g으로 단백질 39.0g — 지방 9.9g, 열량 304 kcal로 한 접시에 고단백을 채웁니다.",
+        "버터는 5g만 씁니다. 다진 마늘·올리브오일과 섞어 바르면 향은 살고 열량은 304 kcal에 그칩니다.",
+        "해동 2분, 굽기 7분. 아스파라거스와 방울토마토를 같은 바스켓에 넣어 채소까지 한 번에 끝냅니다."
+      ],
+      "steps": [
+        {
+          "text": "관자 200g은 찬물에 담가 해동한 뒤 키친타월로 물기를 꼭 닦고, 한 면에 5mm 간격으로 칼집을 냅니다. 아스파라거스 80g은 밑동 질긴 부분을 벗겨 5cm로 썰고 방울토마토 60g은 꼭지를 뗍니다.",
+          "timer": null
+        },
+        {
+          "text": "녹인 버터 5g·다진 마늘 5g·올리브오일 3ml·소금 0.2g·후추를 섞어 관자와 아스파라거스에 고루 바릅니다.",
+          "timer": null
+        },
+        {
+          "text": "에어프라이어 바스켓에 종이호일을 깔고 관자를 겹치지 않게 놓아 200도에서 4분 굽습니다.",
+          "timer": 240
+        },
+        {
+          "text": "관자를 뒤집고 아스파라거스·방울토마토를 넣어 200도에서 3분 더 구운 뒤, 레몬즙 5ml와 통깨 2g을 뿌려 담습니다.",
+          "timer": 180
+        }
+      ],
+      "tips": [
+        "304 kcal·단백질 39.0g·지방 9.9g·나트륨 약 480mg이에요. 관자 200g이 단백질 36.0g을 차지합니다.",
+        "관자는 물기를 완전히 닦아야 합니다. 물기가 남으면 증기로 익어 탱글한 식감이 사라지고 퍽퍽해져요.",
+        "밥 반 공기(100g)를 곁들이면 약 454 kcal 한 끼, 채소만 더하면 304 kcal 가벼운 한 끼로도 좋습니다."
+      ],
+      "swap": [
+        "관자 200g → 새우 200g(껍질 제거): 열량이 약 4 kcal 늘고 단백질은 4.0g 늘어납니다.",
+        "버터 5g → 올리브오일 5ml: 유제품을 뺄 수 있고 열량은 약 8 kcal 늘어납니다.",
+        "아스파라거스 80g → 브로콜리 80g(송이 4개): 삶지 않고 그대로 굽고, 익는 시간은 같습니다."
+      ],
+      "faq": [
+        {
+          "q": "냉동 관자를 그대로 넣어도 되나요?",
+          "a": "얼음 결정이 남아 있으면 겉만 타고 속이 퍼석해져요. 찬물에 2분 담그면 대부분 풀립니다. 관자 크기가 크면 5분으로 늘리고 물기를 다시 닦으세요."
+        },
+        {
+          "q": "관자가 질겨졌어요.",
+          "a": "관자는 90도가 넘으면 단백질이 급격히 조여 질겨집니다. 200도에서 합쳐 7분을 넘기지 말고, 굽고 나서 2분 두었다가 드세요."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 304 kcal, 단백질 39.0g, 지방 9.9g, 당류 2.8g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "5fzrdQUN7T4",
+        "channel": "제철통통 K-Season Food",
+        "title": "생관자 이렇게 먹어본사람? #관자요리레시피 #관자버터구이 #레시피",
+        "timestamps": []
+      },
+      "kit": [
+        "에어프라이어",
+        "종이호일",
+        "집게",
+        "도마·칼",
+        "숟가락",
+        "계량스푼",
+        "키친타월"
+      ],
+      "rescue": [
+        {
+          "situation": "관자에서 물이 나와 바스켓이 촉촉해졌을 때",
+          "fix": "관자를 꺼내 키친타월로 한 번 눌러 물기를 빼고 새 종이호일로 바꿔 200도에서 1분 더 구우세요. 그래야 겉이 노릇해집니다."
+        },
+        {
+          "situation": "버터가 흘러 타는 냄새가 날 때",
+          "fix": "바로 꺼내 종이호일을 새것으로 교체하고 온도를 180도로 낮춰 남은 1분을 구우세요. 탄 버터는 종이호일째 버리면 됩니다."
+        }
+      ],
+      "caution": [
+        "관자는 오래 구우면 질겨집니다 — 합쳐 7분을 넘기지 말고, 크기가 크면 30초씩만 늘리세요.",
+        "종이호일은 바스켓 위에 눌러 붙여 깔아야 팬에 닿아 타지 않습니다. 버터가 많은 요리는 180도로 낮춰 굽는 편이 안전합니다."
+      ],
+      "youtubeId": "5fzrdQUN7T4",
+      "youtubeChannel": "제철통통 K-Season Food",
+      "mealkit": {
+        "name": "관자 버터구이 세트",
+        "desc": "1인분 304 kcal · 단백질 39.0g 구성",
+        "visual": "🐚",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/scallop-butter-grill.webp",
+        "alt": "흰 접시에 담아 쪽파를 올린 노릇한 관자 버터구이"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "관자 물기 닦아 칼집 내고 아스파라거스 썰기"
+        },
+        {
+          "src": "images/steps/shared/season.webp",
+          "alt": "버터마늘 양념 발라 두르기"
+        },
+        {
+          "src": "images/steps/shared/airfryer.webp",
+          "alt": "200도 에어프라이어에 관자 굽기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "채소 함께 굽고 레몬즙 뿌려 담기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "관자",
+          "role": "주재료",
+          "baseAmount": 200,
+          "unit": "g",
+          "measure": null,
+          "visual": "🐚",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "냉동 관자 500g",
+          "pack": {
+            "text": "냉동 관자 500g",
+            "qty": 500.0,
+            "unit": "g",
+            "qtyText": "500g",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(500g)"
+          }
+        },
+        {
+          "name": "아스파라거스",
+          "role": "부재료",
+          "baseAmount": 80,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌿",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "아스파라거스 1봉",
+          "pack": {
+            "text": "아스파라거스 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "방울토마토",
+          "role": "부재료",
+          "baseAmount": 60,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "방울토마토 1팩",
+          "pack": {
+            "text": "방울토마토 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "버터",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧈",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "가염버터 1개",
+          "pack": {
+            "text": "가염버터 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "다진 마늘",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "g",
+          "measure": "1작은술",
+          "visual": "🧄",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "다진 마늘 1통",
+          "pack": {
+            "text": "다진 마늘 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "올리브오일",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "ml",
+          "measure": "약 ⅔작은술",
+          "visual": "🫒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "올리브오일 1병",
+          "pack": {
+            "text": "올리브오일 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "레몬즙",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🍋",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "레몬 1팩",
+          "pack": {
+            "text": "레몬 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "통깨",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "⅔작은술",
+          "visual": "⚪",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통깨 1봉",
+          "pack": {
+            "text": "통깨 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "소금",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "🧂",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "천일염",
+          "pack": {
+            "text": "천일염",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "천일염"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 304,
+        "protein": 39.0,
+        "fat": 9.9,
+        "carb": 14.6,
+        "sugar": 2.8
+      },
+      "allergens": [
+        "우유",
+        "참깨",
+        "토마토",
         "조개류"
       ],
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"

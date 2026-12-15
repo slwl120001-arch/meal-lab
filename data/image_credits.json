@@ -1273,5 +1273,38 @@
     "author": "Mohammed-Ali Hamadache",
     "desc": "나무 테이블 위 흰 접시에 담긴 퀴노아 샐러드. 구운 병아리콩·페타 치즈·붉은 파프리카·애호박이 올라가 있다.",
     "credit": "사진: Mohammed-Ali Hamadache, Pexels"
+  },
+  "microwave-shrimp-fried-rice": {
+    "file": "images/dishes/microwave-shrimp-fried-rice.jpg",
+    "source": "Pexels",
+    "title": "Shrimp Fried Rice on Rustic Wooden Table",
+    "page": "https://www.pexels.com/photo/34683318/",
+    "license": "Pexels License (free for commercial use, attribution not required)",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "author": "UNDO KIM",
+    "desc": "분홍 그릇에 담긴 새우 볶음밥. 새우·달걀·당근 다이스가 섞인 밥과 가장자리에 오이 슬라이스, 옆에 숟가락.",
+    "credit": "사진: UNDO KIM, Pexels"
+  },
+  "scallop-butter-grill": {
+    "file": "images/dishes/scallop-butter-grill.jpg",
+    "source": "Pexels",
+    "title": "Fried Scallops with Herbs Served on White Plate",
+    "page": "https://www.pexels.com/photo/10432744/",
+    "license": "Pexels License (free for commercial use, attribution not required)",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "author": "RDNE Stock project",
+    "desc": "흰 접시에 담아 노릇하게 구운 관자 6개에 쪽파를 길게 올린 한 접시.",
+    "credit": "사진: RDNE Stock project, Pexels"
+  },
+  "samchi-gui": {
+    "file": "images/dishes/samchi-gui.jpg",
+    "source": "Pexels",
+    "title": "Traditional Grilled Fish on White Plate with Chopsticks",
+    "page": "https://www.pexels.com/photo/36964137/",
+    "license": "Pexels License (free for commercial use, attribution not required)",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "author": "Gu Ko",
+    "desc": "칼집 낸 생선구이 두 토막과 젓가락으로 살을 발라 올린 모습, 앞에 밥 한 그릇.",
+    "credit": "사진: Gu Ko, Pexels"
   }
 }
