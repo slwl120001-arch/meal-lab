@@ -1898,3 +1898,82 @@ body.is-cooking { overflow: hidden; }
 /* 상세(레시피 1편) 화면에서는 추천·페이지 넘김을 감춘다 */
 .results.is-detail .reco,
 .results.is-detail .pager { display: none; }
+
+/* ══════════════════════════════════════════════════════════
+   v5.16 — 첫 화면 맨 위 '1탭 시작' 바 (냉장고 재료 2개 → 오늘 메뉴)
+   80대 어르신도 쓰실 수 있게: 큰 글씨·큰 버튼·짧은 문장
+   ══════════════════════════════════════════════════════════ */
+.quickstart {
+  margin: 14px 0 4px;
+  padding: 15px 14px 13px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, var(--accent-soft) 0%, var(--surface) 68%);
+  border: 1.5px solid var(--accent);
+  box-shadow: 0 16px 34px -28px var(--accent-glow);
+  scroll-margin-top: 74px;
+}
+.quickstart__head { display: grid; gap: 5px; }
+.quickstart__badge {
+  width: fit-content;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 11px; font-weight: 900; letter-spacing: 0.02em;
+}
+.quickstart__title {
+  margin: 0;
+  font-size: 18.5px; line-height: 1.36; font-weight: 800; letter-spacing: -0.035em;
+  color: var(--ink);
+}
+.quickstart__title b { color: var(--accent-ink); font-weight: 900; }
+.quickstart__sub { margin: 0; font-size: 12.5px; line-height: 1.5; color: var(--ink-2); font-weight: 600; }
+.quickstart__sub b { color: var(--accent-ink); font-weight: 800; }
+
+.quickstart__chips {
+  display: flex; flex-wrap: wrap; gap: 7px;
+  margin: 12px 0 11px;
+}
+.qchip {
+  min-height: 50px; padding: 10px 14px; border-radius: 14px;
+  font-size: 14px; font-weight: 800; letter-spacing: -0.02em;
+  border-width: 1.5px;
+}
+.qchip.is-active { box-shadow: 0 8px 18px -14px var(--accent-glow); }
+.qchip.is-active::after { content: "✓"; margin-left: 2px; font-weight: 900; }
+
+.quickstart__go {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  width: 100%; min-height: 56px; padding: 12px 14px;
+  border: 0; border-radius: 16px;
+  background: var(--surface-3); color: var(--ink-2);
+  font: inherit; font-size: 16.5px; font-weight: 900; letter-spacing: -0.03em;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s, transform 0.12s, box-shadow 0.18s;
+}
+.quickstart__go.is-ready {
+  background: linear-gradient(135deg, var(--accent), var(--accent-deep));
+  color: var(--on-accent);
+  box-shadow: 0 14px 24px -18px var(--accent-glow);
+}
+.quickstart__go:active { transform: scale(0.985); }
+.quickstart__note {
+  margin: 8px 0 0; text-align: center;
+  font-size: 12px; font-weight: 700; color: var(--muted); line-height: 1.45;
+}
+.quickstart__note b { color: var(--accent-ink); font-weight: 900; }
+
+@media (min-width: 720px) {
+  .quickstart { padding: 18px 20px 16px; margin-top: 18px; }
+  .quickstart__title { font-size: 21px; }
+  .quickstart__sub { font-size: 13.5px; }
+  .quickstart__chips { gap: 8px; margin: 14px 0 12px; }
+  .qchip { min-height: 46px; font-size: 14.5px; padding: 10px 16px; }
+  .quickstart__go { max-width: 420px; }
+}
+/* 아주 좁은 화면(≤360px)에서도 두 줄로 접혀 넘치지 않게 */
+@media (max-width: 360px) {
+  .quickstart { padding: 13px 11px 11px; }
+  .quickstart__title { font-size: 17px; }
+  .qchip { font-size: 13px; padding: 9px 11px; min-height: 46px; }
+}

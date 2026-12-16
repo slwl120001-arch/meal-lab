@@ -26,6 +26,11 @@ DATE = "2026-11-29"
 # Google Search Console 소유권 확인(URL 접두어 https://slwl120001-arch.github.io/meal-lab/)
 # — 태그를 지우면 소유권 확인이 취소된다. 모든 페이지 head 에 넣는다.
 GOOGLE_SITE_VERIFICATION = "nXiA2F4rq-quBYyiAvHvXKGqwackW6bIdh2R5KmoRw0"
+# 네이버 서치어드바이저 소유확인(메타태그 방식) — 2026-11-30 발급.
+# 실제 소유확인은 호스트 루트(https://slwl120001-arch.github.io/)의
+# naverd2a99b5f37c4415d234e9f8575ceb32a.html 이 담당한다(루트 저장소).
+# 여기 태그는 보조 수단이라 지워도 소유확인이 풀리지 않지만, 두면 손해가 없다.
+NAVER_SITE_VERIFICATION = "0a072ae8d686e77ecaf4bc63982102896eea1eab"
 
 
 def load():
@@ -144,6 +149,7 @@ class Site:
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="google-site-verification" content="{GOOGLE_SITE_VERIFICATION}" />
+<meta name="naver-site-verification" content="{NAVER_SITE_VERIFICATION}" />
 <link rel="canonical" href="{esc(canonical)}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="{esc(self.d['site']['name'])}">
@@ -738,6 +744,19 @@ class Site:
             })
         return {"count": len(meals), "defaultGoal": self.d["goals"][0]["id"], "meals": meals}
 
+    def quick_start(self):
+        """첫 화면 맨 위 '1탭 시작' 바의 재료 칩.
+
+        필터 칩과 같은 data-ing 값을 쓰므로 js/app.js 의 선택 상태
+        (state.ingredients) 하나로 퀵 바와 필터가 함께 움직인다.
+        재료 축(ingredients)을 늘리면 칩도 저절로 따라온다.
+        """
+        return "\n".join(
+            '<button type="button" class="fchip qchip" data-ing="%s" aria-pressed="false"'
+            ' aria-label="%s">%s %s</button>'
+            % (esc(ing["id"]), esc(ing["label"]), esc(ing["emoji"]), esc(ing["label"]))
+            for ing in self.d["ingredients"])
+
     def first_cards(self, limit=6):
         """JS·fetch 전에도 첫 화면이 차도록 기본 목적의 카드를 정적 HTML로 미리 박는다."""
         default_goal = self.d["goals"][0]["id"]
@@ -923,6 +942,12 @@ def main():
             html = head + "\n" + block + "\n    " + tail
             open(idx_path, "w", encoding="utf-8").write(html)
             print("index.html 카탈로그 갱신:", len(html.encode("utf-8")), "bytes")
+
+        # 첫 화면 맨 위 1탭 시작 바의 재료 칩 (재료 축이 늘면 자동 반영)
+        html = patch_block(html, "<!-- quickstart:start -->", "<!-- quickstart:end -->",
+                           s.quick_start())
+        open(idx_path, "w", encoding="utf-8").write(html)
+        print("index.html 1탭 시작 바 갱신:", len(html.encode("utf-8")), "bytes")
 
         # 첫 화면 프리렌더 카드 + 경량 인덱스 (fetch 전 0~1초 렌더)
         html = open(idx_path, encoding="utf-8").read()

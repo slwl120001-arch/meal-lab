@@ -586,6 +586,7 @@
       }).join("");
     }
     document.body.dataset.goal = state.goal;
+    syncQuickStart();
     if (els.goalBadge) {
       var g = goalById(state.goal);
       els.goalBadge.textContent = g.emoji + " " + g.label;
@@ -1247,7 +1248,8 @@
     if (detailState.slug) backToList(false);
   }
 
-  function syncIngredient(ing) {
+  function syncIngredient(ing, opts) {
+    opts = opts || {};
     if (ing === "all") state.ingredients = [];
     else if (state.ingredients.indexOf(ing) >= 0) state.ingredients.splice(state.ingredients.indexOf(ing), 1);
     else state.ingredients.push(ing);
@@ -1256,7 +1258,58 @@
     renderChips();
     renderList();
     if (detailState.slug) backToList(false);
-    if (els.result && state.ingredients.length) els.result.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    /* 퀵 바에서 고를 때는 결과로 내려가지 않는다 — 두 번째 재료까지 고른 뒤에 한 번에 이동한다 */
+    if (!opts.noScroll && els.result && state.ingredients.length) {
+      els.result.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }
+  }
+
+  /* ── 첫 화면 1탭 시작 바 (냉장고 재료 → 오늘 메뉴) ───────────
+     index.html 의 .quickstart. 필터 칩과 같은 data-ing 을 쓰기 때문에
+     선택 상태는 state.ingredients 하나로만 관리하고, 여기서는
+     버튼의 켜짐 표시와 안내 문구만 맞춘다. */
+  function quickLabel() {
+    return state.ingredients.map(function (id) { return ingredientById(id).label; }).join(" + ");
+  }
+
+  function syncQuickStart() {
+    if (els.quickChips) {
+      $$(".qchip", els.quickChips).forEach(function (b) {
+        var on = state.ingredients.indexOf(b.dataset.ing) >= 0;
+        b.classList.toggle("is-active", on);
+        b.setAttribute("aria-pressed", on);
+      });
+    }
+    var n = state.ingredients.length;
+    if (els.quickGo) els.quickGo.classList.toggle("is-ready", n > 0);
+    if (els.quickNote) {
+      if (!n) els.quickNote.textContent = "재료를 1~2개 누르면 바로 메뉴가 나와요";
+      else if (n === 1) els.quickNote.textContent = "고른 재료: " + quickLabel() + " · 하나 더 누르면 더 잘 맞아요";
+      else els.quickNote.textContent = "고른 재료: " + quickLabel() + " (" + n + "개)";
+    }
+  }
+
+  function quickGo() {
+    if (!state.ingredients.length) {
+      toast("먼저 아래 재료를 1~2개 눌러 주세요");
+      if (els.quickChips) {
+        var first = $(".qchip", els.quickChips);
+        if (first) first.focus({ preventScroll: true });
+      }
+      return;
+    }
+    var count = filtered().length;
+    if (els.result) els.result.scrollIntoView({ block: "start", behavior: "smooth" });
+    toast(count
+      ? summary() + " · " + count + "가지 골랐어요"
+      : "그 조합은 아직 없어요 — 재료를 바꿔 보세요");
+    if (window.MealTrack) {
+      window.MealTrack.event("quick_start", {
+        ingredients: state.ingredients.join(","),
+        results: count,
+        source: "button"
+      });
+    }
   }
 
   function toggle(list, id) {
@@ -1352,7 +1405,26 @@
       if (goal) { syncGoal(goal.dataset.goal); return; }
 
       var ing = t.closest(".fchip[data-ing]");
-      if (ing) { syncIngredient(ing.dataset.ing); return; }
+      if (ing) {
+        var fromQuick = !!ing.closest("#quickstart");
+        var before = state.ingredients.length;
+        syncIngredient(ing.dataset.ing, { noScroll: fromQuick });
+        /* 퀵 바에서 두 번째 재료를 고르는 순간이 '1탭 시작' 의 약속 지점 → 결과로 이동 */
+        if (fromQuick && before === 1 && state.ingredients.length === 2) {
+          if (els.result) els.result.scrollIntoView({ block: "start", behavior: "smooth" });
+          toast(summary() + " · " + filtered().length + "가지 골랐어요");
+          if (window.MealTrack) {
+            window.MealTrack.event("quick_start", {
+              ingredients: state.ingredients.join(","),
+              results: filtered().length,
+              source: "chips"
+            });
+          }
+        }
+        return;
+      }
+
+      if (t.closest("#quickGo")) { quickGo(); return; }
 
       var mode = t.closest("[data-ingmode]");
       if (mode) {
@@ -1623,6 +1695,9 @@
     els.reco = $("#reco");
     els.recoCards = $("#recoCards");
     els.recoHint = $("#recoHint");
+    els.quickChips = $("#quickChips");
+    els.quickGo = $("#quickGo");
+    els.quickNote = $("#quickNote");
     els.pager = $("#pager");
     els.pageNow = $("#pageNow");
     els.pageTotal = $("#pageTotal");

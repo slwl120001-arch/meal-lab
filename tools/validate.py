@@ -748,6 +748,14 @@ def validate_pages(d):
     check("index 위젯 스크립트", 'src="js/widgets.js"' in html)
     check("index 앵커 #result", 'id="result"' in html)
 
+    # 첫 화면 1탭 시작 바 (v5.16) — 재료 칩은 빌드가 데이터에서 채운다
+    check("index 1탭 시작 바", all(('id="%s"' % i) in html for i in ["quickstart", "quickChips", "quickGo", "quickNote"]))
+    check("index 1탭 시작 바 재료 칩", html.count('class="fchip qchip"') == len(d["ingredients"]),
+          "%d/%d" % (html.count('class="fchip qchip"'), len(d["ingredients"])))
+    for ing in d["ingredients"]:
+        check("index 1탭 칩 %s" % ing["id"], ('data-ing="%s"' % ing["id"]) in html)
+    check("index 네이버 소유확인 태그", 'name="naver-site-verification"' in html)
+
     # CSS·JS 정합
     css = open(os.path.join(ROOT, "css", "style.css"), encoding="utf-8").read()
     js = open(os.path.join(ROOT, "js", "app.js"), encoding="utf-8").read()
@@ -766,6 +774,7 @@ def validate_pages(d):
     check("JS 빈 href 없음", 'href="#"' not in js)
     check("widgets 조리 모드", "wakeLock" in widgets and "openCook" in widgets)
     check("JS 초성·동의어·오타", all(k in js for k in ["chosung", "synonyms", "lev("]))
+    check("JS 1탭 시작 스크립트", all(k in js for k in ["syncQuickStart", "quickGo", "quick_start"]))
 
 
 def main():
