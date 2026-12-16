@@ -1970,6 +1970,8 @@ body.is-cooking { overflow: hidden; }
   .quickstart__chips { gap: 8px; margin: 14px 0 12px; }
   .qchip { min-height: 46px; font-size: 14.5px; padding: 10px 16px; }
   .quickstart__go { max-width: 420px; }
+  /* 안내문은 버튼 폭에 맞춰 그 아래에 앉힌다(가운데 정렬 유지) */
+  .quickstart__note { max-width: 420px; margin-left: 0; margin-right: 0; }
 }
 /* 아주 좁은 화면(≤360px)에서도 두 줄로 접혀 넘치지 않게 */
 @media (max-width: 360px) {
