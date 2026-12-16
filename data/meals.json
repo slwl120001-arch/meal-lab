@@ -1,6 +1,6 @@
 {
-  "version": "5.15.0",
-  "updated": "2026-12-15",
+  "version": "5.16.0",
+  "updated": "2026-12-16",
   "measure": {
     "tbspMl": 15.0,
     "tspMl": 5.0,
@@ -475,6 +475,30 @@
         "에어프라이어 삼치",
         "삼치 버터구이",
         "grilled spanish mackerel"
+      ],
+      [
+        "소고기 부추 덮밥",
+        "소고기부추덮밥",
+        "부추 덮밥",
+        "소불고기 덮밥",
+        "부추 소고기",
+        "beef chive rice bowl"
+      ],
+      [
+        "두부 데리야끼 덮밥",
+        "두부데리야끼덮밥",
+        "데리야끼 두부",
+        "두부 덮밥",
+        "데리야끼 소스",
+        "teriyaki tofu bowl"
+      ],
+      [
+        "닭가슴살 청경채 볶음",
+        "청경채 볶음",
+        "청경채 닭가슴살",
+        "닭가슴살 굴소스 볶음",
+        "청경채 요리",
+        "chicken bok choy stir fry"
       ]
     ],
     "note": "한글 초성(ㄷㅂ), 동의어(계란→달걀), 1글자 오타까지 찾습니다."
@@ -7467,6 +7491,446 @@
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },
     {
+      "id": "chicken-bokchoy-stirfry",
+      "ingredientId": "chicken",
+      "goalId": "diet",
+      "name": "닭가슴살 청경채 볶음",
+      "subtitle": "10분, 굴소스 한 숟갈로 청경채까지 맛있게 볶아 낸 고단백 한 접시",
+      "headline": "10분 384 kcal에 단백질 37.0g, 지방 9.7g 닭가슴살 청경채 볶음",
+      "time": "10분",
+      "level": "쉬움",
+      "tags": [
+        "high-protein",
+        "low-sugar",
+        "ten-min"
+      ],
+      "tools": [
+        "pan"
+      ],
+      "highlights": [
+        "닭가슴살 130g으로 단백질 37.0g, 지방은 9.7g — 다이어트식 중에서도 단백질 비중이 높습니다.",
+        "굴소스는 4ml만. 청경채·표고버섯의 감칠맛이 받쳐 줘 간을 세게 하지 않아도 됩니다.",
+        "청경채 100g은 11 kcal에 식이섬유 1.5g — 볶아도 아삭해 씹는 맛이 남습니다."
+      ],
+      "steps": [
+        {
+          "text": "닭가슴살 130g은 2cm로 썰어 후추로 밑간합니다. 청경채 100g은 세로로 2~4등분하고 표고버섯 40g·파프리카 40g·양파 30g은 한입 크기로 썹니다.",
+          "timer": null
+        },
+        {
+          "text": "굴소스 4ml·간장 2ml·알룰로스 3g·물 15ml를 섞어 양념을 만듭니다.",
+          "timer": null
+        },
+        {
+          "text": "팬에 올리브오일 4ml와 다진 마늘 5g을 넣어 향을 낸 뒤 닭가슴살을 넣고 겉면이 하얗게 익을 때까지 3분 볶습니다.",
+          "timer": 180
+        },
+        {
+          "text": "청경채·표고버섯·파프리카·양파를 넣고 1분 볶은 뒤 양념을 부어 30초 더 볶습니다. 불을 끄고 참기름 2ml·통깨 2g을 넣어 잡곡밥 80g과 함께 담습니다.",
+          "timer": 90
+        }
+      ],
+      "tips": [
+        "384 kcal·단백질 37.0g·지방 9.7g·나트륨 약 439mg이에요. 닭가슴살 130g이 단백질 29.9g을 차지합니다.",
+        "청경채는 줄기와 잎을 나눠 넣으세요. 줄기를 30초 먼저 볶고 잎을 마지막에 넣으면 아삭함이 남습니다.",
+        "굴소스는 4ml만 씁니다. 1큰술을 쓰면 나트륨이 900mg 가까이 올라갑니다."
+      ],
+      "swap": [
+        "닭가슴살 130g → 닭다리살 120g(껍질 제거): 촉촉해지지만 열량이 약 40 kcal, 지방이 3g 늘어납니다.",
+        "굴소스 4ml → 간장 4ml + 알룰로스 2g: 나트륨이 약 16mg 줄고 감칠맛은 조금 옅어집니다.",
+        "청경채 100g → 시금치 100g: 익는 시간이 30초로 짧아지고 열량은 약 12 kcal 늘어납니다."
+      ],
+      "faq": [
+        {
+          "q": "청경채는 데쳐서 볶아야 하나요?",
+          "a": "아닙니다. 씻어서 물기를 털고 바로 볶으면 아삭합니다. 물이 많이 묻어 있으면 팬에 넣을 때 튀니 채반에 5분 두고 쓰세요."
+        },
+        {
+          "q": "닭가슴살이 퍽퍽해졌어요.",
+          "a": "겉면이 하얗게 익을 때까지만 볶고 채소와 함께 익히세요. 이미 퍽퍽해졌다면 물 2큰술을 넣고 30초 뚜껑을 덮어 촉촉하게 되살립니다."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 384 kcal, 단백질 37.0g, 지방 9.7g, 당류 4.1g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "4pgT4ozoAUk",
+        "channel": "한국심장재단",
+        "title": "닭가슴살 채소볶음 MUKBANG (RECIPE) [명품 심튼식]",
+        "timestamps": []
+      },
+      "kit": [
+        "프라이팬",
+        "뒤집개",
+        "도마·칼",
+        "숟가락",
+        "계량스푼",
+        "계량컵",
+        "밥그릇"
+      ],
+      "rescue": [
+        {
+          "situation": "닭가슴살이 팬에 붙고 퍽퍽해졌을 때",
+          "fix": "물 2큰술을 넣고 뚜껑을 덮어 30초 쪄 주세요. 불을 낮추고 채소를 먼저 넣어 수분을 더하면 다시 부드러워집니다."
+        },
+        {
+          "situation": "청경채에서 물이 나와 볶음이 질척해졌을 때",
+          "fix": "센 불로 30초 더 볶아 물기를 날리고, 감자전분 1작은술을 물 1큰술에 풀어 넣으면 양념이 다시 재료에 붙습니다."
+        }
+      ],
+      "caution": [
+        "닭가슴살을 썰 때 도마가 미끄럽습니다 — 키친타월을 깔고 눌러 자르세요.",
+        "청경채를 씻은 뒤 물기가 많으면 기름이 튑니다 — 채반에 5분 두고 물기를 털어 넣으세요."
+      ],
+      "youtubeId": "4pgT4ozoAUk",
+      "youtubeChannel": "한국심장재단",
+      "mealkit": {
+        "name": "닭가슴살 청경채 볶음 세트",
+        "desc": "1인분 384 kcal · 단백질 37.0g 구성",
+        "visual": "🥬",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/chicken-bokchoy-stirfry.webp",
+        "alt": "닭고기와 청경채·표고버섯·붉은 파프리카를 볶아 현미밥 위에 올린 한 접시"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "닭가슴살 썰고 청경채·버섯 손질하기"
+        },
+        {
+          "src": "images/steps/shared/season.webp",
+          "alt": "굴소스·간장·알룰로스 양념 섞기"
+        },
+        {
+          "src": "images/steps/shared/stirfry.webp",
+          "alt": "마늘 향 내고 닭가슴살 볶기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "채소 넣고 볶아 양념 얹어 담기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "닭가슴살",
+          "role": "주재료",
+          "baseAmount": 130,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍗",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "닭가슴살 1kg",
+          "pack": {
+            "text": "닭가슴살 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "청경채",
+          "role": "주재료",
+          "baseAmount": 100,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥬",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "청경채 1봉",
+          "pack": {
+            "text": "청경채 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "잡곡밥",
+          "role": "주재료",
+          "baseAmount": 80,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%9E%A1%EA%B3%A1%EB%B0%A5&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "잡곡 1kg",
+          "pack": {
+            "text": "잡곡 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "표고버섯",
+          "role": "부재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍄",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%ED%91%9C%EA%B3%A0%EB%B2%84%EC%84%AF&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "표고버섯 1팩",
+          "pack": {
+            "text": "표고버섯 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "파프리카",
+          "role": "부재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🫑",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "파프리카 1개",
+          "pack": {
+            "text": "파프리카 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "양파",
+          "role": "부재료",
+          "baseAmount": 30,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양파 1개",
+          "pack": {
+            "text": "양파 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "다진 마늘",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "g",
+          "measure": "1작은술",
+          "visual": "🧄",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "다진 마늘 1통",
+          "pack": {
+            "text": "다진 마늘 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "굴소스",
+          "role": "양념",
+          "baseAmount": 4,
+          "unit": "ml",
+          "measure": "약 ¾작은술",
+          "visual": "🫗",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "굴소스 1병",
+          "pack": {
+            "text": "굴소스 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "간장",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "ml",
+          "measure": "약 ⅓작은술",
+          "visual": "🫗",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양조간장 1병",
+          "pack": {
+            "text": "양조간장 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "알룰로스",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍯",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "알룰로스 1병",
+          "pack": {
+            "text": "알룰로스 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "물",
+          "role": "부재료",
+          "baseAmount": 15,
+          "unit": "ml",
+          "measure": "1큰술",
+          "visual": "💧",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "생수 500ml 1병",
+          "pack": {
+            "text": "생수 500ml 1병",
+            "qty": 500.0,
+            "unit": "ml",
+            "qtyText": "500ml",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병(500ml)"
+          }
+        },
+        {
+          "name": "올리브오일",
+          "role": "양념",
+          "baseAmount": 4,
+          "unit": "ml",
+          "measure": "약 ¾작은술",
+          "visual": "🫒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "올리브오일 1병",
+          "pack": {
+            "text": "올리브오일 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "참기름",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "ml",
+          "measure": "약 ⅓작은술",
+          "visual": "🧴",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "참기름 1병",
+          "pack": {
+            "text": "참기름 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "통깨",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "⅔작은술",
+          "visual": "⚪",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통깨 1봉",
+          "pack": {
+            "text": "통깨 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 384,
+        "protein": 37.0,
+        "fat": 9.7,
+        "carb": 36.4,
+        "sugar": 4.1
+      },
+      "allergens": [
+        "대두",
+        "참깨",
+        "닭고기",
+        "조개류"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
       "id": "pork-bulgogi",
       "ingredientId": "beefpork",
       "goalId": "health",
@@ -10306,6 +10770,384 @@
         "대두",
         "밀",
         "조개류"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "beef-chive-deopbap",
+      "ingredientId": "beefpork",
+      "goalId": "health",
+      "name": "소고기 부추 덮밥",
+      "subtitle": "바쁜 평일 저녁 10분, 부추 향에 간장 소고기를 올린 한 그릇",
+      "headline": "10분 443 kcal에 단백질 28.8g, 당류 2.8g 소고기 부추 덮밥",
+      "time": "10분",
+      "level": "쉬움",
+      "tags": [
+        "high-protein",
+        "low-sugar",
+        "ten-min"
+      ],
+      "tools": [
+        "pan"
+      ],
+      "highlights": [
+        "소고기 우둔 100g과 잡곡밥 130g으로 단백질 28.8g — 덮밥 한 그릇에 한 끼 단백질을 채웁니다.",
+        "부추는 불을 끄기 직전 30초만 볶습니다. 향과 아삭함이 남아 간장을 6ml로 줄여도 부족하지 않습니다.",
+        "양파·대파를 먼저 볶아 단맛을 내 설탕 없이 알룰로스 5g만 씁니다. 당류 2.8g입니다."
+      ],
+      "steps": [
+        {
+          "text": "부추 60g은 4cm로, 양파 40g은 채로, 대파 15g은 송송 썹니다. 간장 6ml·알룰로스 5g·후추를 섞어 양념장을 만듭니다.",
+          "timer": null
+        },
+        {
+          "text": "팬에 올리브오일 3ml를 두르고 중불에서 양파·대파·다진 마늘 5g을 2분 볶아 단맛을 냅니다.",
+          "timer": 120
+        },
+        {
+          "text": "소고기 우둔 100g을 펼쳐 넣고 겉면이 갈색이 되도록 볶은 뒤 양념장을 부어 4분 자작하게 졸입니다.",
+          "timer": 240
+        },
+        {
+          "text": "부추를 넣고 30초만 섞어 불을 끄고, 따뜻한 잡곡밥 130g 위에 올린 뒤 참기름 3ml와 통깨 2g을 뿌립니다.",
+          "timer": 30
+        }
+      ],
+      "tips": [
+        "443 kcal·단백질 28.8g·당류 2.8g·나트륨 약 402mg이에요. 소고기 우둔 100g이 단백질 21g을 차지합니다.",
+        "부추는 넣자마자 불을 끄세요. 30초를 넘기면 숨이 죽어 향이 날아가고 물이 생깁니다.",
+        "남은 양념까지 밥에 비비면 나트륨이 더해집니다. 고기만 건져 올리고 소스는 1작은술만 끼얹는 편이 좋아요."
+      ],
+      "swap": [
+        "소고기 우둔 100g → 닭가슴살 120g: 열량이 약 3 kcal 낮아지고 단백질은 35.4g으로 늘어납니다.",
+        "잡곡밥 130g → 곤약잡곡밥 150g: 탄수화물이 약 20g 줄고 열량도 100 kcal 안팎 낮아집니다.",
+        "부추 60g → 쪽파 50g: 부추 향이 옅어지고 대신 파기름 맛이 강해집니다."
+      ],
+      "faq": [
+        {
+          "q": "부추를 미리 볶아 두면 안 되나요?",
+          "a": "부추는 마지막 30초만 익혀야 향이 남습니다. 미리 볶으면 물이 나와 덮밥이 질척해져요. 고기만 볶아 두고 먹기 직전에 부추를 넣어 데우면 됩니다."
+        },
+        {
+          "q": "소고기 대신 불고기용 얇은 고기를 써도 되나요?",
+          "a": "됩니다. 다만 불고기용은 지방이 많아 열량이 1.5배쯤 올라요. 같은 100g이면 우둔·홍두깨 같은 살코기를 쓰고, 얇게 썬 고기는 볶는 시간을 1분 줄이세요."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 443 kcal, 단백질 28.8g, 지방 12.8g, 당류 2.8g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "Py6hNmvOX2g",
+        "channel": "하이맘 레시피",
+        "title": "반찬 없을 때 무조건 이 조합! 15분 완성 우삼겹 부추 달걀덮밥 #우삼겹덮밥 #원팬요리 #15분요리",
+        "timestamps": []
+      },
+      "kit": [
+        "프라이팬",
+        "뒤집개",
+        "도마·칼",
+        "숟가락",
+        "계량스푼",
+        "밥그릇"
+      ],
+      "rescue": [
+        {
+          "situation": "부추에서 물이 나와 밥이 질척해졌을 때",
+          "fix": "부추를 다 건져내고 팬을 센 불에 30초 올려 남은 물기를 날린 뒤 고기만 밥에 올리세요. 밥은 따뜻한 것 100g으로 줄이고 부추는 따로 곁들이면 됩니다."
+        },
+        {
+          "situation": "소스가 졸아 붙고 간이 짜졌을 때",
+          "fix": "물 2큰술을 넣어 30초 풀어 준 뒤 고기만 올리고 소스는 1작은술만 끼얹으세요. 짜면 밥 30g이나 오이 30g을 곁들이면 나트륨이 나뉩니다."
+        }
+      ],
+      "caution": [
+        "부추를 넣으면 팬에서 기름이 튑니다 — 얼굴을 가까이 대지 말고 뒤집개로만 저으세요.",
+        "간장을 부으면 수증기가 확 올라옵니다 — 손을 팬 위에 두지 말고 옆에서 부으세요."
+      ],
+      "youtubeId": "Py6hNmvOX2g",
+      "youtubeChannel": "하이맘 레시피",
+      "mealkit": {
+        "name": "소고기 부추 덮밥 세트",
+        "desc": "1인분 443 kcal · 단백질 28.8g 구성",
+        "visual": "🥩",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/beef-chive-deopbap.webp",
+        "alt": "나무 식탁 위 도자기 그릇에 담긴 소고기와 초록 잎채소·당근 채를 올린 덮밥, 통깨 뿌림"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "부추·양파 썰고 양념장 만들기"
+        },
+        {
+          "src": "images/steps/shared/stirfry.webp",
+          "alt": "양파·대파·마늘 볶아 단맛 내기"
+        },
+        {
+          "src": "images/steps/shared/sear.webp",
+          "alt": "소고기 볶고 양념장 부어 졸이기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "밥 위에 올리고 참기름·통깨 뿌리기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "소고기 우둔",
+          "role": "주재료",
+          "baseAmount": 100,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥩",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%9A%B0%EB%91%94&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "소고기 우둔 300g",
+          "pack": {
+            "text": "소고기 우둔 300g",
+            "qty": 300.0,
+            "unit": "g",
+            "qtyText": "300g",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(300g)"
+          }
+        },
+        {
+          "name": "부추",
+          "role": "부재료",
+          "baseAmount": 60,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌿",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "부추 1단",
+          "pack": {
+            "text": "부추 1단",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "단",
+            "label": "1단"
+          }
+        },
+        {
+          "name": "잡곡밥",
+          "role": "주재료",
+          "baseAmount": 130,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%9E%A1%EA%B3%A1%EB%B0%A5&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "잡곡 1kg",
+          "pack": {
+            "text": "잡곡 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "양파",
+          "role": "부재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양파 1개",
+          "pack": {
+            "text": "양파 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "대파",
+          "role": "양념",
+          "baseAmount": 15,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌿",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "대파 1단",
+          "pack": {
+            "text": "대파 1단",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "단",
+            "label": "1단"
+          }
+        },
+        {
+          "name": "다진 마늘",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "g",
+          "measure": "1작은술",
+          "visual": "🧄",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "다진 마늘 1통",
+          "pack": {
+            "text": "다진 마늘 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "간장",
+          "role": "양념",
+          "baseAmount": 6,
+          "unit": "ml",
+          "measure": "약 1¼작은술",
+          "visual": "🫗",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양조간장 1병",
+          "pack": {
+            "text": "양조간장 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "알룰로스",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍯",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "알룰로스 1병",
+          "pack": {
+            "text": "알룰로스 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "올리브오일",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "ml",
+          "measure": "약 ⅔작은술",
+          "visual": "🫒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "올리브오일 1병",
+          "pack": {
+            "text": "올리브오일 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "참기름",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "ml",
+          "measure": "약 ⅔작은술",
+          "visual": "🧴",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "참기름 1병",
+          "pack": {
+            "text": "참기름 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "통깨",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "⅔작은술",
+          "visual": "⚪",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통깨 1봉",
+          "pack": {
+            "text": "통깨 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 443,
+        "protein": 28.8,
+        "fat": 12.8,
+        "carb": 50.7,
+        "sugar": 2.8
+      },
+      "allergens": [
+        "대두",
+        "참깨",
+        "소고기"
       ],
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },
@@ -27798,6 +28640,425 @@
         "대두",
         "참깨",
         "돼지고기"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "tofu-teriyaki-deopbap",
+      "ingredientId": "soy",
+      "goalId": "health",
+      "name": "두부 데리야끼 덮밥",
+      "subtitle": "10분, 전분 묻혀 부친 두부에 데리야끼 소스를 졸여 올린 한 그릇",
+      "headline": "10분 459 kcal에 단백질 23.6g, 나트륨 약 355mg 두부 데리야끼 덮밥",
+      "time": "10분",
+      "level": "쉬움",
+      "tags": [
+        "high-protein",
+        "low-salt",
+        "ten-min"
+      ],
+      "tools": [
+        "pan"
+      ],
+      "highlights": [
+        "두부 180g을 부쳐 단백질 23.6g — 고기 없이 덮밥 한 그릇을 채웁니다.",
+        "시판 데리야끼 소스 대신 간장 6ml·알룰로스 8g로 직접 졸여 나트륨 약 355mg입니다.",
+        "전분을 얇게 묻혀 부치면 겉이 쫀득해 소스가 잘 붙고, 기름은 올리브오일 4ml뿐입니다."
+      ],
+      "steps": [
+        {
+          "text": "두부 180g은 키친타월로 물기를 꼭 닦아 1.5cm 두께로 썰고 감자전분 4g을 얇게 묻힙니다. 브로콜리 60g은 한입 크기로, 양파 40g은 채로, 대파 10g은 송송 썹니다.",
+          "timer": null
+        },
+        {
+          "text": "간장 6ml·알룰로스 8g·물 20ml·다진 마늘 3g을 섞어 데리야끼 소스를 만듭니다.",
+          "timer": null
+        },
+        {
+          "text": "팬에 올리브오일 4ml를 두르고 중불에서 두부를 앞뒤로 노릇하게 3분씩 굽습니다.",
+          "timer": 180
+        },
+        {
+          "text": "양파·브로콜리를 넣어 1분 볶고, 소스를 부어 1분 졸인 뒤 따뜻한 잡곡밥 120g 위에 올리고 참기름 2ml·통깨 2g을 뿌립니다.",
+          "timer": 120
+        }
+      ],
+      "tips": [
+        "459 kcal·단백질 23.6g·당류 4.1g·나트륨 약 355mg이에요. 두부 180g이 단백질 16.2g을 냅니다.",
+        "두부는 물기를 닦고 전분을 얇게 묻혀야 소스가 겉에 붙습니다. 물기가 남으면 팬에 붙고 소스가 묽어져요.",
+        "시판 데리야끼 소스 2큰술은 나트륨이 700mg을 넘습니다. 간장 6ml로 직접 졸이면 355mg에 그칩니다."
+      ],
+      "swap": [
+        "두부 180g → 두부 150g + 달걀 1개(반숙): 단백질이 26.2g으로 늘고 열량은 약 40 kcal 올라 499 kcal가 됩니다.",
+        "잡곡밥 120g → 잡곡밥 80g: 약 60 kcal 줄어 399 kcal이 되고 단백질은 그대로입니다.",
+        "알룰로스 8g → 꿀 6g: 향이 진해지고 당류가 약 5g, 열량이 18 kcal 늘어납니다."
+      ],
+      "faq": [
+        {
+          "q": "두부는 어떤 두부를 써야 하나요?",
+          "a": "부침용(단단한) 두부를 쓰세요. 순두부나 연두부는 부치다 부서집니다. 물기를 닦은 뒤 전분을 얇게 묻히면 겉이 쫀득해져요."
+        },
+        {
+          "q": "소스가 너무 졸았어요.",
+          "a": "물 2큰술을 넣고 약불에서 30초 풀면 다시 자작해집니다. 소스가 다 붙어 없어졌다면 불을 끄고 두부만 담은 뒤 물 1큰술을 팬에 풀어 끼얹으세요."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 459 kcal, 단백질 23.6g, 지방 17.3g, 당류 4.1g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "YWQgu5_FZAk",
+        "channel": "선샤인 행복요리-Sunshine Happy Cooking",
+        "title": "두부 하나면 충분해요. 감칠맛 폭발 두부덮밥 레시피 | A Bowl of Comfort: Savory Tofu Rice Bowl Recipe",
+        "timestamps": []
+      },
+      "kit": [
+        "프라이팬",
+        "뒤집개",
+        "도마·칼",
+        "숟가락",
+        "계량스푼",
+        "계량컵",
+        "키친타월",
+        "밥그릇"
+      ],
+      "rescue": [
+        {
+          "situation": "두부가 팬에 붙어 떨어지지 않을 때",
+          "fix": "불을 끄고 30초 두었다가 뒤집개를 넓게 대고 한 번에 떼세요. 전분이 눌어붙은 부분은 키친타월로 닦고 기름 1ml를 더 두르면 남은 두부가 붙지 않습니다."
+        },
+        {
+          "situation": "소스가 졸아 없어지고 간이 짜졌을 때",
+          "fix": "물 2큰술을 넣고 30초 풀어 자작하게 만든 뒤 두부만 건져 밥에 올리세요. 짜면 밥 20g이나 브로콜리 30g을 더해 나눠 드세요."
+        }
+      ],
+      "caution": [
+        "두부를 부칠 때 기름이 튑니다 — 물기를 닦은 뒤 넣고, 얼굴을 팬 가까이 대지 마세요.",
+        "전분을 묻힌 두부는 팬에 넣자마자 붙을 수 있습니다 — 뒤집개로 밀지 말고 30초 기다렸다가 떼세요."
+      ],
+      "youtubeId": "YWQgu5_FZAk",
+      "youtubeChannel": "선샤인 행복요리-Sunshine Happy Cooking",
+      "mealkit": {
+        "name": "두부 데리야끼 덮밥 세트",
+        "desc": "1인분 459 kcal · 단백질 23.6g 구성",
+        "visual": "🫘",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/tofu-teriyaki-deopbap.webp",
+        "alt": "흰 접시에 담긴 두부와 파프리카·당근·쪽파 볶음과 흰쌀밥, 옆에 검은 소스가 담긴 작은 볼"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "두부 물기 닦아 썰고 채소 손질하기"
+        },
+        {
+          "src": "images/steps/shared/season.webp",
+          "alt": "간장·알룰로스로 데리야끼 소스 만들기"
+        },
+        {
+          "src": "images/steps/shared/sear.webp",
+          "alt": "전분 묻힌 두부 앞뒤로 굽기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "소스 졸여 밥 위에 올리고 통깨 뿌리기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "두부(부침용)",
+          "role": "주재료",
+          "baseAmount": 180,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧊",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%B6%80%EC%B9%A8%EC%9A%A9%20%EB%91%90%EB%B6%80&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "부침용 두부 1모",
+          "pack": {
+            "text": "부침용 두부 1모",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "모",
+            "label": "1모"
+          }
+        },
+        {
+          "name": "잡곡밥",
+          "role": "주재료",
+          "baseAmount": 120,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%9E%A1%EA%B3%A1%EB%B0%A5&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "잡곡 1kg",
+          "pack": {
+            "text": "잡곡 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "브로콜리",
+          "role": "부재료",
+          "baseAmount": 60,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥦",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "브로콜리 1송이",
+          "pack": {
+            "text": "브로콜리 1송이",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "송이",
+            "label": "1송이"
+          }
+        },
+        {
+          "name": "양파",
+          "role": "부재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양파 1개",
+          "pack": {
+            "text": "양파 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "대파",
+          "role": "양념",
+          "baseAmount": 10,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌿",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "대파 1단",
+          "pack": {
+            "text": "대파 1단",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "단",
+            "label": "1단"
+          }
+        },
+        {
+          "name": "감자전분",
+          "role": "부재료",
+          "baseAmount": 4,
+          "unit": "g",
+          "measure": null,
+          "visual": "⚪",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "감자전분 1봉",
+          "pack": {
+            "text": "감자전분 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "간장",
+          "role": "양념",
+          "baseAmount": 6,
+          "unit": "ml",
+          "measure": "약 1¼작은술",
+          "visual": "🫗",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양조간장 1병",
+          "pack": {
+            "text": "양조간장 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "알룰로스",
+          "role": "양념",
+          "baseAmount": 8,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍯",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "알룰로스 1병",
+          "pack": {
+            "text": "알룰로스 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "다진 마늘",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "g",
+          "measure": "약 ⅔작은술",
+          "visual": "🧄",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "다진 마늘 1통",
+          "pack": {
+            "text": "다진 마늘 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "물",
+          "role": "부재료",
+          "baseAmount": 20,
+          "unit": "ml",
+          "measure": "1⅓큰술",
+          "visual": "💧",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "생수 500ml 1병",
+          "pack": {
+            "text": "생수 500ml 1병",
+            "qty": 500.0,
+            "unit": "ml",
+            "qtyText": "500ml",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병(500ml)"
+          }
+        },
+        {
+          "name": "올리브오일",
+          "role": "양념",
+          "baseAmount": 4,
+          "unit": "ml",
+          "measure": "약 ¾작은술",
+          "visual": "🫒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "올리브오일 1병",
+          "pack": {
+            "text": "올리브오일 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "참기름",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "ml",
+          "measure": "약 ⅓작은술",
+          "visual": "🧴",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "참기름 1병",
+          "pack": {
+            "text": "참기름 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "통깨",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "⅔작은술",
+          "visual": "⚪",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통깨 1봉",
+          "pack": {
+            "text": "통깨 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 459,
+        "protein": 23.6,
+        "fat": 17.3,
+        "carb": 54.7,
+        "sugar": 4.1
+      },
+      "allergens": [
+        "대두",
+        "참깨"
       ],
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },
