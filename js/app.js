@@ -751,7 +751,7 @@
     return meal.steps.map(function (st, i) {
       var im = meal.stepImages && meal.stepImages[i];
       var timer = st.timer ? window.MealKit.timerHtml(st.timer) : "";
-      return '<li class="step" data-step="' + (i + 1) + '">' +
+      return '<li class="step" id="step-' + (i + 1) + '" data-step="' + (i + 1) + '">' +
         '<div class="step__main"><p class="step__text">' + esc(st.text) + "</p>" + timer + "</div>" +
         (im ? '<figure class="step__figure"><img src="' + esc(asset(im.src)) + '" alt="' + esc(im.alt) +
           '" width="480" height="320" loading="lazy" decoding="async"></figure>' : "") +

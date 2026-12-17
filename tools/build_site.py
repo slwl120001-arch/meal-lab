@@ -360,7 +360,7 @@ class Site:
             fig = ('<figure class="step__figure"><img src="%s%s" alt="%s" width="480" height="320" loading="lazy" decoding="async"></figure>'
                    % (prefix, esc(im["src"]), esc(im["alt"]))) if im else ""
             timer_html_block = timer_html(timer) if timer else ""
-            steps.append(f"""          <li class="step" data-step="{i + 1}">
+            steps.append(f"""          <li class="step" id="step-{i + 1}" data-step="{i + 1}">
             <div class="step__main"><p class="step__text">{esc(text)}</p>{timer_html_block}</div>
             {fig}
           </li>""")
@@ -593,9 +593,12 @@ class Site:
             "cookTime": "PT%dM" % max(3, mins - max(2, mins // 3)),
             "recipeIngredient": [i["name"] + ("" if i["baseAmount"] is None else " %g%s" % (i["baseAmount"], i["unit"]))
                                  for i in m["ingredients"]],
+            # Search Console「레시피 URL 누락」 대응: 각 단계에 페이지 내 앵커 주소(#step-N)를 준다.
+            # 화면의 <li id="step-N"> 과 같은 번호를 쓴다.
             "recipeInstructions": [{"@type": "HowToStep", "position": i + 1, "name": s["alt"],
                                     "text": (t["text"] if isinstance(t, dict) else t),
-                                    "image": self.u(s["src"])}
+                                    "image": self.u(s["src"]),
+                                    "url": "%s#step-%d" % (self.recipe_url(m), i + 1)}
                                    for i, (t, s) in enumerate(zip(m["steps"], m["stepImages"]))],
             "nutrition": {
                 "@type": "NutritionInformation",
