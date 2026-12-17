@@ -1,6 +1,6 @@
 {
-  "version": "5.16.0",
-  "updated": "2026-12-16",
+  "version": "5.17.0",
+  "updated": "2026-12-17",
   "measure": {
     "tbspMl": 15.0,
     "tspMl": 5.0,
@@ -499,6 +499,30 @@
         "닭가슴살 굴소스 볶음",
         "청경채 요리",
         "chicken bok choy stir fry"
+      ],
+      [
+        "닭다리살 허브구이",
+        "닭다리살허브구이",
+        "닭다리 구이",
+        "에어프라이어 닭다리살",
+        "허브 닭다리",
+        "air fryer chicken thigh"
+      ],
+      [
+        "새우 아보카도 샐러드",
+        "새우아보카도샐러드",
+        "아보카도 새우 샐러드",
+        "칵테일새우 샐러드",
+        "불없이 샐러드",
+        "shrimp avocado salad"
+      ],
+      [
+        "훈제오리 오렌지 샐러드",
+        "훈제오리오렌지샐러드",
+        "훈제오리 샐러드",
+        "오리 샐러드",
+        "오렌지 샐러드",
+        "smoked duck salad"
       ]
     ],
     "note": "한글 초성(ㄷㅂ), 동의어(계란→달걀), 1글자 오타까지 찾습니다."
@@ -540,36 +564,39 @@
       "id": "chicken",
       "label": "닭고기",
       "emoji": "🍗",
-      "note": "가슴살·안심",
-      "intro": "닭가슴살은 100g당 단백질 23g·지방 1.2g으로, 같은 무게의 삼겹살보다 지방이 30분의 1입니다. 퍽퍽해지지 않게 익히는 것이 핵심입니다.",
+      "note": "가슴살·안심·다리살",
+      "intro": "닭가슴살은 100g당 단백질 23g·지방 1.2g으로, 같은 무게의 삼겹살보다 지방이 30분의 1입니다. 껍질을 벗긴 닭다리살은 지방이 6.6g으로 가슴살보다 촉촉하고 기름기가 조금 있습니다.",
       "matchNames": [
         "닭가슴살",
-        "닭안심"
+        "닭안심",
+        "닭다리살"
       ]
     },
     {
       "id": "beefpork",
-      "label": "돼지·소고기",
+      "label": "돼지·소고기·오리",
       "emoji": "🥩",
-      "note": "앞다리·우둔",
-      "intro": "돼지고기 앞다리와 소고기 우둔은 지방이 적은 부위입니다. 헴철과 아연, 비타민B12를 채울 수 있어요.",
+      "note": "앞다리·우둔·훈제오리",
+      "intro": "돼지고기 앞다리와 소고기 우둔은 지방이 적은 부위입니다. 헴철과 아연, 비타민B12를 채울 수 있어요. 훈제오리는 염지해 익혀 나온 제품이라 불 없이 그대로 담아도 됩니다.",
       "matchNames": [
         "돼지고기 앞다리",
-        "소고기 우둔"
+        "소고기 우둔",
+        "훈제오리"
       ]
     },
     {
       "id": "fish",
       "label": "연어·생선",
       "emoji": "🐟",
-      "note": "연어·대구",
-      "intro": "연어에는 비타민D가 60g당 20μg, 대구는 100g당 지방 1g입니다. 기름진 생선과 흰살생선을 번갈아 쓰면 좋아요.",
+      "note": "연어·대구·새우",
+      "intro": "연어에는 비타민D가 60g당 20μg, 대구는 100g당 지방 1g입니다. 기름진 생선과 흰살생선을 번갈아 쓰면 좋아요. 자숙 칵테일새우는 해동만 하면 돼 불 없이 샐러드에 씁니다.",
       "matchNames": [
         "연어",
         "대구",
         "참치캔(물)",
         "고등어",
-        "새우"
+        "새우",
+        "칵테일새우"
       ]
     },
     {
@@ -612,8 +639,8 @@
       "id": "veg",
       "label": "버섯·채소",
       "emoji": "🍄",
-      "note": "표고·새송이",
-      "intro": "버섯은 100g당 25~33 kcal로 열량이 낮고 식이섬유가 많습니다. 말린 표고는 비타민D2 함량이 더 높아요.",
+      "note": "표고·새송이·잎채소",
+      "intro": "버섯은 100g당 25~33 kcal로 열량이 낮고 식이섬유가 많습니다. 말린 표고는 비타민D2 함량이 더 높아요. 어린잎채소와 적양파는 씻고 채 썰기만 해 샐러드에 바로 씁니다.",
       "matchNames": [
         "표고버섯",
         "새송이버섯",
@@ -624,7 +651,10 @@
         "양배추",
         "토마토",
         "가지",
-        "애호박"
+        "애호박",
+        "오렌지",
+        "어린잎채소",
+        "적양파"
       ]
     }
   ],
@@ -4855,6 +4885,366 @@
       },
       "allergens": [
         "대두",
+        "닭고기"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "chicken-thigh-herb-grill",
+      "ingredientId": "chicken",
+      "goalId": "health",
+      "name": "닭다리살 허브구이",
+      "subtitle": "불 앞에 서지 않는 15분, 에어프라이어에 맡긴 허브 닭다리살 한 접시",
+      "headline": "15분 425 kcal에 단백질 35.4g, 나트륨 약 376mg 닭다리살 허브구이",
+      "time": "15분",
+      "level": "쉬움",
+      "tags": [
+        "high-protein",
+        "low-salt",
+        "low-sugar"
+      ],
+      "tools": [
+        "airfryer"
+      ],
+      "highlights": [
+        "껍질을 벗긴 닭다리살 150g으로 단백질 35.4g — 닭가슴살보다 촉촉하고, 지방은 16.0g입니다.",
+        "에어프라이어 200도 하나로 끝납니다. 팬도 기름 두르는 일도 없이 11분 구우면 되는 15분 요리입니다.",
+        "간장 없이 소금과 허브로만 간을 해 나트륨이 약 376mg입니다."
+      ],
+      "steps": [
+        {
+          "text": "닭다리살 150g은 키친타월로 물기를 꼭 닦고 두툼한 곳에 칼집을 2~3곳 냅니다. 소금·후추·다진 마늘 5g·말린 허브 1g을 먼저 버무린 뒤 올리브오일 4ml를 넣어 고루 재웁니다. 브로콜리 60g은 송이를 작게 나누고 방울토마토 60g은 꼭지를 땁니다.",
+          "timer": null
+        },
+        {
+          "text": "에어프라이어를 200도로 2분 예열합니다. 바스켓에 종이호일을 깔지 말고 그대로 올려야 기름이 빠져 겉이 바삭해집니다.",
+          "timer": 120
+        },
+        {
+          "text": "재운 닭다리살을 겹치지 않게 넣고 200도에서 6분 굽습니다. 3분쯤에 바스켓을 한 번 흔들어 마늘과 허브가 한쪽에 붙어 타지 않게 합니다.",
+          "timer": 360
+        },
+        {
+          "text": "뒤집고 브로콜리·방울토마토를 옆에 넣어 200도에서 5분 더 굽습니다. 접시에 잡곡밥 80g과 함께 담고 레몬즙 5ml와 통깨 2g을 뿌립니다.",
+          "timer": 300
+        }
+      ],
+      "tips": [
+        "425 kcal·단백질 35.4g·지방 16.0g·나트륨 약 376mg이에요. 닭다리살 150g이 단백질 29.6g을 차지합니다.",
+        "허브와 마늘을 먼저 버무리고 기름은 마지막에 넣으면 양념이 고르게 붙습니다. 기름을 먼저 넣으면 가루가 뭉쳐요.",
+        "바스켓에 종이호일을 깔면 기름이 고여 겉이 눅눅해집니다. 기름을 빼고 싶을 때는 바스켓에 바로 올리세요."
+      ],
+      "swap": [
+        "닭다리살 150g → 닭가슴살 150g: 열량이 약 45 kcal 낮아지고 단백질은 34.5g으로 거의 같습니다.",
+        "잡곡밥 80g → 곤약잡곡밥 150g: 탄수화물이 약 20g 줄어 300 kcal대가 됩니다.",
+        "브로콜리 60g → 양배추 60g: 익는 시간이 2분 짧아지고 식이섬유는 비슷합니다."
+      ],
+      "faq": [
+        {
+          "q": "에어프라이어 예열은 꼭 해야 하나요?",
+          "a": "200도로 2분만 예열하세요. 예열 없이 넣으면 겉이 마르는 동안 속이 늦게 익어 6분과 5분으로는 부족할 수 있습니다. 예열하면 겉이 바삭해지는 시간도 2분쯤 줄어요."
+        },
+        {
+          "q": "껍질을 벗기지 않고 구워도 되나요?",
+          "a": "됩니다. 다만 껍질째면 열량이 약 70 kcal, 지방이 7g 늘어요. 껍질째 구울 때는 200도에서 6분과 6분으로 1분 늘리고, 마지막 1분은 220도로 올려 바삭하게 마무리하세요."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 425 kcal, 단백질 35.4g, 지방 16.0g, 당류 2.9g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "qywVgqeELew",
+        "channel": "빽가의 식탁",
+        "title": "[ENG SUB] 에어프라이어 닭다리살 구이 with 부추무침 :: 진정한 크리스피함을 원한다면 :: Air-fried chicken legs",
+        "timestamps": []
+      },
+      "kit": [
+        "에어프라이어",
+        "종이호일",
+        "집게",
+        "도마·칼",
+        "숟가락",
+        "계량스푼",
+        "키친타월",
+        "밥그릇"
+      ],
+      "rescue": [
+        {
+          "situation": "허브와 마늘이 검게 타고 쓴 냄새가 날 때",
+          "fix": "탄 부분을 키친타월로 닦아내고 남은 닭다리살만 180도에서 3분 더 익히세요. 마늘은 6분 뒤에 넣으면 타지 않습니다. 이미 탄 향이 뱄다면 레몬즙 5ml를 한 번 더 뿌려 쓴맛을 누러 주세요."
+        },
+        {
+          "situation": "속이 덜 익어 붉은 기가 남았을 때",
+          "fix": "가장 두꺼운 곳을 갈라 확인하고, 덜 익었으면 180도에서 3분 더 굽습니다. 겉이 이미 탔다면 종이호일을 덮어 2분만 더 익히면 겉은 그대로 두고 속만 익습니다."
+        }
+      ],
+      "caution": [
+        "바스켓을 꺼낼 때 손잡이가 뜨겁습니다 — 마른 행주나 장갑을 끼고, 얼굴을 바스켓 위에 두지 마세요.",
+        "닭기름이 아래로 떨어져 연기가 납니다 — 조리 중 연기가 나면 180도로 낮추고 창문을 여세요."
+      ],
+      "youtubeId": "qywVgqeELew",
+      "youtubeChannel": "빽가의 식탁",
+      "mealkit": {
+        "name": "닭다리살 허브구이 세트",
+        "desc": "1인분 425 kcal · 단백질 35.4g 구성",
+        "visual": "🍗",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/chicken-thigh-herb-grill.webp",
+        "alt": "검은 접시에 담긴 허브·마늘 닭다리살 구이, 옆에 브로콜리와 방울토마토·잡곡밥"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "닭다리살 물기 닦아 칼집 내고 허브·마늘 밑간하기"
+        },
+        {
+          "src": "images/steps/shared/season.webp",
+          "alt": "올리브오일 넣어 고루 버무리고 바스켓 예열하기"
+        },
+        {
+          "src": "images/steps/shared/airfryer.webp",
+          "alt": "200도 에어프라이어에 넣고 6분 굽기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "뒤집어 5분 더 굽고 잡곡밥과 담아 레몬즙 뿌리기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "닭다리살",
+          "role": "주재료",
+          "baseAmount": 150,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍗",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "닭다리살 1kg",
+          "pack": {
+            "text": "닭다리살 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "잡곡밥",
+          "role": "주재료",
+          "baseAmount": 80,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%9E%A1%EA%B3%A1%EB%B0%A5&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "잡곡 1kg",
+          "pack": {
+            "text": "잡곡 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "브로콜리",
+          "role": "부재료",
+          "baseAmount": 60,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥦",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "브로콜리 1송이",
+          "pack": {
+            "text": "브로콜리 1송이",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "송이",
+            "label": "1송이"
+          }
+        },
+        {
+          "name": "방울토마토",
+          "role": "부재료",
+          "baseAmount": 60,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "방울토마토 1팩",
+          "pack": {
+            "text": "방울토마토 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "다진 마늘",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "g",
+          "measure": "1작은술",
+          "visual": "🧄",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "다진 마늘 1통",
+          "pack": {
+            "text": "다진 마늘 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "올리브오일",
+          "role": "양념",
+          "baseAmount": 4,
+          "unit": "ml",
+          "measure": "약 ¾작은술",
+          "visual": "🫒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "올리브오일 1병",
+          "pack": {
+            "text": "올리브오일 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "말린 허브",
+          "role": "양념",
+          "baseAmount": 1,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌿",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "말린 허브 1봉",
+          "pack": {
+            "text": "말린 허브 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "소금",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "🧂",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "천일염",
+          "pack": {
+            "text": "천일염",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "천일염"
+          }
+        },
+        {
+          "name": "레몬즙",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🍋",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "레몬 1팩",
+          "pack": {
+            "text": "레몬 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "통깨",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "⅔작은술",
+          "visual": "⚪",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통깨 1봉",
+          "pack": {
+            "text": "통깨 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 425,
+        "protein": 35.4,
+        "fat": 16.0,
+        "carb": 34.2,
+        "sugar": 2.9
+      },
+      "allergens": [
+        "참깨",
+        "토마토",
         "닭고기"
       ],
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
@@ -13886,6 +14276,346 @@
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },
     {
+      "id": "smoked-duck-orange-salad",
+      "ingredientId": "beefpork",
+      "goalId": "diet",
+      "name": "훈제오리 오렌지 샐러드",
+      "subtitle": "불 없이 10분, 훈제오리 슬라이스에 오렌지와 요거트 머스터드 드레싱",
+      "headline": "10분 359 kcal에 단백질 21.5g, 탄수화물 13.9g 훈제오리 오렌지 샐러드",
+      "time": "10분",
+      "level": "쉬움",
+      "tags": [
+        "high-protein",
+        "ten-min"
+      ],
+      "tools": [
+        "nofire"
+      ],
+      "highlights": [
+        "익혀 나온 훈제오리 90g이라 불 없이 10분 — 단백질 21.5g을 샐러드 한 그릇으로 채웁니다.",
+        "오렌지 40g으로 단맛을 내고 설탕 없이 그릭요거트 드레싱을 써 당류 8.3g입니다.",
+        "소금·간장을 넣지 않습니다. 훈제오리 자체 간에 레몬즙과 후추를 더해 나트륨 약 600mg입니다."
+      ],
+      "steps": [
+        {
+          "text": "오렌지 40g은 껍질과 흰 속껍질을 벗겨 한입 크기로 썹니다. 훈제오리 90g은 슬라이스째 꺼내 키친타월 위에 올려 기름기를 닦습니다.",
+          "timer": null
+        },
+        {
+          "text": "어린잎채소 60g은 씻어 채반에 받쳐 물기를 털고, 적양파 25g은 얇게 채 썰어 찬물에 5분 담갔다 건집니다.",
+          "timer": 300
+        },
+        {
+          "text": "볼에 그릭요거트(무가당) 40g·디종 머스터드 3g·레몬즙 5ml·후추를 넣고 섞어 드레싱을 만듭니다.",
+          "timer": null
+        },
+        {
+          "text": "접시에 어린잎채소·적양파·방울토마토 60g을 깔고 훈제오리와 오렌지를 올린 뒤 드레싱을 두르고 통깨 2g을 뿌립니다.",
+          "timer": null
+        }
+      ],
+      "tips": [
+        "359 kcal·단백질 21.5g·지방 24.6g·나트륨 약 600mg이에요. 훈제오리 지방 22.5g은 대부분 껍질 쪽에 있습니다.",
+        "적양파는 찬물에 5분 담그면 매운맛이 빠지고 아삭함이 남습니다. 물기를 꼭 털어야 드레싱이 묽어지지 않아요.",
+        "훈제오리는 제품마다 나트륨이 100g당 500~900mg으로 다릅니다. 표시를 보고 400mg대 제품을 고르면 한 끼 나트륨이 300mg쯤 낮아집니다."
+      ],
+      "swap": [
+        "훈제오리 90g → 삶은 닭가슴살 100g: 지방이 15g 줄고 열량이 약 90 kcal 낮아집니다.",
+        "그릭요거트 40g → 플레인 요거트 50g: 열량은 비슷하고 단백질은 2g 줄지만 산미가 부드러워집니다.",
+        "오렌지 40g → 자몽 40g: 당류가 약 1.5g 줄고 쌉싸름한 맛이 강해집니다."
+      ],
+      "faq": [
+        {
+          "q": "훈제오리를 데우지 않고 그대로 먹어도 되나요?",
+          "a": "훈제오리는 이미 익혀 나온 제품이라 그대로 먹을 수 있습니다. 기름기를 줄이고 싶으면 에어프라이어 180도에서 5분 구워 키친타월에 올리면 지방이 3~4g 빠지고 향이 살아납니다."
+        },
+        {
+          "q": "오렌지 대신 다른 과일을 써도 되나요?",
+          "a": "사과나 배 40g으로 바꿔도 됩니다. 사과는 갈변이 빠르니 레몬즙을 조금 발라 주세요. 단맛이 강한 과일은 30g으로 줄이면 당류를 8g 아래로 유지할 수 있습니다."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 359 kcal, 단백질 21.5g, 지방 24.6g, 당류 8.3g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "dDnhjL5kkeo",
+        "channel": "오귤자 부엌 gyulza kitchen 🍊오렌지귤자몽",
+        "title": "간단하지만 맛있는 🥗2가지 샐러드 레시피ㅣ훈제오리샐러드,훈제연어샐러드ㅣ다이어트 샐러드 레시피/smoked salmon salad /smoked duck salad",
+        "timestamps": []
+      },
+      "kit": [
+        "채반",
+        "접시",
+        "도마·칼",
+        "볼",
+        "숟가락",
+        "계량스푼",
+        "키친타월"
+      ],
+      "rescue": [
+        {
+          "situation": "오렌지 흰 속껍질이 쓴맛을 낼 때",
+          "fix": "흰 부분을 더 깊게 도려내고, 쓴맛이 남으면 오렌지 1쪽을 잘게 다져 드레싱에 섞으세요. 단맛과 함께 쓴맛이 희석됩니다."
+        },
+        {
+          "situation": "드레싱이 묽어 접시에 고였을 때",
+          "fix": "그릭요거트를 1큰술 더 넣어 농도를 올리고, 물기 많은 아래쪽 채소는 채반에 3분 두었다가 다시 담으세요."
+        }
+      ],
+      "caution": [
+        "훈제오리 껍질은 미끄럽습니다 — 칼로 썰 때 키친타월을 위에 대고 눌러 자르세요.",
+        "찬물에 담갔다 건진 적양파는 물기가 많아 드레싱이 튑니다 — 채반에 받쳐 물기를 털고 넣으세요."
+      ],
+      "youtubeId": "dDnhjL5kkeo",
+      "youtubeChannel": "오귤자 부엌 gyulza kitchen 🍊오렌지귤자몽",
+      "mealkit": {
+        "name": "훈제오리 오렌지 샐러드 세트",
+        "desc": "1인분 359 kcal · 단백질 21.5g 구성",
+        "visual": "🦆",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/smoked-duck-orange-salad.webp",
+        "alt": "검은 접시에 담긴 훈제오리 슬라이스와 오렌지·어린잎, 크림 요거트 드레싱"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "오렌지 속껍질 벗겨 썰고 훈제오리 기름기 닦기"
+        },
+        {
+          "src": "images/steps/shared/mix.webp",
+          "alt": "어린잎 물기 털고 적양파 채 썰어 찬물에 담그기"
+        },
+        {
+          "src": "images/steps/shared/season.webp",
+          "alt": "그릭요거트·머스터드·레몬즙으로 드레싱 만들기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "채소 깔고 훈제오리·오렌지 올려 드레싱 두르기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "훈제오리",
+          "role": "주재료",
+          "baseAmount": 90,
+          "unit": "g",
+          "measure": null,
+          "visual": "🦆",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "훈제오리 슬라이스 500g 1팩",
+          "pack": {
+            "text": "훈제오리 슬라이스 500g 1팩",
+            "qty": 500.0,
+            "unit": "g",
+            "qtyText": "500g",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(500g)"
+          }
+        },
+        {
+          "name": "오렌지",
+          "role": "부재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍊",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "오렌지 1봉",
+          "pack": {
+            "text": "오렌지 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "어린잎채소",
+          "role": "부재료",
+          "baseAmount": 60,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥬",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "어린잎채소 1봉",
+          "pack": {
+            "text": "어린잎채소 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "적양파",
+          "role": "부재료",
+          "baseAmount": 25,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "적양파 1망",
+          "pack": {
+            "text": "적양파 1망",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "적양파 1망"
+          }
+        },
+        {
+          "name": "방울토마토",
+          "role": "부재료",
+          "baseAmount": 60,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "방울토마토 1팩",
+          "pack": {
+            "text": "방울토마토 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "그릭요거트(무가당)",
+          "role": "양념",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥣",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%AC%B4%EA%B0%80%EB%8B%B9%20%EA%B7%B8%EB%A6%AD%EC%9A%94%EA%B1%B0%ED%8A%B8&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "무가당 그릭요거트 1통",
+          "pack": {
+            "text": "무가당 그릭요거트 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "디종 머스터드",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌭",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "디종 머스터드 1병",
+          "pack": {
+            "text": "디종 머스터드 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "레몬즙",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🍋",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "레몬 1팩",
+          "pack": {
+            "text": "레몬 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "통깨",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "⅔작은술",
+          "visual": "⚪",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통깨 1봉",
+          "pack": {
+            "text": "통깨 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 359,
+        "protein": 21.5,
+        "fat": 24.6,
+        "carb": 13.9,
+        "sugar": 8.3
+      },
+      "allergens": [
+        "우유",
+        "참깨",
+        "토마토",
+        "오리",
+        "겨자"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
       "id": "salmon-avocado-salad",
       "ingredientId": "fish",
       "goalId": "health",
@@ -21735,6 +22465,367 @@
         "참깨",
         "토마토",
         "조개류"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "shrimp-avocado-salad",
+      "ingredientId": "fish",
+      "goalId": "diet",
+      "name": "새우 아보카도 샐러드",
+      "subtitle": "불 없이 10분, 자숙 새우와 아보카도에 레몬 머스터드 드레싱",
+      "headline": "10분 339 kcal에 단백질 27.9g, 당류 4.1g 새우 아보카도 샐러드",
+      "time": "10분",
+      "level": "쉬움",
+      "tags": [
+        "high-protein",
+        "low-sugar",
+        "ten-min"
+      ],
+      "tools": [
+        "nofire"
+      ],
+      "highlights": [
+        "이미 익혀 나온 칵테일새우 120g이라 불을 쓰지 않습니다. 해동만 하면 단백질 24.0g이 그릇에 들어옵니다.",
+        "마요네즈 없이 올리브오일 5ml·레몬즙 10ml·디종 머스터드로만 드레싱을 만들어 339 kcal·당류 4.1g입니다.",
+        "아보카도 80g이 지방 12.0g을 채워 포만감이 오래갑니다. 밥 없이도 한 끼 단백질 27.9g입니다."
+      ],
+      "steps": [
+        {
+          "text": "냉동 칵테일새우 120g은 찬물에 5분 담가 해동하고 키친타월로 물기를 닦습니다. 아보카도 80g은 껍질과 씨를 빼고 2cm로 썰어 레몬즙 2ml를 발라 둡니다.",
+          "timer": 300
+        },
+        {
+          "text": "방울토마토 80g은 반으로, 오이 50g은 반달로 썰고 어린잎채소 50g은 씻어 채반에 받쳐 물기를 털어 둡니다.",
+          "timer": null
+        },
+        {
+          "text": "볼에 올리브오일 5ml·레몬즙 8ml·디종 머스터드 3g·알룰로스 3g·후추를 넣고 섞어 드레싱을 만듭니다.",
+          "timer": null
+        },
+        {
+          "text": "그릇에 어린잎채소를 깔고 아보카도·방울토마토·오이·새우를 돌려 담은 뒤 드레싱을 두르고 통깨 2g을 뿌립니다.",
+          "timer": null
+        }
+      ],
+      "tips": [
+        "339 kcal·단백질 27.9g·지방 20.2g·나트륨 약 355mg이에요. 칵테일새우 120g이 단백질 24.0g을 차지합니다.",
+        "아보카도는 썬 뒤 레몬즙을 발라야 갈변하지 않습니다. 드레싱에도 레몬즙이 들어가니 따로 한 번 더 발라 주세요.",
+        "칵테일새우는 이미 익혀 나온 제품이라 데치지 않아도 됩니다. 생새우로 만들 때만 끓는 물에 2분 데치세요."
+      ],
+      "swap": [
+        "칵테일새우 120g → 삶은 닭가슴살 100g: 단백질 23g으로 비슷하고 열량은 약 15 kcal 낮아집니다.",
+        "아보카도 80g → 아보카도 40g + 삶은 달걀 1개: 지방이 5g 줄고 단백질은 30g으로 늘어납니다.",
+        "디종 머스터드 3g → 연겨자 2g: 알싸함이 강해지고 나트륨은 약 40mg 낮아집니다."
+      ],
+      "faq": [
+        {
+          "q": "새우를 데치지 않아도 되나요?",
+          "a": "칵테일새우(자숙)는 이미 익혀 나온 제품이라 찬물 해동만 하면 됩니다. 생새우나 익히지 않은 냉동새우라면 끓는 물에 2분 데친 뒤 찬물에 식혀 쓰세요."
+        },
+        {
+          "q": "아보카도는 어떤 것을 골라야 하나요?",
+          "a": "껍질이 짙은 갈색이고 꼭지 부분을 눌렀을 때 살짝 들어가는 것이 잘 익은 것입니다. 단단하면 상온에 하루 두고, 이미 무르면 으깨서 드레싱처럼 버무려 드세요."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 339 kcal, 단백질 27.9g, 지방 20.2g, 당류 4.1g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "teTdB1_Lwoc",
+        "channel": "아빠와 남편 아&남",
+        "title": "새우아보카도샐러드) 다이어트샐러드! 건강하게 관리하세요! 레몬드레싱을 곁들인 \"새우와 아보카도샐러드\"",
+        "timestamps": []
+      },
+      "kit": [
+        "채반",
+        "샐러드 볼",
+        "도마·칼",
+        "볼",
+        "숟가락",
+        "계량스푼",
+        "키친타월",
+        "그릇"
+      ],
+      "rescue": [
+        {
+          "situation": "해동한 새우가 물러졌을 때",
+          "fix": "키친타월 사이에 넣어 물기를 빼고 레몬즙 2ml에 1분 담갔다 건지면 탄력이 조금 돌아옵니다. 그래도 물러졌다면 아보카도와 함께 으깨 드레싱처럼 버무려 드세요."
+        },
+        {
+          "situation": "드레싱이 너무 시거나 싱거울 때",
+          "fix": "시면 알룰로스 2g을, 싱거우면 디종 머스터드 2g을 더 넣어 섞으세요. 소금 대신 레몬즙 2ml를 더하면 나트륨을 올리지 않고 맛이 살아납니다."
+        }
+      ],
+      "caution": [
+        "아보카도를 썰 때 칼이 씨에 걸립니다 — 씨는 칼을 박아 버틀어 빼고, 손으로 눌러 빼지 마세요.",
+        "냉동 새우는 겉만 녹은 상태에서 힘을 주면 부러집니다 — 찬물에 담가 속까지 해동한 뒤 손질하세요."
+      ],
+      "youtubeId": "teTdB1_Lwoc",
+      "youtubeChannel": "아빠와 남편 아&남",
+      "mealkit": {
+        "name": "새우 아보카도 샐러드 세트",
+        "desc": "1인분 339 kcal · 단백질 27.9g 구성",
+        "visual": "🍤",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/shrimp-avocado-salad.webp",
+        "alt": "흰 그릇에 담긴 자숙 새우와 아보카도·방울토마토·어린잎 샐러드, 후추 뿌림"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "칵테일새우 해동하고 아보카도 썰기"
+        },
+        {
+          "src": "images/steps/shared/mix.webp",
+          "alt": "방울토마토·오이 썰고 어린잎 물기 털기"
+        },
+        {
+          "src": "images/steps/shared/season.webp",
+          "alt": "올리브오일·레몬즙·머스터드로 드레싱 만들기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "채소 깔고 새우·아보카도 담아 드레싱 두르기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "칵테일새우",
+          "role": "주재료",
+          "baseAmount": 120,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍤",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "냉동 칵테일새우 1봉",
+          "pack": {
+            "text": "냉동 칵테일새우 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "아보카도",
+          "role": "주재료",
+          "baseAmount": 80,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥑",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "아보카도 1개",
+          "pack": {
+            "text": "아보카도 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "방울토마토",
+          "role": "부재료",
+          "baseAmount": 80,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "방울토마토 1팩",
+          "pack": {
+            "text": "방울토마토 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "어린잎채소",
+          "role": "부재료",
+          "baseAmount": 50,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥬",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "어린잎채소 1봉",
+          "pack": {
+            "text": "어린잎채소 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "오이",
+          "role": "부재료",
+          "baseAmount": 50,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "오이 1봉",
+          "pack": {
+            "text": "오이 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "올리브오일",
+          "role": "양념",
+          "baseAmount": 5,
+          "unit": "ml",
+          "measure": "1작은술",
+          "visual": "🫒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "올리브오일 1병",
+          "pack": {
+            "text": "올리브오일 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "레몬즙",
+          "role": "양념",
+          "baseAmount": 10,
+          "unit": "ml",
+          "measure": "2작은술",
+          "visual": "🍋",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "레몬 1팩",
+          "pack": {
+            "text": "레몬 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "디종 머스터드",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "g",
+          "measure": null,
+          "visual": "🌭",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "디종 머스터드 1병",
+          "pack": {
+            "text": "디종 머스터드 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "알룰로스",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍯",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "알룰로스 1병",
+          "pack": {
+            "text": "알룰로스 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "통깨",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "⅔작은술",
+          "visual": "⚪",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통깨 1봉",
+          "pack": {
+            "text": "통깨 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 339,
+        "protein": 27.9,
+        "fat": 20.2,
+        "carb": 14.1,
+        "sugar": 4.1
+      },
+      "allergens": [
+        "갑각류",
+        "참깨",
+        "토마토",
+        "겨자"
       ],
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },

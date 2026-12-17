@@ -1339,5 +1339,38 @@
   "author": "jeffreyw",
   "desc": "닭고기와 베이비 청경채·붉은 파프리카·표고버섯을 볶아 현미밥 위에 올린 한 접시 (2010-09-22 촬영).",
   "credit": "사진: jeffreyw, CC BY 2.0, Wikimedia Commons"
+ },
+ "chicken-thigh-herb-grill": {
+  "file": "images/dishes/chicken-thigh-herb-grill.jpg",
+  "source": "Pexels",
+  "title": "Delicious Grilled Chicken Leg with Garlic and Herbs",
+  "page": "https://www.pexels.com/photo/35736456/",
+  "license": "Pexels License (free for commercial use, attribution not required)",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "author": "Riandy Saputra",
+  "desc": "검은 철판 접시에 담긴 허브 닭다리구이. 로즈마리를 뿌린 노릇한 닭다리와 통마늘·소스, 옆에 포크와 나이프 (2021-09-11 촬영).",
+  "credit": "사진: Riandy Saputra, Pexels"
+ },
+ "shrimp-avocado-salad": {
+  "file": "images/dishes/shrimp-avocado-salad.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Shrimp and Avocado Salad.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shrimp_and_Avocado_Salad.jpg",
+  "license": "CC BY 4.0 (attribution required)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "author": "Paul Lowry",
+  "desc": "흰 그릇에 담긴 새우 아보카도 샐러드. 자숙 새우와 아보카도 큐브·방울토마토·적양파·어린잎에 후추를 뿌린 모습 (2026-11-20 촬영, 루이지애나).",
+  "credit": "사진: Paul Lowry, CC BY 4.0, Wikimedia Commons"
+ },
+ "smoked-duck-orange-salad": {
+  "file": "images/dishes/smoked-duck-orange-salad.jpg",
+  "source": "Pexels",
+  "title": "Meat Appetizer on a Black Plate",
+  "page": "https://www.pexels.com/photo/19786068/",
+  "license": "Pexels License (free for commercial use, attribution not required)",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "author": "Luca Severin",
+  "desc": "검은 접시에 담긴 오리 슬라이스 샐러드. 오렌지 세그먼트·루콜라·어린잎 위에 크림색 요거트 소스를 두른 모습 (베를린 식당 촬영).",
+  "credit": "사진: Luca Severin, Pexels"
  }
 }
