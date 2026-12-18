@@ -1372,5 +1372,38 @@
   "author": "Luca Severin",
   "desc": "검은 접시에 담긴 오리 슬라이스 샐러드. 오렌지 세그먼트·루콜라·어린잎 위에 크림색 요거트 소스를 두른 모습 (베를린 식당 촬영).",
   "credit": "사진: Luca Severin, Pexels"
+ },
+ "bajirak-kongnamul-guk": {
+  "file": "images/dishes/bajirak-kongnamul-guk.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Bajirak-kongnamul-guk.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bajirak-kongnamul-guk.jpg",
+  "license": "CC BY 4.0 (attribution required)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "author": "Dr 방원장",
+  "desc": "흰 대접에 담긴 바지락 콩나물국. 껍질째 바지락과 콩나물, 붉은 고추 링·쪽파를 띄운 맑은 국물 (2016-11-04 촬영).",
+  "credit": "사진: Dr 방원장, CC BY 4.0, Wikimedia Commons"
+ },
+ "auk-sujebi": {
+  "file": "images/dishes/auk-sujebi.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Auk-sujebi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Auk-sujebi.jpg",
+  "license": "CC BY 4.0 (attribution required)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "author": "Dr 방원장",
+  "desc": "도자기 대접에 담긴 아욱 수제비. 진한 초록 아욱 잎과 흰 수제비 조각, 야외 풀밭·민들레꽃 위 (2016-10-28 촬영).",
+  "credit": "사진: Dr 방원장, CC BY 4.0, Wikimedia Commons"
+ },
+ "microwave-eomuk-tang": {
+  "file": "images/dishes/microwave-eomuk-tang.jpg",
+  "source": "Pexels",
+  "title": "Delicious Korean Fish Cake Soup with Kimchi",
+  "page": "https://www.pexels.com/photo/delicious-korean-fish-cake-soup-with-kimchi-32196402/",
+  "license": "Pexels License (free for commercial use, attribution not required)",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "author": "Theodore Nguyen",
+  "desc": "검은 사각 식기에 담긴 국물 어묵탕. 접은 어묵과 송송 썬 대파, 옆에 김치를 담은 작은 접시 (2025-04-08 서울 촬영).",
+  "credit": "사진: Theodore Nguyen, Pexels"
  }
 }
