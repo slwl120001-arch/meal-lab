@@ -249,7 +249,7 @@ def validate_data(d):
         for it in m["ingredients"]:
             if it["unit"] == "약간":
                 continue
-            per = build_data.FOOD[it["name"]]
+            per = build_data.food_of(m["id"], it["name"])
             k = it["baseAmount"] / 100.0
             kcal += per[0] * k
             pr += per[1] * k

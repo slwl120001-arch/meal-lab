@@ -1405,5 +1405,38 @@
   "author": "Theodore Nguyen",
   "desc": "검은 사각 식기에 담긴 국물 어묵탕. 접은 어묵과 송송 썬 대파, 옆에 김치를 담은 작은 접시 (2025-04-08 서울 촬영).",
   "credit": "사진: Theodore Nguyen, Pexels"
+ },
+ "jogi-gui": {
+  "file": "images/dishes/jogi-gui.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Jogi-gui.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jogi-gui.jpg",
+  "license": "CC0 1.0 (public domain dedication)",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "author": "bunkdong yu (Pixabay)",
+  "desc": "흰 사각 접시에 노릇하게 구워 낸 조기 두 마리. 껍질에 굽은 자국이 선명하고 머리·꼬리가 온전하다.",
+  "credit": "사진: bunkdong yu (Pixabay), CC0, Wikimedia Commons"
+ },
+ "salmon-deopbap": {
+  "file": "images/dishes/salmon-deopbap.jpg",
+  "source": "Pexels",
+  "title": "Salmon and Rice Bowl with Fresh Cilantro",
+  "page": "https://www.pexels.com/photo/salmon-and-rice-bowl-with-fresh-cilantro-37332351/",
+  "license": "Pexels License (free for commercial use, attribution not required)",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "author": "Gu Ko",
+  "desc": "꽃 테두리 흰 밥그릇에 담긴 구운 연어 덮밥. 노릇하게 구운 연어 토막 위에 고수 잎과 통깨를 올렸다.",
+  "credit": "사진: Gu Ko, Pexels"
+ },
+ "dak-kalguksu": {
+  "file": "images/dishes/dak-kalguksu.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Dak-kal-guksu 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dak-kal-guksu_1.jpg",
+  "license": "CC BY 2.0 (attribution required)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "lazy fri13th",
+  "desc": "스테인리스 그릇에 담긴 뽀얀 닭칼국수. 넓은 생칼국수면과 결대로 찢은 닭고기, 송송 썬 대파·가는 지단·애호박을 올렸다.",
+  "credit": "사진: lazy fri13th, CC BY 2.0, Wikimedia Commons"
  }
 }
