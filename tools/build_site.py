@@ -53,6 +53,12 @@ def num(v, digits=0):
     return whole + ("." + frac if frac else "")
 
 
+def amount_num(v):
+    """재료 양 표시 — 정수가 아니면 소수 한 자리까지 그대로 보여 준다(소금 0.8g·0.3g)."""
+    f = float(v)
+    return ("%g" % f) if f != int(f) else num(f)
+
+
 def minutes(time_str):
     m = re.match(r"(\d+)", time_str or "")
     return int(m.group(1)) if m else 0
@@ -325,7 +331,7 @@ class Site:
 
         rows = []
         for it in m["ingredients"]:
-            amount = "약간" if (it["baseAmount"] is None or it["unit"] == "약간") else num(it["baseAmount"]) + it["unit"]
+            amount = "약간" if (it["baseAmount"] is None or it["unit"] == "약간") else amount_num(it["baseAmount"]) + it["unit"]
             measure = it.get("measure")
             measure_html = (' <small class="buy-row__measure">(%s)</small>' % esc(measure)) if measure else ""
             links = []
