@@ -175,7 +175,7 @@ def validate_data(d):
             scan_text(p + ".caution", c)
 
         allergens = m.get("allergens") or []
-        expect = build_data.allergens_of([{"name": n} for n in names_all])
+        expect = build_data.allergens_of([{"name": n} for n in names_all], m["id"])
         check(p + ".allergens 자동 판정 일치", allergens == expect, "%s vs %s" % (allergens, expect))
         check(p + ".allergens 중복 0", len(allergens) == len(set(allergens)), str(allergens))
         check(p + ".nutritionNote", m.get("nutritionNote") == build_data.NUTRITION_LINE, str(m.get("nutritionNote")))
