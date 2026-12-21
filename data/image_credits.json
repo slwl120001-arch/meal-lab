@@ -1471,5 +1471,38 @@
   "author": "Nam Phong Bùi",
   "desc": "흰 대접에 담긴 소고기 쌀국수. 쌀국수면과 얇은 소고기, 양파·숙주·쪽파·고수를 올리고 젓가락을 얹었다.",
   "credit": "사진: Nam Phong Bùi, Pexels"
+ },
+ "shrimp-egg-deopbap": {
+  "file": "images/dishes/shrimp-egg-deopbap.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Baby shrimp with scrambled egg.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Baby_shrimp_with_scrambled_egg.jpg",
+  "license": "CC0 1.0 (public domain dedication)",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "author": "Ser Amantio di Nicolao",
+  "desc": "흰 둥근 그릇에 담긴 노란 달걀 스크램블과 통새우 볶음. 송송 썬 쪽파·대파가 섞이고 숟가락을 걸쳐 두었다.",
+  "credit": "사진: Ser Amantio di Nicolao, CC0, Wikimedia Commons"
+ },
+ "mapa-dubu": {
+  "file": "images/dishes/mapa-dubu.jpg",
+  "source": "Pexels",
+  "title": "Delicious Tofu Stew in Rustic Pot",
+  "page": "https://www.pexels.com/photo/delicious-tofu-stew-in-rustic-pot-29902068/",
+  "license": "Pexels License (free for commercial use, attribution not required)",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "author": "Nishino Minase",
+  "desc": "돌솥에 담긴 빨간 마파두부. 깍둑 썬 두부와 고춧가루 양념에 청양고추 고리·대파·버섯 한 조각, 나무 숟가락을 꽂았다.",
+  "credit": "사진: Nishino Minase, Pexels"
+ },
+ "chicken-tomato-pasta": {
+  "file": "images/dishes/chicken-tomato-pasta.jpg",
+  "source": "Pexels",
+  "title": "Penne Pasta with Tomato Sauce and Chicken",
+  "page": "https://www.pexels.com/photo/penne-pasta-with-tomato-sauce-and-chicken-20115313/",
+  "license": "Pexels License (free for commercial use, attribution not required)",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "author": "Amit Fulwaria",
+  "desc": "베이지색 용기에 담은 토마토 펜네 파스타. 얇게 썬 닭가슴살과 파르미지아노 치즈 가루·바질 잎을 올렸다.",
+  "credit": "사진: Amit Fulwaria, Pexels"
  }
 }
