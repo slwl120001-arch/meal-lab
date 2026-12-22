@@ -1504,5 +1504,38 @@
   "author": "Amit Fulwaria",
   "desc": "베이지색 용기에 담은 토마토 펜네 파스타. 얇게 썬 닭가슴살과 파르미지아노 치즈 가루·바질 잎을 올렸다.",
   "credit": "사진: Amit Fulwaria, Pexels"
+ },
+ "tofu-tuna-gratin": {
+  "file": "images/dishes/tofu-tuna-gratin.jpg",
+  "source": "Pexels",
+  "title": "Cheesy Vegetable Casserole in White Baking Dish",
+  "page": "https://www.pexels.com/photo/cheesy-vegetable-casserole-in-white-baking-dish-32125954/",
+  "license": "Pexels License (free for commercial use, attribution not required)",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "author": "Helen Brudna",
+  "desc": "흰 사각 내열 용기에 가득 찬 치즈 그라탕. 모차렐라 치즈가 노릇하게 녹아 있고 채 썬 양배추와 붉은 채소가 치즈 사이로 보인다.",
+  "credit": "사진: Helen Brudna, Pexels"
+ },
+ "chicken-perilla-jeon": {
+  "file": "images/dishes/chicken-perilla-jeon.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Kkaennipjeon (perilla).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kkaennipjeon_(perilla).jpg",
+  "license": "CC BY 2.0 (attribution required)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Hyeon-Jeong Suk",
+  "desc": "흰 꽃무늬 사각 접시에 담긴 깻잎전. 달걀옷을 입혀 노릇하게 부친 깻잎 4장과 소를 넣어 돌돌 말아 부친 깻잎 2개가 함께 놓여 있다.",
+  "credit": "사진: Hyeon-Jeong Suk, CC BY 2.0, Wikimedia Commons"
+ },
+ "salmon-papillote": {
+  "file": "images/dishes/salmon-papillote.jpg",
+  "source": "Pexels",
+  "title": "Fish in Dill Wrapped in Aluminum Foil",
+  "page": "https://www.pexels.com/photo/fish-in-dill-wrapped-in-aluminum-foil-26763442/",
+  "license": "Pexels License (free for commercial use, attribution not required)",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "author": "Hert Niks",
+  "desc": "알루미늄 호일을 벌린 채 담긴 구운 연어 필레. 연어 위에 다진 딜이 듬뿍 올라가 있다.",
+  "credit": "사진: Hert Niks, Pexels"
  }
 }

@@ -1,6 +1,6 @@
 {
-  "version": "5.21.0",
-  "updated": "2026-12-21",
+  "version": "5.22.0",
+  "updated": "2026-12-22",
   "measure": {
     "tbspMl": 15.0,
     "tspMl": 5.0,
@@ -621,6 +621,29 @@
         "원팬 토마토 파스타",
         "chicken tomato pasta",
         "penne"
+      ],
+      [
+        "두부 참치 그라탕",
+        "두부참치그라탕",
+        "참치 두부 그라탕",
+        "두부 그라탕",
+        "두부참치",
+        "tuna tofu gratin"
+      ],
+      [
+        "닭가슴살 깻잎전",
+        "닭가슴살깻잎전",
+        "깻잎전",
+        "깻잎 닭가슴살전",
+        "닭가슴살 깻잎말이",
+        "perilla leaf jeon"
+      ],
+      [
+        "연어 파피요트",
+        "연어파피요트",
+        "연어 빠삐요뜨",
+        "연어 종이호일찜",
+        "salmon papillote"
       ]
     ],
     "note": "한글 초성(ㄷㅂ), 동의어(계란→달걀), 1글자 오타까지 찾습니다."
@@ -9222,6 +9245,429 @@
         "참깨",
         "닭고기",
         "조개류"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "chicken-perilla-jeon",
+      "ingredientId": "chicken",
+      "goalId": "diet",
+      "name": "닭가슴살 깻잎전",
+      "subtitle": "에어프라이어 15분, 깻잎에 닭가슴살 소를 발라 접어 달걀옷을 입힌 기름 적은 고단백 전",
+      "headline": "15분 326 kcal에 단백질 35.6g, 나트륨 약 439mg 닭가슴살 깻잎전",
+      "time": "15분",
+      "level": "보통",
+      "tags": [
+        "high-protein",
+        "low-sugar",
+        "low-salt"
+      ],
+      "tools": [
+        "airfryer"
+      ],
+      "highlights": [
+        "닭가슴살 120g과 달걀 50g으로 단백질 35.6g — 326 kcal 한 접시로 한 끼 단백질을 채웁니다.",
+        "간장 4ml와 알룰로스 3g 소스로 간을 잡아 나트륨 약 439mg, 당류 2.6g입니다.",
+        "기름에 부치지 않고 에어프라이어에서 구워 기름은 2ml뿐 — 깻잎 향이 퍼지는 15분 간편 전입니다."
+      ],
+      "steps": [
+        {
+          "text": "닭가슴살 120g은 키친타월로 물기를 닦고 칼로 곱게 다집니다. 양파 20g·당근 20g·다진 마늘 3g과 함께 한 번 더 다져 섞고 소금 0.2g·후추 약간으로 밑간합니다. 깻잎 10장은 씻어 물기를 털고, 달걀 50g(1개)은 풀어 둡니다.",
+          "timer": null
+        },
+        {
+          "text": "깻잎을 펴서 안쪽에 닭가슴살 소를 얇게 발라 반으로 접고, 겉에 밀가루 15g을 가볍게 묻힌 뒤 달걀물에 담가 앞뒤로 입힙니다. 종이호일 위에 올리브오일 2ml를 얇게 바르고 깻잎전을 겹치지 않게 놓습니다.",
+          "timer": null
+        },
+        {
+          "text": "180℃로 예열한 에어프라이어에 넣고 6분 굽습니다. 3분쯤 지나면 달걀옷이 노릇해지는지 한 번 들여다봅니다.",
+          "timer": 360
+        },
+        {
+          "text": "뒤집개로 조심히 뒤집어 간장 4ml·알룰로스 3g을 섞은 소스를 고루 바르고 4분 더 굽습니다. 불을 끄고 참기름 2ml를 두른 뒤 접시에 담아 통깨 2g을 뿌립니다.",
+          "timer": 240
+        }
+      ],
+      "tips": [
+        "326 kcal·단백질 35.6g·지방 11.5g·당류 2.6g·나트륨 약 439mg이에요. 닭가슴살 120g이 단백질 27.6g, 달걀 50g이 5.3g을 보탭니다.",
+        "닭가슴살 소는 깻잎 위에 얇게 펴야 6~10분 안에 속까지 익어요. 두껍게 뭉치면 겉만 노릇해지고 속이 덜 익습니다.",
+        "기름에 부치지 않고 에어프라이어에서 구워 기름은 2ml만 써요. 밀가루를 먼저 묻힌 뒤 달걀물을 입히면 달걀옷이 떨어지지 않습니다."
+      ],
+      "swap": [
+        "밀가루 15g → 생략: 열량이 약 53 kcal 줄어 273 kcal이 되고 단백질은 34.4g입니다.",
+        "닭가슴살 120g → 닭다리살 120g: 열량이 약 40 kcal 늘어 365 kcal, 단백질은 32.1g입니다.",
+        "간장 4ml → 간장 3ml: 나트륨이 약 55mg 줄어 384mg입니다."
+      ],
+      "faq": [
+        {
+          "q": "닭가슴살이 퍽퍽하지 않게 하려면?",
+          "a": "닭가슴살 120g을 얇게 저며 다져 양파·당근과 섞으면 육즙이 남아 촉촉합니다. 잡내가 신경 쓰이면 우유 50ml에 10분 담갔다가 물기를 닦아 쓰세요."
+        },
+        {
+          "q": "깻잎이 크거나 작으면 어떻게 하나요?",
+          "a": "깻잎 10장이 크면 반으로 잘라 소를 발라 접고, 작으면 2장을 겹쳐 씁니다. 소가 흘러내리지 않게 달걀물에 한 번 더 담가 굽는 것이 포인트입니다."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 326 kcal, 단백질 35.6g, 지방 11.5g, 당류 2.6g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "h4k87gJT-Gw",
+        "channel": "요리하는 사과임호",
+        "title": "단백질 폭탄!!! 닭가슴살 깻잎전 (추석요리, 닭가슴살 다이어트)",
+        "timestamps": []
+      },
+      "kit": [
+        "에어프라이어",
+        "종이호일",
+        "집게",
+        "도마·칼",
+        "볼",
+        "숟가락",
+        "계량스푼",
+        "키친타월"
+      ],
+      "rescue": [
+        {
+          "situation": "속 닭가슴살이 덜 익었을 때",
+          "fix": "180℃에서 2분씩 추가로 구우며 가운데를 갈라 분홍빛이 없는지 확인하세요. 소를 두껍게 발랐다면 얇게 펴서 다시 올리세요."
+        },
+        {
+          "situation": "달걀옷이 눌어붙거나 떨어졌을 때",
+          "fix": "종이호일에 올리브오일 2ml를 한 번 더 발라 떨어진 달걀옷을 붙이고, 남은 달걀물을 발라 2분 더 구우면 고정됩니다."
+        }
+      ],
+      "caution": [
+        "닭가슴살은 중심까지 완전히 익혀야 합니다 — 가운데가 분홍빛이거나 투명하면 1~2분 더 구우세요. 도마와 칼은 육류를 만진 뒤 씻어서 쓰세요.",
+        "에어프라이어 바스켓과 종이호일이 매우 뜨겁습니다 — 집게로 꺼내고 맨손으로 만지지 마세요."
+      ],
+      "youtubeId": "h4k87gJT-Gw",
+      "youtubeChannel": "요리하는 사과임호",
+      "mealkit": {
+        "name": "닭가슴살 깻잎전 세트",
+        "desc": "1인분 326 kcal · 단백질 35.6g 구성",
+        "visual": "🍃",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/chicken-perilla-jeon.webp",
+        "alt": "흰 접시에 담긴 달걀옷을 입힌 깻잎전과 소를 넣어 만 깻잎말이"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "닭가슴살·양파·당근 다져 소 만들고 깻잎 씻기"
+        },
+        {
+          "src": "images/steps/shared/mix.webp",
+          "alt": "깻잎에 소 발라 접고 밀가루·달걀물 입히기"
+        },
+        {
+          "src": "images/steps/shared/airfryer.webp",
+          "alt": "180℃ 에어프라이어에 종이호일 깔고 6분 굽기"
+        },
+        {
+          "src": "images/steps/shared/airfryer.webp",
+          "alt": "뒤집어 간장소스 바르고 4분 더 구워 담기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "닭가슴살",
+          "role": "주재료",
+          "baseAmount": 120,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍗",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "닭가슴살 600g 1팩",
+          "pack": {
+            "text": "닭가슴살 600g 1팩",
+            "qty": 600.0,
+            "unit": "g",
+            "qtyText": "600g",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(600g)"
+          }
+        },
+        {
+          "name": "깻잎",
+          "role": "주재료",
+          "baseAmount": 10,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍃",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "깻잎 1봉",
+          "pack": {
+            "text": "깻잎 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "달걀",
+          "role": "부재료",
+          "baseAmount": 50,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "달걀 10구 1판",
+          "pack": {
+            "text": "달걀 10구 1판",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "판",
+            "label": "1판"
+          }
+        },
+        {
+          "name": "밀가루",
+          "role": "부재료",
+          "baseAmount": 15,
+          "unit": "g",
+          "measure": "약 1¾큰술",
+          "visual": "🌾",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "중력분 1봉",
+          "pack": {
+            "text": "중력분 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "양파",
+          "role": "부재료",
+          "baseAmount": 20,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양파 1kg 1봉",
+          "pack": {
+            "text": "양파 1kg 1봉",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉(1kg)"
+          }
+        },
+        {
+          "name": "당근",
+          "role": "부재료",
+          "baseAmount": 20,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥕",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "당근 1봉",
+          "pack": {
+            "text": "당근 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "다진 마늘",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "g",
+          "measure": "약 ⅔작은술",
+          "visual": "🧄",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "다진 마늘 1통",
+          "pack": {
+            "text": "다진 마늘 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "간장",
+          "role": "양념",
+          "baseAmount": 4,
+          "unit": "ml",
+          "measure": "약 ¾작은술",
+          "visual": "🫗",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양조간장 1병",
+          "pack": {
+            "text": "양조간장 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "알룰로스",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍯",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "알룰로스 1병",
+          "pack": {
+            "text": "알룰로스 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "참기름",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "ml",
+          "measure": "약 ⅓작은술",
+          "visual": "🧴",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "참기름 1병",
+          "pack": {
+            "text": "참기름 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "통깨",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "g",
+          "measure": "⅔작은술",
+          "visual": "⚪",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통깨 1봉",
+          "pack": {
+            "text": "통깨 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "소금",
+          "role": "양념",
+          "baseAmount": 0.2,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧂",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "천일염",
+          "pack": {
+            "text": "천일염",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "천일염"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        },
+        {
+          "name": "올리브오일",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "ml",
+          "measure": "약 ⅓작은술",
+          "visual": "🫒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "올리브오일 1병",
+          "pack": {
+            "text": "올리브오일 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 326,
+        "protein": 35.6,
+        "fat": 11.5,
+        "carb": 17.4,
+        "sugar": 2.6,
+        "vitaminD": 10.8
+      },
+      "allergens": [
+        "달걀",
+        "대두",
+        "밀",
+        "참깨",
+        "닭고기"
       ],
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },
@@ -20445,6 +20891,345 @@
         "대두",
         "참깨",
         "조개류"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "salmon-papillote",
+      "ingredientId": "fish",
+      "goalId": "health",
+      "name": "연어 파피요트",
+      "subtitle": "전자레인지 10분, 양파를 깔고 연어와 채소를 유산지에 싸 쪄 낸 촉촉한 저염 파피요트",
+      "headline": "10분 402 kcal에 단백질 28.0g, 나트륨 약 240mg 연어 파피요트",
+      "time": "10분",
+      "level": "쉬움",
+      "tags": [
+        "high-protein",
+        "low-sugar",
+        "low-salt",
+        "ten-min"
+      ],
+      "tools": [
+        "microwave"
+      ],
+      "highlights": [
+        "연어 120g과 잡곡밥 80g으로 단백질 28.0g — 402 kcal 균형 잡힌 한 그릇입니다.",
+        "소금 0.4g과 레몬즙 10ml만으로 간을 잡아 나트륨 약 240mg, 당류 6.0g입니다.",
+        "유산지에 싸 전자레인지 5분이면 양파와 방울토마토·파프리카 채소즙이 연어에 배어 촉촉하게 익습니다."
+      ],
+      "steps": [
+        {
+          "text": "연어 120g은 키친타월로 물기를 닦고 소금 0.4g의 절반과 후추로 밑간합니다. 양파 40g은 얇게 채 썰고 방울토마토 60g은 반으로, 파프리카 30g은 얇게 썹니다.",
+          "timer": null
+        },
+        {
+          "text": "전자레인지용 용기에 유산지를 깔고 양파를 펴 깐 뒤 연어를 올리고 방울토마토·파프리카를 둘러 담습니다. 올리브오일 3ml와 레몬즙 10ml를 뿌리고 남은 소금으로 간합니다.",
+          "timer": null
+        },
+        {
+          "text": "유산지로 연어를 감싸듯 덮고 랩을 느슨하게 씌운 뒤 700W 전자레인지에서 5분 돌립니다.",
+          "timer": 300
+        },
+        {
+          "text": "유산지를 열어 젓가락으로 연어 가운데를 갈라 불투명하게 익었는지 확인합니다. 그릇에 따뜻한 잡곡밥 80g을 담고 연어와 채소를 올린 뒤 파슬리 약간을 뿌려 냅니다.",
+          "timer": null
+        }
+      ],
+      "tips": [
+        "402 kcal·단백질 28.0g·지방 17.9g·당류 6.0g·나트륨 약 240mg이에요. 연어 120g이 단백질 24.0g을 채웁니다.",
+        "양파를 바닥에 깔면 연어가 직접 열을 받지 않아 촉촉하게 익고 비린내가 줄어요. 700W 기준 5분, 1000W 이상이면 3분 40초로 줄이세요.",
+        "레몬즙 10ml를 두 번에 나눠 뿌리면 비린내가 잡히고 마지막에 상큼함이 살아납니다."
+      ],
+      "swap": [
+        "연어 120g → 닭가슴살 120g: 열량이 약 84 kcal 줄어 318 kcal, 단백질은 31.6g입니다.",
+        "올리브오일 3ml → 생략: 열량이 약 27 kcal 줄어 375 kcal, 지방은 14.9g입니다.",
+        "잡곡밥 80g → 잡곡밥 50g: 열량이 약 45 kcal 줄어 357 kcal, 단백질은 27.0g입니다."
+      ],
+      "faq": [
+        {
+          "q": "유산지가 없으면 어떻게 하나요?",
+          "a": "전자레인지용 랩을 느슨하게 씌워도 됩니다. 랩이 국물에 닿지 않게 공간을 두고 한쪽 끝을 살짝 열어 증기가 빠지게 하세요."
+        },
+        {
+          "q": "에어프라이어로도 되나요?",
+          "a": "됩니다. 유산지를 봉투처럼 접어 180℃ 에어프라이어에서 10~12분 구우면 더 촉촉해집니다. 이때는 잡곡밥을 따로 곁들이지 않아도 됩니다."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 402 kcal, 단백질 28.0g, 지방 17.9g, 당류 6.0g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "bdY8wpwuQ58",
+        "channel": "이우아여사",
+        "title": "연어 파피요트 오븐없이 10분만에 만드는법! 편스토랑 류수영 레시피+ 박솔미 양파마요만능소스 총정리!",
+        "timestamps": []
+      },
+      "kit": [
+        "전자레인지 용기",
+        "전자레인지용 랩",
+        "도마·칼",
+        "계량스푼",
+        "키친타월",
+        "밥그릇"
+      ],
+      "rescue": [
+        {
+          "situation": "연어 속이 덜 익었을 때",
+          "fix": "유산지를 덮고 30초씩 추가로 돌리며 가운데가 불투명해질 때까지 익히세요. 연어가 두꺼우면 2등분해 두께를 맞추면 빨리 익습니다."
+        },
+        {
+          "situation": "물이 많이 나와 싱거워졌을 때",
+          "fix": "양파와 채소에서 물이 나온 것입니다. 국물은 버리지 말고 잡곡밥에 얹거나, 소금 1꼬집과 레몬즙 1작은술을 더해 간을 잡으세요."
+        }
+      ],
+      "caution": [
+        "전자레인지에서 꺼낸 용기와 유산지의 뜨거운 증기에 화상 위험이 있습니다 — 마른 행주로 잡고 얼굴을 가까이 대지 마세요.",
+        "생연어는 회용 표시가 있는 제품만 쓰고, 조리 뒤 속까지 불투명하게 익었는지 꼭 확인하세요."
+      ],
+      "youtubeId": "bdY8wpwuQ58",
+      "youtubeChannel": "이우아여사",
+      "mealkit": {
+        "name": "연어 파피요트 세트",
+        "desc": "1인분 402 kcal · 단백질 28.0g 구성",
+        "visual": "🐟",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/salmon-papillote.webp",
+        "alt": "호일을 벌린 채 허브를 올린 구운 연어 — 파피요트"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "연어 물기 닦고 양파·방울토마토·파프리카 썰기"
+        },
+        {
+          "src": "images/steps/shared/mix.webp",
+          "alt": "유산지 깐 용기에 양파 깔고 연어·채소 올려 양념하기"
+        },
+        {
+          "src": "images/steps/shared/microwave.webp",
+          "alt": "유산지 덮고 랩 씌워 전자레인지에 5분 돌리기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "연어 익힘 확인하고 잡곡밥과 함께 담기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "연어",
+          "role": "주재료",
+          "baseAmount": 120,
+          "unit": "g",
+          "measure": null,
+          "visual": "🐟",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%97%B0%EC%96%B4&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "생연어 200g 1팩",
+          "pack": {
+            "text": "생연어 200g 1팩",
+            "qty": 200.0,
+            "unit": "g",
+            "qtyText": "200g",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(200g)"
+          }
+        },
+        {
+          "name": "잡곡밥",
+          "role": "주재료",
+          "baseAmount": 80,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%9E%A1%EA%B3%A1%EB%B0%A5&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "잡곡 1kg",
+          "pack": {
+            "text": "잡곡 1kg",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩(1kg)"
+          }
+        },
+        {
+          "name": "양파",
+          "role": "부재료",
+          "baseAmount": 40,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양파 1kg 1봉",
+          "pack": {
+            "text": "양파 1kg 1봉",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉(1kg)"
+          }
+        },
+        {
+          "name": "방울토마토",
+          "role": "부재료",
+          "baseAmount": 60,
+          "unit": "g",
+          "measure": null,
+          "visual": "🍅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "방울토마토 1팩",
+          "pack": {
+            "text": "방울토마토 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "파프리카",
+          "role": "부재료",
+          "baseAmount": 30,
+          "unit": "g",
+          "measure": null,
+          "visual": "🫑",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "파프리카 1개",
+          "pack": {
+            "text": "파프리카 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "올리브오일",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "ml",
+          "measure": "약 ⅔작은술",
+          "visual": "🫒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "올리브오일 1병",
+          "pack": {
+            "text": "올리브오일 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "레몬즙",
+          "role": "양념",
+          "baseAmount": 10,
+          "unit": "ml",
+          "measure": "2작은술",
+          "visual": "🍋",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "레몬 1팩",
+          "pack": {
+            "text": "레몬 1팩",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "팩",
+            "label": "1팩"
+          }
+        },
+        {
+          "name": "소금",
+          "role": "양념",
+          "baseAmount": 0.4,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧂",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "천일염",
+          "pack": {
+            "text": "천일염",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "천일염"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        },
+        {
+          "name": "파슬리",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "🌿",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "파슬리가루 1병",
+          "pack": {
+            "text": "파슬리가루 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 402,
+        "protein": 28.0,
+        "fat": 17.9,
+        "carb": 34.1,
+        "sugar": 6.0,
+        "vitaminD": 40.0
+      },
+      "allergens": [
+        "생선",
+        "토마토"
       ],
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },
@@ -37310,6 +38095,387 @@
         "참깨",
         "돼지고기",
         "조개류"
+      ],
+      "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
+    },
+    {
+      "id": "tofu-tuna-gratin",
+      "ingredientId": "soy",
+      "goalId": "diet",
+      "name": "두부 참치 그라탕",
+      "subtitle": "전자레인지 10분, 으깬 두부에 참치·양배추·달걀을 섞고 토마토퓨레와 모차렐라 치즈를 올려 구운 고단백 그라탕",
+      "headline": "10분 415 kcal에 단백질 46.1g, 나트륨 약 534mg 두부 참치 그라탕",
+      "time": "10분",
+      "level": "쉬움",
+      "tags": [
+        "high-protein",
+        "low-sugar",
+        "ten-min"
+      ],
+      "tools": [
+        "microwave"
+      ],
+      "highlights": [
+        "두부 150g과 참치캔 80g, 달걀 50g으로 단백질 46.1g — 415 kcal 한 그릇이 한 끼 단백질 기준을 훌쩍 넘습니다.",
+        "설탕 없이 무가당 토마토퓨레 15g과 모차렐라 치즈로 맛을 내 당류 6.1g, 전자레인지 5분이면 치즈가 녹습니다.",
+        "으깬 두부를 밥 대신 바탕에 깔아 탄수화물은 12.3g뿐 — 한파에 따뜻하게 먹는 저당·고단백 한 그릇입니다."
+      ],
+      "steps": [
+        {
+          "text": "두부 150g은 키친타월로 물기를 꼭 짜 볼에 담아 포크로 으깹니다. 양배추 70g은 잘게 채 썰고 양파 20g·다진 마늘 3g은 다지며, 참치캔 80g은 체에 밭쳐 물기를 뺍니다. 달걀 50g(1개)은 풀어 소금 0.3g·후추 약간을 섞습니다.",
+          "timer": null
+        },
+        {
+          "text": "으깬 두부에 달걀물·참치·양배추·양파·마늘·올리브오일 2ml를 넣어 고루 섞고, 전자레인지용 용기에 평평하게 펴 담습니다. 위에 토마토퓨레 15g을 얇게 바르고 모차렐라 치즈 25g을 고루 올립니다.",
+          "timer": null
+        },
+        {
+          "text": "랩을 씌워 한쪽 끝을 살짝 열고 700W 전자레인지에서 5분 돌립니다. 3분쯤 꺼내 가운데가 익어 가는지 한 번 확인합니다.",
+          "timer": 300
+        },
+        {
+          "text": "용기를 꺼내 젓가락으로 가운데를 찔러 달걀물이 흐르지 않으면 완성입니다. 파슬리 약간과 후추를 뿌려 한 김 식힌 뒤 담습니다.",
+          "timer": null
+        }
+      ],
+      "tips": [
+        "415 kcal·단백질 46.1g·지방 22.5g·당류 6.1g·나트륨 약 534mg이에요. 두부 150g과 참치 80g이 단백질 34.5g을 채웁니다.",
+        "두부는 물기를 꼭 짜야 그라탕이 묽어지지 않아요. 용기는 바닥이 넓고 얕은 것을 쓰면 고르게 익습니다.",
+        "토마토퓨레 15g은 무가당 제품으로 고르세요. 케첩으로 바꾸면 당류가 약 2~3g 늘어납니다."
+      ],
+      "swap": [
+        "두부(부침용) 150g → 두부(부침용) 200g: 열량이 약 43 kcal 늘어 457 kcal이 되고 단백질은 50.6g입니다.",
+        "참치캔(물) 80g → 닭가슴살 80g: 열량이 약 4 kcal 줄어 411 kcal, 단백질은 43.5g, 나트륨은 약 370mg으로 줄어듭니다.",
+        "모차렐라 치즈 25g → 생략: 열량이 약 75 kcal 줄어 340 kcal이 되고 단백질은 41.3g입니다."
+      ],
+      "faq": [
+        {
+          "q": "참치 기름기를 꼭 빼야 하나요?",
+          "a": "물에 든 참치캔 80g을 체에 밭쳐 1분간 물기를 빼면 비린내와 기름기가 줄어듭니다. 기름진 참치캔이라면 키친타월로 한 번 더 눌러 닦으세요."
+        },
+        {
+          "q": "치즈를 노릇하게 굽고 싶어요.",
+          "a": "전자레인지 5분 뒤 랩을 벗기고 에어프라이어 180℃에서 3~5분 더 구우면 치즈 표면이 노릇해집니다. 토치로 살짝 그을여도 됩니다."
+        },
+        {
+          "q": "1인분 열량과 단백질은 얼마인가요?",
+          "a": "1인분(조리 전 원료 중량) 기준 415 kcal, 단백질 46.1g, 지방 22.5g, 당류 6.1g입니다. 인분을 늘리면 같은 비율로 늘어나고, 밥을 빼면 잡곡밥 100g당 150 kcal가 줄어듭니다."
+        }
+      ],
+      "youtube": {
+        "id": "AAwfUb99AQU",
+        "channel": "쿠킹조아 Cooking JoA",
+        "title": "전자렌지 5분! 고단백 저칼로리❤️맛있게 매콤한 두부참치그라탕💯Diet Tofu Tuna Gratin",
+        "timestamps": []
+      },
+      "kit": [
+        "전자레인지 용기",
+        "전자레인지용 랩",
+        "도마·칼",
+        "볼",
+        "숟가락",
+        "계량스푼",
+        "키친타월"
+      ],
+      "rescue": [
+        {
+          "situation": "가운데가 아직 묽을 때",
+          "fix": "30초씩 추가로 돌리며 가운데 달걀물이 흐르지 않을 때까지 익히세요. 용기가 깊으면 얕은 접시로 옮기면 고르게 익습니다."
+        },
+        {
+          "situation": "물이 생겨 질척해졌을 때",
+          "fix": "숟가락으로 국물을 한두 숟가락 덜어내고 30초 더 돌려 수분을 날리세요. 두부와 참치의 물기를 꼭 빼야 그라탕이 되직하게 됩니다."
+        }
+      ],
+      "caution": [
+        "전자레인지에서 꺼낸 용기와 랩의 증기가 매우 뜨겁습니다 — 마른 행주로 잡고 랩을 벗길 때 얼굴을 가까이 대지 마세요.",
+        "랩을 밀봉하면 증기가 빠지지 않아 터질 수 있습니다 — 한쪽 끝을 살짝 열거나 포크로 구멍을 3~4개 내세요."
+      ],
+      "youtubeId": "AAwfUb99AQU",
+      "youtubeChannel": "쿠킹조아 Cooking JoA",
+      "mealkit": {
+        "name": "두부 참치 그라탕 세트",
+        "desc": "1인분 415 kcal · 단백질 46.1g 구성",
+        "visual": "🧀",
+        "url": ""
+      },
+      "image": {
+        "src": "images/dishes/tofu-tuna-gratin.webp",
+        "alt": "흰 사각 그릇에 노릇하게 구워진 치즈와 양배추가 어우러진 그라탕"
+      },
+      "stepImages": [
+        {
+          "src": "images/steps/shared/chop.webp",
+          "alt": "두부 물기 짜기·양배추·양파·마늘 다지기·참치 물기 빼기"
+        },
+        {
+          "src": "images/steps/shared/microwave.webp",
+          "alt": "두부·달걀·참치·채소 섞어 담고 토마토퓨레·치즈 올리기"
+        },
+        {
+          "src": "images/steps/shared/microwave.webp",
+          "alt": "랩 씌워 전자레인지에 5분 돌리기"
+        },
+        {
+          "src": "images/steps/shared/plate.webp",
+          "alt": "가운데까지 익혔는지 확인하고 파슬리 뿌려 담기"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "두부(부침용)",
+          "role": "주재료",
+          "baseAmount": 150,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧊",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%B6%80%EC%B9%A8%EC%9A%A9%20%EB%91%90%EB%B6%80&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "부침용 두부 1모",
+          "pack": {
+            "text": "부침용 두부 1모",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "모",
+            "label": "1모"
+          }
+        },
+        {
+          "name": "참치캔(물)",
+          "role": "주재료",
+          "baseAmount": 80,
+          "unit": "g",
+          "measure": null,
+          "visual": "🐟",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EC%B0%B8%EC%B9%98%EC%BA%94&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "물에 든 참치캔 1개",
+          "pack": {
+            "text": "물에 든 참치캔 1개",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "개",
+            "label": "1개"
+          }
+        },
+        {
+          "name": "달걀",
+          "role": "주재료",
+          "baseAmount": 50,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥚",
+          "coupangUrl": "https://www.coupang.com/np/search?q=%EB%8B%AC%EA%B1%80&sorter=salePriceAsc&filterType=rocket_wow&lptag=AF4983873",
+          "connectUrl": "",
+          "market": "달걀 10구 1판",
+          "pack": {
+            "text": "달걀 10구 1판",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "판",
+            "label": "1판"
+          }
+        },
+        {
+          "name": "양배추",
+          "role": "부재료",
+          "baseAmount": 70,
+          "unit": "g",
+          "measure": null,
+          "visual": "🥬",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양배추 1통",
+          "pack": {
+            "text": "양배추 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "양파",
+          "role": "부재료",
+          "baseAmount": 20,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧅",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "양파 1kg 1봉",
+          "pack": {
+            "text": "양파 1kg 1봉",
+            "qty": 1000.0,
+            "unit": "g",
+            "qtyText": "1kg",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉(1kg)"
+          }
+        },
+        {
+          "name": "토마토퓨레",
+          "role": "양념",
+          "baseAmount": 15,
+          "unit": "g",
+          "measure": "약 1큰술",
+          "visual": "🥫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "무가당 토마토퓨레 1병",
+          "pack": {
+            "text": "무가당 토마토퓨레 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "모차렐라 치즈",
+          "role": "부재료",
+          "baseAmount": 25,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧀",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "피자치즈 1봉",
+          "pack": {
+            "text": "피자치즈 1봉",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "봉",
+            "label": "1봉"
+          }
+        },
+        {
+          "name": "다진 마늘",
+          "role": "양념",
+          "baseAmount": 3,
+          "unit": "g",
+          "measure": "약 ⅔작은술",
+          "visual": "🧄",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "다진 마늘 1통",
+          "pack": {
+            "text": "다진 마늘 1통",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "통",
+            "label": "1통"
+          }
+        },
+        {
+          "name": "올리브오일",
+          "role": "양념",
+          "baseAmount": 2,
+          "unit": "ml",
+          "measure": "약 ⅓작은술",
+          "visual": "🫒",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "올리브오일 1병",
+          "pack": {
+            "text": "올리브오일 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        },
+        {
+          "name": "소금",
+          "role": "양념",
+          "baseAmount": 0.3,
+          "unit": "g",
+          "measure": null,
+          "visual": "🧂",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "천일염",
+          "pack": {
+            "text": "천일염",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "천일염"
+          }
+        },
+        {
+          "name": "후추",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "⚫",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "통후추",
+          "pack": {
+            "text": "통후추",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": null,
+            "countUnit": "",
+            "label": "통후추"
+          }
+        },
+        {
+          "name": "파슬리",
+          "role": "양념",
+          "baseAmount": null,
+          "unit": "약간",
+          "measure": null,
+          "visual": "🌿",
+          "coupangUrl": "",
+          "connectUrl": "",
+          "market": "파슬리가루 1병",
+          "pack": {
+            "text": "파슬리가루 1병",
+            "qty": null,
+            "unit": "",
+            "qtyText": "",
+            "count": 1,
+            "countUnit": "병",
+            "label": "1병"
+          }
+        }
+      ],
+      "nutrition": {
+        "kcal": 415,
+        "protein": 46.1,
+        "fat": 22.5,
+        "carb": 12.3,
+        "sugar": 6.1,
+        "vitaminD": 10.8
+      },
+      "allergens": [
+        "달걀",
+        "대두",
+        "우유",
+        "생선"
       ],
       "nutritionNote": "영양 계산: 국가표준식품성분표 10개정 · 업데이트 2026-11-30"
     },
